@@ -1,0 +1,835 @@
+{
+  "reviewed": "2026-11-30",
+  "categories": {
+    "economy": {
+      "summary": "Voted Yea on the 2023 debt ceiling bill and Nay on the 2025 tax and spending law (H.R. 1). Has said Americans “can’t afford their lives” and criticized the administration’s priorities.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced the Make AI Work for Americans Act (S. 5518). Its official title: “A bill to establish the Artificial Intelligence Horizon Fund, and for other purposes.” Latest action: referred to the Committee on Finance.",
+          "date": "2026-09-24",
+          "source": {
+            "title": "S. 5518: Make AI Work for Americans Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5518"
+          }
+        },
+        {
+          "text": "Introduced the Consumer Fuel Costs Relief Act (S. 5530). Its official title: “A bill to amend the Internal Revenue Code of 1986 to provide a tax holiday for motor and aviation fuels.” Latest action: referred to the Committee on Finance.",
+          "date": "2026-09-24",
+          "source": {
+            "title": "S. 5530: Consumer Fuel Costs Relief Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5530"
+          }
+        },
+        {
+          "text": "Introduced the Senior Chatbot Protection Act of 2026 (S. 5117). Its official title: “A bill to establish consumer transparency and protection requirements for artificial intelligence chatbots, and for other purposes.” Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2026-07-23",
+          "source": {
+            "title": "S. 5117: Senior Chatbot Protection Act of 2026",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5117"
+          }
+        },
+        {
+          "text": "Introduced the Building Community in America Act (S. 5031). Its official title: “A bill to amend the National and Community Service Act of 1990 to expand participation by underrepresented populations in service programs, and for other purposes.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2026-07-16",
+          "source": {
+            "title": "S. 5031: Building Community in America Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5031"
+          }
+        },
+        {
+          "text": "Introduced the AI DATA Act (S. 4742). Its official title: “A bill to authorize certain labor market data collection activities and to improve Federal measurement of the workforce impacts of artificial intelligence, and for other purposes.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2026-06-10",
+          "source": {
+            "title": "S. 4742: AI DATA Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4742"
+          }
+        },
+        {
+          "text": "Introduced the Federal Worker Credit Protection Act of 2026 (S. 4478). Its official title: “A bill to protect the credit of Federal workers during a government shutdown.” Latest action: referred to the Committee on Banking, Housing, and Urban Affairs.",
+          "date": "2026-04-30",
+          "source": {
+            "title": "S. 4478: Federal Worker Credit Protection Act of 2026",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4478"
+          }
+        },
+        {
+          "text": "Introduced the Keep Public Funds in Public Schools Act (S. 4297). Its official title: “A bill to amend the Internal Revenue Code of 1986 to repeal the tax credit for contributions of individuals to scholarship granting organizations, and for other purposes.” Latest action: referred to the Committee on Finance.",
+          "date": "2026-04-15",
+          "source": {
+            "title": "S. 4297: Keep Public Funds in Public Schools Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4297"
+          }
+        },
+        {
+          "text": "Introduced the Cost-of-living Emergency Act (S. 4266). Its official title: “A bill to declare an emergency regarding the cost of living in the United States and direct actions to be taken to address the cost-of-living emergency, and for other purposes.” Latest action: referred to the Committee on Banking, Housing, and Urban Affairs.",
+          "date": "2026-03-26",
+          "source": {
+            "title": "S. 4266: Cost-of-living Emergency Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4266"
+          }
+        }
+      ],
+      "votes": [
+        {
+          "text": "Voted Yea on passage of H.R. 3746, a bill to provide for a responsible increase to the debt ceiling. It passed 63-36.",
+          "date": "2023-06-01",
+          "source": {
+            "title": "Roll Call Vote 146, H.R. 3746",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00146.htm"
+          }
+        },
+        {
+          "text": "Voted Nay on passage of H.R. 1, the One Big Beautiful Bill Act. It passed 50-50 with the Vice President breaking the tie.",
+          "date": "2025-07-01",
+          "source": {
+            "title": "Roll Call Vote 372, H.R. 1",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.htm"
+          }
+        }
+      ],
+      "statements": [
+        {
+          "text": "In a CNN interview, said: “How does changing the name of a lake help the American people? They can’t afford their lives right now.”",
+          "date": "2026-08-28",
+          "source": {
+            "title": "ICYMI: Kelly Blasts Trump for Enriching Himself While Americans Can’t Afford Their Lives ",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/icymi-kelly-blasts-trump-for-enriching-himself-while-americans-cant-afford-their-lives/"
+          }
+        }
+      ],
+      "more_policy": 20
+    },
+    "healthcare": {
+      "summary": "Introduced bipartisan bills on Medicare Advantage coverage reversals and breast cancer risk assessment, and a bill covering Iran veterans under the PACT Act. Voted Nay on H.R. 1 in 2025.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced the bipartisan, bicameral Know Your Risk Act with Rep. Miller-Meeks (R-IA) to make breast cancer risk assessment a routine part of health care.",
+          "date": "2026-11-23",
+          "source": {
+            "title": "WATCH: Senator Kelly and Olivia Munn, Joined by Dozens of Breast Cancer Advocates and Survivors, Unveil Legislation to Help Women Detect Breast Cancer Early",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/watch-senator-kelly-and-olivia-munn-joined-by-dozens-of-breast-cancer-advocates-and-survivors-unveil-legislation-to-help-women-detect-breast-cancer-earl/"
+          }
+        },
+        {
+          "text": "Introduced the Know Your Risk Act (S. 5752). Its official title: “A bill to increase utilization of breast cancer risk assessment tools, and for other purposes.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2026-11-18",
+          "source": {
+            "title": "S. 5752: Know Your Risk Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5752"
+          }
+        },
+        {
+          "text": "With Sen. Kennedy (R-LA), introduced the Protecting Approved Care Act to stop Medicare Advantage plans from reversing coverage decisions or reducing payments after patients have received approved care.",
+          "date": "2026-11-17",
+          "source": {
+            "title": "Kelly, Kennedy Introduce Bipartisan Bill to Stop Insurance Companies from Reversing Coverage of Completed Medical Care",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-kennedy-introduce-bipartisan-bill-to-stop-insurance-companies-from-reversing-coverage-of-completed-medical-care/"
+          }
+        },
+        {
+          "text": "With 12 colleagues, introduced the New PACT for Iran Veterans Act, which would cover Iran veterans under the 2022 PACT Act for toxic-exposure care.",
+          "date": "2026-11-11",
+          "source": {
+            "title": "Kelly, Colleagues Introduce Bill to Expand PACT Act Coverage to Iran War Veterans Exposed to Toxic Substances",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-colleagues-introduce-bill-to-expand-pact-act-coverage-to-iran-war-veterans-exposed-to-toxic-substances/"
+          }
+        },
+        {
+          "text": "Introduced the Aging with Artificial Intelligence Act of 2026 (S. 4916). Its official title: “A bill to address the effects of artificial intelligence-enabled systems, including artificial intelligence chatbots, on older adults, and for other purposes.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2026-06-24",
+          "source": {
+            "title": "S. 4916: Aging with Artificial Intelligence Act of 2026",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4916"
+          }
+        },
+        {
+          "text": "Introduced the LIHEAP Parity Act (S. 1700). Its official title: “A bill to amend the Low-Income Home Energy Assistance Act of 1981 to improve the formula for allotments to States.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2025-05-08",
+          "source": {
+            "title": "S. 1700: LIHEAP Parity Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1700"
+          }
+        },
+        {
+          "text": "Introduced the Preventing Abuse and Neglect of Vulnerable Americans Act of 2024 (S. 5260). Its official title: “A bill to amend title XIX of the Social Security Act to require the Secretary of Health and Human Services to make certain information available on a public website relating to intermediate care facilities for individuals with intellectual disabilities certified for participation under the Medicaid program, and for other purposes.” Latest action: referred to the Committee on Finance.",
+          "date": "2024-09-25",
+          "source": {
+            "title": "S. 5260: Preventing Abuse and Neglect of Vulnerable Americans Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5260"
+          }
+        },
+        {
+          "text": "Introduced the FORWARD Act of 2023 (S. 3464). Its official title: “A bill to support endemic fungal disease research, incentivize fungal vaccine development, discover new antifungal therapies and diagnostics, and for other purposes.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2023-12-12",
+          "source": {
+            "title": "S. 3464: FORWARD Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3464"
+          }
+        },
+        {
+          "text": "Introduced S. 3220. Official summary: This bill expands the priority-review voucher program for tropical diseases to include coccidioidomycosis (also known as Valley fever). A voucher entitles the holder to have a future new drug or biological product application acted upon by the Food and Drug Administration within six months. Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2023-11-02",
+          "source": {
+            "title": "S. 3220: A bill to expand the tropical disease product priority review voucher program to encourage",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3220"
+          }
+        }
+      ],
+      "votes": [
+        {
+          "text": "Voted Nay on passage of H.R. 1, the One Big Beautiful Bill Act. It passed 50-50 with the Vice President breaking the tie.",
+          "date": "2025-07-01",
+          "source": {
+            "title": "Roll Call Vote 372, H.R. 1",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.htm"
+          }
+        }
+      ],
+      "statements": []
+    },
+    "immigration": {
+      "summary": "Voted Yea on the 2025 Laken Riley Act.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced the Nicholas Douglas Quets Border Travel Safety Act (S. 4273). Its official title: “A bill to install and maintain warning signage informing travelers of dangerous areas or routes near the southern border of the United States that have been identified in relevant Department of State Travel Advisories.” Latest action: referred to the Committee on Homeland Security and Governmental Affairs.",
+          "date": "2026-03-26",
+          "source": {
+            "title": "S. 4273: Nicholas Douglas Quets Border Travel Safety Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4273"
+          }
+        },
+        {
+          "text": "Introduced the Stop Excessive Force in Immigration Act of 2026 (S. 3683). Its official title: “A bill to establish clear standards, training requirements, and reporting relating to immigration enforcement personnel.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2026-01-15",
+          "source": {
+            "title": "S. 3683: Stop Excessive Force in Immigration Act of 2026",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3683"
+          }
+        }
+      ],
+      "votes": [
+        {
+          "text": "Voted Yea on passage of S. 5, the Laken Riley Act, which requires the Department of Homeland Security to take into custody certain noncitizens charged with specified crimes. It passed 64-35.",
+          "date": "2025-01-20",
+          "source": {
+            "title": "Roll Call Vote 7, S. 5",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.htm"
+          }
+        }
+      ],
+      "statements": []
+    },
+    "foreign-policy": {
+      "summary": "Voted Yea on the fiscal 2024 and fiscal 2026 defense authorization bills. Supports Ukraine aid and Russia sanctions, and has criticized how the administration began the Iran war.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced the No Public Executions in America Act (S. 5686). Its official title: “A bill to prohibit recording or broadcasting military executions and to prohibit the use of Federal funds for public executions.” Latest action: referred to the Committee on Armed Services under authority of the order of the Senate of 09/30/2026.",
+          "date": "2026-10-15",
+          "source": {
+            "title": "S. 5686: No Public Executions in America Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5686"
+          }
+        },
+        {
+          "text": "Introduced the Reaffirming Extended Nuclear Deterrence Act of 2026 (S. 5623). Its official title: “A bill to express the sense of Congress reaffirming extended nuclear deterrence.” Latest action: referred to the Committee on Foreign Relations.",
+          "date": "2026-09-30",
+          "source": {
+            "title": "S. 5623: Reaffirming Extended Nuclear Deterrence Act of 2026",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5623"
+          }
+        },
+        {
+          "text": "Was among more than 60 senators who introduced the Sanctioning Russia Act of 2026, which would strengthen sanctions on Russia and on major purchasers of Russian oil and gas. It passed the Senate 86-11.",
+          "date": "2026-08-07",
+          "source": {
+            "title": "Kelly Statement on Senate Passage of Bipartisan Russia Sanctions Legislation",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-statement-on-senate-passage-of-bipartisan-russia-sanctions-legislation/"
+          }
+        },
+        {
+          "text": "With colleagues from both parties, introduced legislation to encourage NATO allies to invest more in Ukraine’s defense and to expand the U.S. defense industrial base’s capacity.",
+          "date": "2026-07-30",
+          "source": {
+            "title": "Kelly, Colleagues Introduce Bipartisan Legislation to Support Ukrainian Defense ",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-colleagues-introduce-bipartisan-legislation-to-support-ukrainian-defense/"
+          }
+        },
+        {
+          "text": "Introduced the WARP Act of 2026 (S. 4683). Its official title: “A bill to require the Secretary of Defense to assess the effects of artificial intelligence integration on warfighter effectiveness, skill retention, and operational readiness, and for other purposes.” Latest action: referred to the Committee on Armed Services.",
+          "date": "2026-06-04",
+          "source": {
+            "title": "S. 4683: WARP Act of 2026",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4683"
+          }
+        },
+        {
+          "text": "Introduced the Ultimate Human Responsibility in Defense Systems Act of 2026 (S. 4682). Its official title: “A bill to establish requirements for human judgment in the use of force by autonomous weapon systems used by the Department of Defense, and for other purposes.” Latest action: referred to the Committee on Armed Services.",
+          "date": "2026-06-04",
+          "source": {
+            "title": "S. 4682: Ultimate Human Responsibility in Defense Systems Act of 2026",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4682"
+          }
+        },
+        {
+          "text": "Introduced S.J.Res. 161. Official summary: This joint resolution directs the President to remove U.S. Armed Forces from hostilities within or against Iran unless a declaration of war or authorization to use military force for such purpose has been enacted. Latest action: referred to the Committee on Foreign Relations.",
+          "date": "2026-04-13",
+          "source": {
+            "title": "S.J.Res. 161: A joint resolution to direct the removal of United States Armed Forces from hostilities wi",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/161"
+          }
+        },
+        {
+          "text": "Introduced the PEACE Act (S. 4278). Its official title: “A bill to prohibit funding for the Board of Peace that is not authorized by Congress, and for other purposes.” Latest action: referred to the Committee on Foreign Relations.",
+          "date": "2026-04-13",
+          "source": {
+            "title": "S. 4278: PEACE Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4278"
+          }
+        },
+        {
+          "text": "Introduced the Nicholas Douglas Quets United States-Mexico Rapid Response for Victims of Crime Act (S. 4270). Its official title: “A bill to provide for the establishment of a binational rapid response protocol for serious crimes committed against United States citizens in Mexico, and for other purposes.” Latest action: referred to the Committee on Foreign Relations.",
+          "date": "2026-03-26",
+          "source": {
+            "title": "S. 4270: Nicholas Douglas Quets United States-Mexico Rapid Response for Victims of Crime Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4270"
+          }
+        },
+        {
+          "text": "Introduced S.Res. 662. Its official title: “A resolution honoring the life and service of United States Marine Corps veteran Nicholas Douglas Quets, expressing condolences to his family, and condemning cartel violence.” Latest action: Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: CR S5186).",
+          "date": "2026-03-26",
+          "source": {
+            "title": "S.Res. 662: A resolution honoring the life and service of United States Marine Corps veteran Nicholas ",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/662"
+          }
+        }
+      ],
+      "votes": [
+        {
+          "text": "Voted Yea on passage of S. 2226, the fiscal year 2024 National Defense Authorization Act. It passed 86-11.",
+          "date": "2023-07-27",
+          "source": {
+            "title": "Roll Call Vote 212, S. 2226",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00212.htm"
+          }
+        },
+        {
+          "text": "Voted Yea on passage of S. 2296, the fiscal year 2026 National Defense Authorization Act. It passed 77-20.",
+          "date": "2025-10-09",
+          "source": {
+            "title": "Roll Call Vote 570, S. 2296",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00570.htm"
+          }
+        }
+      ],
+      "statements": [
+        {
+          "text": "At a Senate Armed Services hearing, said President Trump and Defense Secretary Hegseth took the country into war with Iran without a clear strategy, and that the Navy must learn from it.",
+          "date": "2026-11-20",
+          "source": {
+            "title": "WATCH: In SASC Hearing, Kelly Says Rushed Iran War with No Strategic Plan Left Navy Unprepared",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/watch-in-sasc-hearing-kelly-says-rushed-iran-war-with-no-strategic-plan-left-navy-unprepared/"
+          }
+        },
+        {
+          "text": "Joined 30 Senate colleagues in a joint statement opposing the Israeli government’s decision to issue tenders for 1,234 housing units in the E1 settlement project.",
+          "date": "2026-08-28",
+          "source": {
+            "title": "Kelly, Colleagues Oppose Israeli Government’s E1 Settlement Tenders   ",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-colleagues-oppose-israeli-governments-e1-settlement-tenders/"
+          }
+        }
+      ],
+      "more_policy": 9
+    },
+    "education": {
+      "summary": "Introduced the Keep Public Funds in Public Schools Act to repeal the federal school voucher tax credit. Joined 100+ lawmakers urging the FCC not to cut the E-Rate school internet program.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Joined Sen. Markey and more than 100 lawmakers in urging the FCC to withdraw a proposal to eliminate or limit the E-Rate program, which helps schools and libraries afford internet access.",
+          "date": "2026-10-22",
+          "source": {
+            "title": "Kelly, Colleagues Push Back Against Trump Administration Proposal to Cut Internet Access for Schools and Libraries  ",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-colleagues-push-back-against-trump-administration-proposal-to-cut-internet-access-for-schools-and-libraries/"
+          }
+        },
+        {
+          "text": "Introduced the Keep Public Funds in Public Schools Act, which would repeal the federal voucher tax credit program created under H.R. 1. The credit is up to $1,700 for donations to scholarship-granting organizations, including for private and religious schools.",
+          "date": "2026-10-16",
+          "source": {
+            "title": "Kelly, Grijalva Blast Trump Administration’s Push for National School Voucher Program",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-grijalva-blast-trump-administrations-push-for-national-school-voucher-program/"
+          }
+        },
+        {
+          "text": "Introduced the UNPLUGGED Schools Grant Act of 2026 (S. 5620). Its official title: “A bill to amend title IV of the Elementary and Secondary Education Act of 1965 to establish the UNPLUGGED Schools Grant Program, and for other purposes.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2026-09-30",
+          "source": {
+            "title": "S. 5620: UNPLUGGED Schools Grant Act of 2026",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5620"
+          }
+        },
+        {
+          "text": "Introduced the Educators for America Act (S. 5029). Its official title: “A bill to amend the requirements for teaching residency programs under part A of title II of the Higher Education Act of 1965.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2026-07-16",
+          "source": {
+            "title": "S. 5029: Educators for America Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5029"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": []
+    },
+    "public-safety": {
+      "summary": "Has pressed the Justice Department over its decisions on gun laws, including handgun sales to people under 21 and the National Firearms Act.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced the EdCOPS Act of 2025 (S. 1752). Its official title: “A bill to amend the Omnibus Crime Control and Safe Streets Act of 1968 to provide education assistance to public safety officers, and for other purposes.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2025-05-14",
+          "source": {
+            "title": "S. 1752: EdCOPS Act of 2025",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1752"
+          }
+        },
+        {
+          "text": "Introduced the Youth Substance Use Prevention and Awareness Act (S. 1611). Its official title: “A bill to promote public service announcement campaigns targeted at youth substance use prevention, and for other purposes.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2025-05-06",
+          "source": {
+            "title": "S. 1611: Youth Substance Use Prevention and Awareness Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1611"
+          }
+        },
+        {
+          "text": "Introduced the HIDTA Enhancement Act (S. 767). Its official title: “A bill to amend the Office of National Drug Control Prevention Act of 1998 to include new requirements for assessments and reports, and for other purposes.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2025-02-27",
+          "source": {
+            "title": "S. 767: HIDTA Enhancement Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/767"
+          }
+        },
+        {
+          "text": "Introduced the Combating Cartels on Social Media Act of 2025 (S. 150). Official summary: This bill requires the Departments of Homeland Security, Justice, and State to combat the use of social media by transnational criminal organizations to recruit individuals in the United States for illicit activities. Latest action: referred to the Committee on Homeland Security and Governmental Affairs.",
+          "date": "2025-01-17",
+          "source": {
+            "title": "S. 150: Combating Cartels on Social Media Act of 2025",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/150"
+          }
+        },
+        {
+          "text": "Introduced the HIDTA Enhancement Act (S. 5270). Its official title: “A bill to amend the Office of National Drug Control Prevention Act of 1998 to include new requirements for assessments and reports, and for other purposes.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2024-09-25",
+          "source": {
+            "title": "S. 5270: HIDTA Enhancement Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5270"
+          }
+        },
+        {
+          "text": "Introduced the EMBER Act (S. 4628). Its official title: “A bill to improve wildfire mitigation, management, and recovery, and for other purposes.” Latest action: referred to the Committee on Agriculture, Nutrition, and Forestry.",
+          "date": "2024-06-20",
+          "source": {
+            "title": "S. 4628: EMBER Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4628"
+          }
+        },
+        {
+          "text": "Introduced the EdCOPS Act of 2024 (S. 4450). Its official title: “A bill to amend the Omnibus Crime Control and Safe Streets Act of 1968 to provide education assistance to public safety officers, and for other purposes.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2024-06-04",
+          "source": {
+            "title": "S. 4450: EdCOPS Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4450"
+          }
+        },
+        {
+          "text": "Introduced the No Work with Adversaries Act of 2023 (S. 3228). Its official title: “A bill to prohibit certain members and former members of the Armed Forces from accepting employment with government entities of the People's Republic of China or the Russian Federation.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2023-11-06",
+          "source": {
+            "title": "S. 3228: No Work with Adversaries Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3228"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [
+        {
+          "text": "With Sens. Murphy and Schiff, asked the Attorney General to explain the Justice Department’s decision to stop enforcing a federal law that bars licensed dealers from selling handguns to people under 21.",
+          "date": "2026-10-19",
+          "source": {
+            "title": "Kelly, Murphy, Schiff Demand Answers from Trump Administration Over Decision to Allow Handgun Sales to Teenagers",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-murphy-schiff-demand-answers-from-trump-administration-over-decision-to-allow-handgun-sales-to-teenagers/"
+          }
+        },
+        {
+          "text": "With 12 colleagues, wrote to the Attorney General criticizing the Justice Department’s refusal to seek immediate appeal of a ruling striking down key National Firearms Act requirements.",
+          "date": "2026-09-05",
+          "source": {
+            "title": "Kelly, Colleagues Condemn DOJ’s Failure to Vigorously Defend Fundamental Gun Violence Prevention Law ",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-colleagues-condemn-dojs-failure-to-vigorously-defend-fundamental-gun-violence-prevention-law/"
+          }
+        }
+      ]
+    },
+    "energy-climate": {
+      "summary": "Has advanced bipartisan bills on wildfire prevention, nuclear fuel and groundwater research along the U.S.-Mexico border.",
+      "position": [],
+      "policy": [
+        {
+          "text": "With Sen. Cornyn (R-TX), introduced the Transboundary Aquifer Assessment Program Act to reauthorize and expand federal support for groundwater research in U.S.-Mexico border communities. It passed the Energy and Natural Resources Committee.",
+          "date": "2026-10-01",
+          "source": {
+            "title": "Kelly’s Bipartisan Bill to Improve Groundwater Research Along the U.S.-Mexico Border Clears Committee ",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kellys-bipartisan-bill-to-improve-groundwater-research-along-the-u-s-mexico-border-clears-committee/"
+          }
+        },
+        {
+          "text": "His Wildfire Emissions Prevention Act, which would make prescribed fires easier to use against catastrophic wildfires, and his MORE American Fuel Act advanced out of the Senate Environment and Public Works Committee.",
+          "date": "2026-09-16",
+          "source": {
+            "title": "Kelly’s Bipartisan Wildfire Prevention & Nuclear Fuel Bills Advance Out of Committee ",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kellys-bipartisan-wildfire-prevention-nuclear-fuel-bills-advance-out-of-committee/"
+          }
+        },
+        {
+          "text": "Introduced the MORE American Fuel Act of 2026 (S. 5249). Its official title: “A bill to amend the Atomic Energy Act of 1954 to align the licensing of uranium enrichment facilities with other fuel cycle facilities under that Act, and for other purposes.” Latest action: Held at the desk.",
+          "date": "2026-08-05",
+          "source": {
+            "title": "S. 5249: MORE American Fuel Act of 2026",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5249"
+          }
+        },
+        {
+          "text": "Introduced the Community Water Project Acceleration Act (S. 4120). Its official title: “A bill to designate certain categorical exclusions for water resources development projects, and for other purposes.” Latest action: referred to the Committee on Environment and Public Works.",
+          "date": "2026-03-17",
+          "source": {
+            "title": "S. 4120: Community Water Project Acceleration Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4120"
+          }
+        },
+        {
+          "text": "Introduced the Legacy Mine Cleanup Act of 2025 (S. 2741). Its official title: “A bill to establish within the Environmental Protection Agency the Office of Mountains, Deserts, and Plains, and for other purposes.” Latest action: Held at the desk.",
+          "date": "2025-09-09",
+          "source": {
+            "title": "S. 2741: Legacy Mine Cleanup Act of 2025",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2741"
+          }
+        },
+        {
+          "text": "Introduced the Legacy Mine Cleanup Act of 2024 (S. 3858). Official summary: This bill establishes an office within the Environmental Protection Agency (EPA) to coordinate the EPA’s response actions at abandoned mine sites and establish and disseminate best practices for mine site response actions. Latest action: Held at the desk.",
+          "date": "2024-02-29",
+          "source": {
+            "title": "S. 3858: Legacy Mine Cleanup Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3858"
+          }
+        },
+        {
+          "text": "Introduced the HYDRO Act of 2024 (S. 3581). Its official title: “A bill to direct the Administrator of the Western Area Power Administration to reduce rates for firm electric service customers due to shortfalls in generation from certain Bureau of Reclamation hydroelectric facilities, and for other purposes.” Latest action: referred to the Committee on Energy and Natural Resources.",
+          "date": "2024-01-11",
+          "source": {
+            "title": "S. 3581: HYDRO Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3581"
+          }
+        },
+        {
+          "text": "Introduced the Building Chips in America Act of 2023 (S. 2228). Official summary: This bill modifies and limits the review of certain semiconductor (i.e., microchip) projects under the National Environmental Policy Act of 1969 (NEPA) and the National Historic Preservation Act (NHPA). Latest action: Became Public Law No: 118-105.",
+          "date": "2023-07-11",
+          "source": {
+            "title": "S. 2228: Building Chips in America Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2228"
+          }
+        },
+        {
+          "text": "Introduced the Udall Foundation Reauthorization Act of 2023 (S. 1311). Official summary: This bill reauthorizes through FY2028 the Morris K. Udall and Stewart L. Udall Foundation, its Environmental Dispute Resolution Fund, and the foundation's support for training of health care and public policy professionals through the Native Nations Institute. Latest action: Held at the desk.",
+          "date": "2023-04-26",
+          "source": {
+            "title": "S. 1311: Udall Foundation Reauthorization Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1311"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": []
+    },
+    "reproductive-rights": {
+      "summary": "Supports abortion and contraception access. Voted Yea in 2024 on motions to take up bills protecting IVF and contraception. Joined the Democratic resolution affirming that the abortion pill mifepristone is safe.",
+      "position": [],
+      "policy": [],
+      "votes": [
+        {
+          "text": "Voted Yea on cloture on the motion to proceed to S. 4445, a bill to protect and expand nationwide access to fertility treatment, including in vitro fertilization. It was rejected 48-47; 60 votes were required.",
+          "date": "2024-06-13",
+          "source": {
+            "title": "Roll Call Vote 197, S. 4445",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00197.htm"
+          }
+        },
+        {
+          "text": "Voted Yea on cloture on the motion to proceed to S. 4381, a bill to protect an individual’s ability to access contraceptives. It was rejected 51-39; 60 votes were required.",
+          "date": "2024-06-05",
+          "source": {
+            "title": "Roll Call Vote 190, S. 4381",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00190.htm"
+          }
+        }
+      ],
+      "statements": [
+        {
+          "text": "Joined the Senate Democratic caucus in reintroducing a resolution affirming that the abortion medication mifepristone is safe and effective.",
+          "date": "2026-05-14",
+          "source": {
+            "title": "Ahead of SCOTUS Ruling, Entire Senate Democratic Caucus Backs Resolution Affirming Abortion Pill as Safe, Effective   ",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/ahead-of-scotus-ruling-entire-senate-democratic-caucus-backs-resolution-affirming-abortion-pill-as-safe-effective/"
+          }
+        },
+        {
+          "text": "Said of the Dobbs ruling on its second anniversary that it “took reproductive rights in our country decades backward.”",
+          "date": "2024-06-24",
+          "source": {
+            "title": "Kelly Statement on Dobbs Ruling Second Anniversary",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-statement-on-dobbs-ruling-second-anniversary/"
+          }
+        },
+        {
+          "text": "Joined Sen. Blumenthal, Rep. Takano and 228 other lawmakers urging the VA to rescind a proposed rule to ban abortions for veterans.",
+          "date": "2025-09-09",
+          "source": {
+            "title": "Kelly, Colleagues Demand Trump VA Rescind Dangerous New Proposed Rule to Ban Life-Saving Abortions for Veterans",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-colleagues-demand-trump-va-rescind-dangerous-new-proposed-rule-to-ban-life-saving-abortions-for-veterans/"
+          }
+        }
+      ]
+    },
+    "ai-technology": {
+      "summary": "Unveiled a safety and security framework for the most advanced AI models and introduced a bill to fund worker support from AI companies. Voted Yea to strike an AI provision from H.R. 1.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Unveiled a Safety and Security Framework for Frontier AI, which would set safety standards for powerful models, use independent examiners to assess national security risks, and require testing for AI used in military operations.",
+          "date": "2026-11-17",
+          "source": {
+            "title": "Kelly Unveils Framework to Protect Americans from Most Advanced AI Models   ",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-unveils-framework-to-protect-americans-from-most-advanced-ai-models/"
+          }
+        },
+        {
+          "text": "Introduced the Make AI Work for Americans Act, which would create a federal trust fund to support workers and communities, paid for by companies that benefit most from AI.",
+          "date": "2026-09-25",
+          "source": {
+            "title": "Support Rolls in from Academic Experts, AI Researchers for Kelly’s Make AI Work for Americans Act ",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/support-rolls-in-from-academic-experts-ai-researchers-for-kellys-make-ai-work-for-americans-act/"
+          }
+        },
+        {
+          "text": "Introduced S.Res. 792. Its official title: “A resolution designating June 30, 2026, as \"Asteroid Day\".” Latest action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S3194; text: CR S3217-3218).",
+          "date": "2026-06-24",
+          "source": {
+            "title": "S.Res. 792: A resolution designating June 30, 2026, as \"Asteroid Day\".",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/792"
+          }
+        },
+        {
+          "text": "Introduced the Artemis II Congressional Gold Medal Act (S. 4909). Its official title: “A bill to award a Congressional Gold Medal to each of the crew members of the Artemis II Mission in recognition of their contributions in advancing the human exploration of space to new heights, and for other purposes.” Latest action: referred to the Committee on Banking, Housing, and Urban Affairs.",
+          "date": "2026-06-24",
+          "source": {
+            "title": "S. 4909: Artemis II Congressional Gold Medal Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4909"
+          }
+        },
+        {
+          "text": "Introduced the CHIPS Training in America Act of 2026 (S. 4810). Its official title: “A bill to establish a grant program for education related to semiconductor manufacturing and related industries.” Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2026-06-17",
+          "source": {
+            "title": "S. 4810: CHIPS Training in America Act of 2026",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4810"
+          }
+        },
+        {
+          "text": "Introduced S.Res. 302. Its official title: “A resolution designating June 30, 2025 as \"Asteroid Day\".” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2025-06-25",
+          "source": {
+            "title": "S.Res. 302: A resolution designating June 30, 2025 as \"Asteroid Day\".",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/302"
+          }
+        },
+        {
+          "text": "Introduced the Extreme Heat Economic Study Act of 2025 (S. 1743). Its official title: “A bill to require the Under Secretary of Commerce for Oceans and Atmosphere to conduct an economic impact study of the financial costs of extreme heat, and for other purposes.” Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2025-05-13",
+          "source": {
+            "title": "S. 1743: Extreme Heat Economic Study Act of 2025",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1743"
+          }
+        },
+        {
+          "text": "Introduced the Consumers LEARN AI Act (S. 4838). Its official title: “A bill to direct the Secretary of Commerce to develop a national strategy regarding artificial intelligence consumer literacy and conduct a national artificial intelligence consumer literacy campaign.” Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2024-07-30",
+          "source": {
+            "title": "S. 4838: Consumers LEARN AI Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4838"
+          }
+        },
+        {
+          "text": "Introduced the CHIPS Training in America Act of 2024 (S. 4657). Its official title: “A bill to establish a grant program for education related to semiconductor manufacturing and related industries.” Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2024-07-10",
+          "source": {
+            "title": "S. 4657: CHIPS Training in America Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4657"
+          }
+        }
+      ],
+      "votes": [
+        {
+          "text": "Voted Yea on the Blackburn amendment (S.Amdt. 2814) to H.R. 1 to strike the section relating to support for artificial intelligence. It was agreed to 99-1.",
+          "date": "2025-07-01",
+          "source": {
+            "title": "Roll Call Vote 363, S.Amdt. 2814 to H.R. 1",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00363.htm"
+          }
+        }
+      ],
+      "statements": []
+    },
+    "democracy": {
+      "summary": "Has joined Senate Democrats in demanding that the administration halt voter roll purges, stop federal efforts affecting the 2026 midterms, and withdraw a census rule.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced the Ban Corporate PACs Act (S. 2515). Official summary: This bill prohibits for-profit corporations from establishing or operating a separate segregated political fund (commonly known as a political action committee or PAC). Existing funds must terminate not later than one year after the date of enactment of this bill. Latest action: referred to the Committee on Rules and Administration.",
+          "date": "2025-07-29",
+          "source": {
+            "title": "S. 2515: Ban Corporate PACs Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2515"
+          }
+        },
+        {
+          "text": "Introduced S. 2319. Its official title: “A bill to designate the Federal building located at 300 West Congress Street in Tucson, Arizona, as the \"Raul M. Grijalva Federal Building\".” Latest action: Placed on Senate Legislative Calendar under General Orders. Calendar No. 227.",
+          "date": "2025-07-17",
+          "source": {
+            "title": "S. 2319: A bill to designate the Federal building located at 300 West Congress Street in Tucson, Ar",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2319"
+          }
+        },
+        {
+          "text": "Introduced the Ban Corporate PACs Act (S. 3599). Official summary: This bill prohibits for-profit corporations from establishing or operating a separate segregated political fund (commonly known as a political action committee or PAC). Existing funds must terminate not later than one year after the date of enactment of this bill. Latest action: referred to the Committee on Rules and Administration.",
+          "date": "2024-01-17",
+          "source": {
+            "title": "S. 3599: Ban Corporate PACs Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3599"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [
+        {
+          "text": "With Sen. Padilla and 26 colleagues, demanded the administration follow the National Voter Registration Act’s 90-day quiet period that bars large-scale voter purges before an election.",
+          "date": "2026-08-06",
+          "source": {
+            "title": "Kelly, Colleagues Demand Trump Administration Stop Illegal Voter Roll Purges Before Election Day ",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-colleagues-demand-trump-administration-stop-illegal-voter-roll-purges-before-election-day/"
+          }
+        },
+        {
+          "text": "With 33 Senate Democrats, demanded the Homeland Security Secretary halt the Department’s efforts to assert federal control over the 2026 midterm elections.",
+          "date": "2026-09-28",
+          "source": {
+            "title": "Kelly, Colleagues Demand that DHS Halt 2026 Election Interference Efforts     ",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-colleagues-demand-that-dhs-halt-2026-election-interference-efforts/"
+          }
+        },
+        {
+          "text": "With 25 colleagues from both parties, demanded the Census Bureau rescind a proposed rule that would exclude certain non-citizens from census counts. They say it violates the Constitution.",
+          "date": "2026-11-03",
+          "source": {
+            "title": "Kelly, Colleagues Demand Census Bureau Rescind Proposed Rule That Violates Constitution",
+            "publisher": "Office of Sen. Mark Kelly",
+            "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-colleagues-demand-census-bureau-rescind-proposed-rule-that-violates-constitution/"
+          }
+        }
+      ]
+    }
+  }
+}

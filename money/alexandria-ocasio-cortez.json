@@ -1,0 +1,507 @@
+[
+ {
+  "year": 2026,
+  "office": "U.S. House",
+  "raised": 38029039,
+  "small_individuals": 24360785,
+  "large_individuals": 12880093,
+  "pacs": 45550,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 742610,
+  "spent": 24188385,
+  "cash": 17575301,
+  "from_date": "2025-01-01",
+  "through": "2026-10-14",
+  "url": "https://www.fec.gov/data/candidate/H8NY15148/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 48949
+   },
+   {
+    "employer": "MICROSOFT",
+    "total": 20109
+   },
+   {
+    "employer": "APPLE",
+    "total": 14163
+   },
+   {
+    "employer": "AMAZON",
+    "total": 12804
+   },
+   {
+    "employer": "NYU",
+    "total": 12695
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Allen Y. Liu",
+    "city": "Saratoga",
+    "state": "CA",
+    "total": 9500
+   },
+   {
+    "name": "Bruce Golden",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 7000
+   },
+   {
+    "name": "Michelle Mercer",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 7000
+   },
+   {
+    "name": "Conrad Zbikowski",
+    "city": "Minneapolis",
+    "state": "MN",
+    "total": 7000
+   },
+   {
+    "name": "Wyman Fowler",
+    "city": "Lancaster",
+    "state": "PA",
+    "total": 7000
+   },
+   {
+    "name": "Maggie Laucius",
+    "city": "Brooklyn",
+    "state": "NY",
+    "total": 7000
+   },
+   {
+    "name": "Richard Wells",
+    "city": "San Antonio",
+    "state": "TX",
+    "total": 7000
+   },
+   {
+    "name": "Susan Cielinski",
+    "city": "Saunderstown",
+    "state": "RI",
+    "total": 7000
+   },
+   {
+    "name": "Lincoln Robinson",
+    "city": "Torrance",
+    "state": "CA",
+    "total": 7000
+   },
+   {
+    "name": "Madelyn Jackrel",
+    "city": "Pacific Palisades",
+    "state": "CA",
+    "total": 7000
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2024,
+  "office": "U.S. House",
+  "raised": 15299236,
+  "small_individuals": 10602414,
+  "large_individuals": 4264081,
+  "pacs": 44883,
+  "parties": 0,
+  "self_funded": 20,
+  "other": 387838,
+  "spent": 16716493,
+  "cash": 3734647,
+  "from_date": "2023-01-01",
+  "through": "2024-12-31",
+  "url": "https://www.fec.gov/data/candidate/H8NY15148/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 19315
+   },
+   {
+    "employer": "LANCASTER-LEBANON INTERMEDIATE UNIT 13",
+    "total": 7500
+   },
+   {
+    "employer": "MICROSOFT",
+    "total": 6927
+   },
+   {
+    "employer": "RSTUDIO PBC",
+    "total": 6600
+   },
+   {
+    "employer": "MCARTHURGLEN",
+    "total": 6600
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Genevieve Guenther",
+    "city": "New York",
+    "state": "NY",
+    "total": 6600
+   },
+   {
+    "name": "Neal Cardwell",
+    "city": "New York",
+    "state": "NY",
+    "total": 6600
+   },
+   {
+    "name": "Joseph Kaempfer",
+    "city": "Mc Lean",
+    "state": "VA",
+    "total": 6600
+   },
+   {
+    "name": "Elizabeth Simons",
+    "city": "Atherton",
+    "state": "CA",
+    "total": 6600
+   },
+   {
+    "name": "Ambreen Jamal",
+    "city": "Los Gatos",
+    "state": "CA",
+    "total": 6600
+   },
+   {
+    "name": "Ananda Lima",
+    "city": "Chicago",
+    "state": "IL",
+    "total": 5000
+   },
+   {
+    "name": "Wyman Fowler",
+    "city": "Lancaster",
+    "state": "PA",
+    "total": 5000
+   },
+   {
+    "name": "Charles Cohon",
+    "city": "Morton Grove",
+    "state": "IL",
+    "total": 3300
+   },
+   {
+    "name": "Adam Tarshis",
+    "city": "Los Angeles",
+    "state": "CA",
+    "total": 3300
+   },
+   {
+    "name": "Lindsay M. Mickles",
+    "city": "Penngrove",
+    "state": "CA",
+    "total": 3300
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2022,
+  "office": "U.S. House",
+  "raised": 12471243,
+  "small_individuals": 8271281,
+  "large_individuals": 3910643,
+  "pacs": 54935,
+  "parties": 0,
+  "self_funded": 19,
+  "other": 234366,
+  "spent": 11344695,
+  "cash": 5151904,
+  "from_date": "2021-01-01",
+  "through": "2022-12-31",
+  "url": "https://www.fec.gov/data/candidate/H8NY15148/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 27049
+   },
+   {
+    "employer": "MICROSOFT",
+    "total": 10577
+   },
+   {
+    "employer": "APPLE",
+    "total": 9483
+   },
+   {
+    "employer": "UMD",
+    "total": 9400
+   },
+   {
+    "employer": "AMAZON",
+    "total": 9220
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Alton Arnall Thomasson",
+    "city": "Atlanta",
+    "state": "GA",
+    "total": 13400
+   },
+   {
+    "name": "Kristen Morgan",
+    "city": "Fairborn",
+    "state": "OH",
+    "total": 10700
+   },
+   {
+    "name": "David G. Bunting",
+    "city": "Summit",
+    "state": "NJ",
+    "total": 10000
+   },
+   {
+    "name": "Wendy Vanden Heuvel",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 8700
+   },
+   {
+    "name": "Jeannie Park",
+    "city": "New York",
+    "state": "NY",
+    "total": 5800
+   },
+   {
+    "name": "Bob Trahan",
+    "city": "Hillsborough",
+    "state": "CA",
+    "total": 5800
+   },
+   {
+    "name": "Lonna Speer",
+    "city": "Santa Cruz",
+    "state": "CA",
+    "total": 5800
+   },
+   {
+    "name": "David Barrett",
+    "city": "West Hartford",
+    "state": "CT",
+    "total": 5778
+   },
+   {
+    "name": "Karla Jurvetson",
+    "city": "Los Altos",
+    "state": "CA",
+    "total": 5600
+   },
+   {
+    "name": "Jack Zarin-rosenfeld",
+    "city": "New York",
+    "state": "NY",
+    "total": 5600
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2020,
+  "office": "U.S. House",
+  "raised": 21166404,
+  "small_individuals": 16444866,
+  "large_individuals": 4232825,
+  "pacs": 60690,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 428023,
+  "spent": 17506285,
+  "cash": 4025356,
+  "from_date": "2019-01-01",
+  "through": "2020-12-31",
+  "url": "https://www.fec.gov/data/candidate/H8NY15148/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 30196
+   },
+   {
+    "employer": "AMAZON",
+    "total": 13035
+   },
+   {
+    "employer": "APPLE",
+    "total": 12458
+   },
+   {
+    "employer": "UMD",
+    "total": 7992
+   },
+   {
+    "employer": "MICROSOFT",
+    "total": 7792
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "David Roush",
+    "city": "New York",
+    "state": "NY",
+    "total": 7400
+   },
+   {
+    "name": "Jon Cryer",
+    "city": "Santa Clarita",
+    "state": "CA",
+    "total": 5600
+   },
+   {
+    "name": "David Ratner",
+    "city": "Edina",
+    "state": "MN",
+    "total": 5600
+   },
+   {
+    "name": "Jack Zarin-rosenfeld",
+    "city": "New York",
+    "state": "NY",
+    "total": 5600
+   },
+   {
+    "name": "Domingo Garcia",
+    "city": "Dallas",
+    "state": "TX",
+    "total": 5600
+   },
+   {
+    "name": "S. Sonjia Smith",
+    "city": "Charlottesville",
+    "state": "VA",
+    "total": 5600
+   },
+   {
+    "name": "Amro Nahas",
+    "city": "Rochester",
+    "state": "NY",
+    "total": 5600
+   },
+   {
+    "name": "Russell Cramer",
+    "city": "New York",
+    "state": "NY",
+    "total": 5600
+   },
+   {
+    "name": "Juri Jinnai",
+    "city": "New York",
+    "state": "NY",
+    "total": 5600
+   },
+   {
+    "name": "Natalie Elsberg",
+    "city": "New York",
+    "state": "NY",
+    "total": 5400
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2018,
+  "office": "U.S. House",
+  "raised": 2147896,
+  "small_individuals": 1295933,
+  "large_individuals": 749453,
+  "pacs": 77618,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 24893,
+  "spent": 1782302,
+  "cash": 365237,
+  "from_date": "2017-05-16",
+  "through": "2018-12-31",
+  "url": "https://www.fec.gov/data/candidate/H8NY15148/",
+  "top_employers": [
+   {
+    "employer": "COLUMBIA UNIVERSITY",
+    "total": 6050
+   },
+   {
+    "employer": "THE HART GROUP",
+    "total": 5400
+   },
+   {
+    "employer": "HOMEBREW",
+    "total": 5400
+   },
+   {
+    "employer": "SELENDY & GAY PLLC",
+    "total": 5000
+   },
+   {
+    "employer": "ADVANCED BIOTECH",
+    "total": 4000
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Natalie Elsberg",
+    "city": "New York",
+    "state": "NY",
+    "total": 5400
+   },
+   {
+    "name": "Howard Klein",
+    "city": "Los Angeles",
+    "state": "CA",
+    "total": 5000
+   },
+   {
+    "name": "Jennifer Selendy",
+    "city": "New York",
+    "state": "NY",
+    "total": 4000
+   },
+   {
+    "name": "Seth Pyenson",
+    "city": "Convent Station",
+    "state": "NJ",
+    "total": 3000
+   },
+   {
+    "name": "Simone Manganelli",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 2700
+   },
+   {
+    "name": "John Wolthiis",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 2700
+   },
+   {
+    "name": "Scot White",
+    "city": "Mckinney",
+    "state": "TX",
+    "total": 2700
+   },
+   {
+    "name": "Martin A White",
+    "city": "New York",
+    "state": "NY",
+    "total": 2700
+   },
+   {
+    "name": "Wolfgang Wander",
+    "city": "Setauket",
+    "state": "NY",
+    "total": 2700
+   },
+   {
+    "name": "Hunter Walk",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 2700
+   }
+  ],
+  "top_donors_min_gift": 2000
+ }
+]

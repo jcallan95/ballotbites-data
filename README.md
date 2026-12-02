@@ -1,0 +1,27 @@
+# Ballot Bites data
+
+The public data behind [ballotbites.com](https://ballotbites.com). The site reads these files live, so a change here goes live in about 5 minutes with no site rebuild.
+
+## What is here
+| Path | What it holds |
+|---|---|
+| `people.json` | Each person: name, photo, party, state, "The Bite", links to official records |
+| `profiles/<slug>.json` | The 10 issues for each person (summary, stated positions, policies, votes, statements), every entry with a dated source |
+| `votes/<slug>.json`, `key_votes.json` | Key roll-call votes and how each person voted |
+| `money/<slug>.json` | Campaign totals and top donors from FEC filings |
+| `profiles/README.md` | The editorial rules (neutrality, sources, length) |
+
+`<slug>` is the lowercase name with hyphens, for example `jon-ossoff`.
+
+## How to edit a profile
+1. Open the file on GitHub (for example `profiles/jon-ossoff.json`) and click the pencil icon.
+2. Change the text. Keep the structure: every entry needs `text`, `date` (YYYY-MM-DD) and a `source` with `title`, `publisher` and an `https://` `url`. Each issue `summary` is at most 40 words.
+3. Click **Commit changes**. The live site updates in about 5 minutes (GitHub caches files briefly).
+
+If the JSON is malformed, the site falls back to the copy bundled with the last site deployment, so a typo will not take the page down, but your change will not show. A tool like https://jsonlint.com can check a file before you commit.
+
+## Checking files
+`python3 tools/validate-profiles.py` checks profile structure (sources, dates, summary length). It expects to run from a folder containing `profiles/` and `people.json`.
+
+## What is not here
+Photos live in the website repository (`images/people`), so changing a photo needs a site deployment.

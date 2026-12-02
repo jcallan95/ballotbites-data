@@ -1,0 +1,324 @@
+[
+ {
+  "year": 2024,
+  "office": "President",
+  "raised": 1175903792,
+  "small_individuals": 211825627,
+  "large_individuals": 401731729,
+  "pacs": 152322,
+  "parties": 2090,
+  "self_funded": 0,
+  "other": 562192024,
+  "spent": 1176074620,
+  "cash": 1762057,
+  "from_date": "2021-01-01",
+  "through": "2024-12-31",
+  "url": "https://www.fec.gov/data/candidate/P00009423/",
+  "top_employers": [],
+  "top_donors": [],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2022,
+  "office": "U.S. Senate",
+  "raised": 8397400,
+  "small_individuals": 5950433,
+  "large_individuals": 2030127,
+  "pacs": 75287,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 341553,
+  "spent": 9326285,
+  "cash": 0,
+  "from_date": "2017-01-01",
+  "through": "2020-12-31",
+  "url": "https://www.fec.gov/data/candidate/S6CA00584/",
+  "top_employers": [
+   {
+    "employer": "BAD ROBOT PRODUCTIONS",
+    "total": 11200
+   },
+   {
+    "employer": "GOOGLE",
+    "total": 11200
+   },
+   {
+    "employer": "MICROSOFT",
+    "total": 11083
+   },
+   {
+    "employer": "MILLENNIUM DANCE COMPLEX",
+    "total": 6500
+   },
+   {
+    "employer": "WILLIAM MORRIS ENDEAVOR ENTERTAINMENT",
+    "total": 6100
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Yocha Dehe Wintun Nation",
+    "city": "Brooks",
+    "state": "CA",
+    "total": 7700
+   },
+   {
+    "name": "Ellyn Lindsay",
+    "city": "Los Angeles",
+    "state": "CA",
+    "total": 5400
+   },
+   {
+    "name": "Elias Khoury",
+    "city": "Sherwood Frst",
+    "state": "CA",
+    "total": 5400
+   },
+   {
+    "name": "Wendy Jaffe",
+    "city": "Santa Monica",
+    "state": "CA",
+    "total": 5400
+   },
+   {
+    "name": "Manoj Singh",
+    "city": "Short Hills",
+    "state": "NJ",
+    "total": 5000
+   },
+   {
+    "name": "Ivy Archer Winters",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 5000
+   },
+   {
+    "name": "Joss Whedon",
+    "city": "Santa Monica",
+    "state": "CA",
+    "total": 5000
+   },
+   {
+    "name": "Jim Mangia",
+    "city": "Los Angeles",
+    "state": "CA",
+    "total": 5000
+   },
+   {
+    "name": "Gene Duffy",
+    "city": "Atlanta",
+    "state": "GA",
+    "total": 5000
+   },
+   {
+    "name": "Amanda Peet",
+    "city": "Los Angeles",
+    "state": "CA",
+    "total": 4888
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2020,
+  "office": "President",
+  "raised": 43088972,
+  "small_individuals": 15803989,
+  "large_individuals": 23715867,
+  "pacs": 103545,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 3465571,
+  "spent": 42943585,
+  "cash": 145388,
+  "from_date": "2019-01-21",
+  "through": "2020-12-31",
+  "url": "https://www.fec.gov/data/candidate/P00009423/",
+  "top_employers": [
+   {
+    "employer": "KIRKLAND & ELLIS LLP",
+    "total": 95052
+   },
+   {
+    "employer": "GOOGLE",
+    "total": 74558
+   },
+   {
+    "employer": "DLA PIPER",
+    "total": 51724
+   },
+   {
+    "employer": "PAUL WEISS LLP",
+    "total": 48200
+   },
+   {
+    "employer": "PAUL WEISS",
+    "total": 43880
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Kaye Foster",
+    "city": "San Mateo",
+    "state": "CA",
+    "total": 14000
+   },
+   {
+    "name": "Katheryn Hudson",
+    "city": "Sherman Oaks",
+    "state": "CA",
+    "total": 11200
+   },
+   {
+    "name": "Lloyd Braun",
+    "city": "Beverly Hills",
+    "state": "CA",
+    "total": 10800
+   },
+   {
+    "name": "Alfre Woodard Spencer",
+    "city": "Santa Monica",
+    "state": "CA",
+    "total": 10617
+   },
+   {
+    "name": "Mark Mallon",
+    "city": "Cambridge",
+    "state": "MA",
+    "total": 9750
+   },
+   {
+    "name": "Dafna Tapiero",
+    "city": "Chevy Chase",
+    "state": "MD",
+    "total": 8400
+   },
+   {
+    "name": "Fraser Hunter",
+    "city": "New York",
+    "state": "NY",
+    "total": 8400
+   },
+   {
+    "name": "Karla Jurvetson",
+    "city": "Los Altos",
+    "state": "CA",
+    "total": 8300
+   },
+   {
+    "name": "Simon Kinberg",
+    "city": "Los Angeles",
+    "state": "CA",
+    "total": 8300
+   },
+   {
+    "name": "John Fullerton",
+    "city": "Aspen",
+    "state": "CO",
+    "total": 7600
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2016,
+  "office": "U.S. Senate",
+  "raised": 15349610,
+  "small_individuals": 2090129,
+  "large_individuals": 11210295,
+  "pacs": 865472,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 1183714,
+  "spent": 14420725,
+  "cash": 928885,
+  "from_date": "2015-01-01",
+  "through": "2016-12-31",
+  "url": "https://www.fec.gov/data/candidate/S6CA00584/",
+  "top_employers": [
+   {
+    "employer": "VENABLE LLP",
+    "total": 71525
+   },
+   {
+    "employer": "CREATIVE ARTISTS AGENCY",
+    "total": 64333
+   },
+   {
+    "employer": "GOOGLE, INC.",
+    "total": 40400
+   },
+   {
+    "employer": "WARNER BROS. ENTERTAINMENT, INC.",
+    "total": 38550
+   },
+   {
+    "employer": "ZIFFREN BRITTENHAM LLP",
+    "total": 33527
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Sheril Freedman",
+    "city": "Santa Monica",
+    "state": "CA",
+    "total": 13500
+   },
+   {
+    "name": "Robert Freedman",
+    "city": "Santa Monica",
+    "state": "CA",
+    "total": 13500
+   },
+   {
+    "name": "Shirley Slater",
+    "city": "Palm Beach",
+    "state": "FL",
+    "total": 10800
+   },
+   {
+    "name": "Barry Schwartz",
+    "city": "New York",
+    "state": "NY",
+    "total": 10800
+   },
+   {
+    "name": "Christopher Silbermann",
+    "city": "Santa Monica",
+    "state": "CA",
+    "total": 10800
+   },
+   {
+    "name": "Kathryn C Chenault",
+    "city": "Saratoga Springs",
+    "state": "NY",
+    "total": 10800
+   },
+   {
+    "name": "Thomas H Bienert Jr.",
+    "city": "Ladera Ranch",
+    "state": "CA",
+    "total": 10800
+   },
+   {
+    "name": "Jeanne Pritzker",
+    "city": "Beverly Hills",
+    "state": "CA",
+    "total": 10300
+   },
+   {
+    "name": "Carrie Williams",
+    "city": "Beverly Hills",
+    "state": "CA",
+    "total": 8100
+   },
+   {
+    "name": "Margaret Steyer",
+    "city": "Millbrae",
+    "state": "CA",
+    "total": 8100
+   }
+  ],
+  "top_donors_min_gift": 2000
+ }
+]

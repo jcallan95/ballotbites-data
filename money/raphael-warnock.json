@@ -1,0 +1,305 @@
+[
+ {
+  "year": 2028,
+  "office": "U.S. Senate",
+  "raised": 8379240,
+  "small_individuals": 3418278,
+  "large_individuals": 3723657,
+  "pacs": 178817,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 1058488,
+  "spent": 10128186,
+  "cash": 4104891,
+  "from_date": "2023-01-01",
+  "through": "2026-09-30",
+  "url": "https://www.fec.gov/data/candidate/S0GA00559/",
+  "top_employers": [
+   {
+    "employer": "BLACKROCK",
+    "total": 38500
+   },
+   {
+    "employer": "EMORY UNIVERSITY",
+    "total": 15085
+   },
+   {
+    "employer": "MICROSOFT",
+    "total": 11655
+   },
+   {
+    "employer": "AFLAC",
+    "total": 9100
+   },
+   {
+    "employer": "DELTA AIR LINES",
+    "total": 8752
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Ronald Thompson",
+    "city": "Decatur",
+    "state": "GA",
+    "total": 9500
+   },
+   {
+    "name": "Scott B. Kapnick",
+    "city": "Naples",
+    "state": "FL",
+    "total": 7000
+   },
+   {
+    "name": "Russell Carson",
+    "city": "New York",
+    "state": "NY",
+    "total": 7000
+   },
+   {
+    "name": "Marcia Grand",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 7000
+   },
+   {
+    "name": "Justin Liu",
+    "city": "Gardena",
+    "state": "CA",
+    "total": 7000
+   },
+   {
+    "name": "Nicole Mutchnik",
+    "city": "Beverly Hills",
+    "state": "CA",
+    "total": 7000
+   },
+   {
+    "name": "Henry B. Laufer",
+    "city": "Lantana",
+    "state": "FL",
+    "total": 7000
+   },
+   {
+    "name": "Richard H. Lee",
+    "city": "Atlanta",
+    "state": "GA",
+    "total": 7000
+   },
+   {
+    "name": "Marsha Z. Laufer",
+    "city": "Lantana",
+    "state": "FL",
+    "total": 7000
+   },
+   {
+    "name": "Ronald Kahn",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 7000
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2022,
+  "office": "U.S. Senate",
+  "raised": 206593948,
+  "small_individuals": 92594773,
+  "large_individuals": 98860194,
+  "pacs": 2128484,
+  "parties": 55761,
+  "self_funded": 0,
+  "other": 12954735,
+  "spent": 223503097,
+  "cash": 5853836,
+  "from_date": "2020-12-17",
+  "through": "2022-12-31",
+  "url": "https://www.fec.gov/data/candidate/S0GA00559/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 896734
+   },
+   {
+    "employer": "MICROSOFT",
+    "total": 284496
+   },
+   {
+    "employer": "EMORY UNIVERSITY",
+    "total": 243065
+   },
+   {
+    "employer": "AMAZON",
+    "total": 210965
+   },
+   {
+    "employer": "FACEBOOK",
+    "total": 201548
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "New Hampshire Georgia Victory Fund",
+    "city": "Atlanta",
+    "state": "GA",
+    "total": 69561
+   },
+   {
+    "name": "Saul Rosenthal",
+    "city": "New York",
+    "state": "NY",
+    "total": 22500
+   },
+   {
+    "name": "Mary Kaye Cashman",
+    "city": "Las Vegas",
+    "state": "NV",
+    "total": 22500
+   },
+   {
+    "name": "Margaret Morgan",
+    "city": "Los Angeles",
+    "state": "CA",
+    "total": 20100
+   },
+   {
+    "name": "Robert Price",
+    "city": "La Jolla",
+    "state": "CA",
+    "total": 20000
+   },
+   {
+    "name": "Allison Price",
+    "city": "La Jolla",
+    "state": "CA",
+    "total": 20000
+   },
+   {
+    "name": "Chang Park",
+    "city": "Armonk",
+    "state": "NY",
+    "total": 19300
+   },
+   {
+    "name": "Jason Rhodes",
+    "city": "Newton",
+    "state": "MA",
+    "total": 19200
+   },
+   {
+    "name": "Pete Desimone",
+    "city": "Trabuco Canyon",
+    "state": "CA",
+    "total": 17800
+   },
+   {
+    "name": "Robert Katz",
+    "city": "Boulder",
+    "state": "CO",
+    "total": 17300
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2020,
+  "office": "U.S. Senate",
+  "raised": 125359128,
+  "small_individuals": 60243181,
+  "large_individuals": 57386035,
+  "pacs": 714327,
+  "parties": 54952,
+  "self_funded": 0,
+  "other": 6960633,
+  "spent": 102596143,
+  "cash": 22762985,
+  "from_date": "2020-01-30",
+  "through": "2020-12-16",
+  "url": "https://www.fec.gov/data/candidate/S0GA00559/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 560377
+   },
+   {
+    "employer": "MICROSOFT",
+    "total": 155044
+   },
+   {
+    "employer": "FACEBOOK",
+    "total": 139973
+   },
+   {
+    "employer": "AMAZON",
+    "total": 133107
+   },
+   {
+    "employer": "APPLE",
+    "total": 116313
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Noel Khalil",
+    "city": "Atlanta",
+    "state": "GA",
+    "total": 14000
+   },
+   {
+    "name": "Mary Kaye Cashman",
+    "city": "Las Vegas",
+    "state": "NV",
+    "total": 14000
+   },
+   {
+    "name": "Pete Desimone",
+    "city": "Trabuco Canyon",
+    "state": "CA",
+    "total": 13300
+   },
+   {
+    "name": "Nancy Donoghue",
+    "city": "Del Mar",
+    "state": "CA",
+    "total": 11200
+   },
+   {
+    "name": "Yaron Minsky",
+    "city": "New York",
+    "state": "NY",
+    "total": 11200
+   },
+   {
+    "name": "Jason Rhodes",
+    "city": "Newton",
+    "state": "MA",
+    "total": 10900
+   },
+   {
+    "name": "Chang Park",
+    "city": "Armonk",
+    "state": "NY",
+    "total": 10600
+   },
+   {
+    "name": "Suzanne M. Helm",
+    "city": "Louisville",
+    "state": "KY",
+    "total": 8400
+   },
+   {
+    "name": "Terry Rothermel",
+    "city": "Concord",
+    "state": "MA",
+    "total": 8400
+   },
+   {
+    "name": "Robert Epstein",
+    "city": "Birmingham",
+    "state": "MI",
+    "total": 8400
+   }
+  ],
+  "top_donors_min_gift": 2000
+ }
+]

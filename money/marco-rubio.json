@@ -1,0 +1,406 @@
+[
+ {
+  "year": 2028,
+  "office": "U.S. Senate",
+  "raised": 4447121,
+  "small_individuals": 889510,
+  "large_individuals": 1705039,
+  "pacs": 105000,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 1747571,
+  "spent": 2138933,
+  "cash": 2805641,
+  "from_date": "2023-01-01",
+  "through": "2026-09-30",
+  "url": "https://www.fec.gov/data/candidate/S0FL00338/",
+  "top_employers": [
+   {
+    "employer": "PALANTIR",
+    "total": 6600
+   },
+   {
+    "employer": "HILL AND CO",
+    "total": 6600
+   },
+   {
+    "employer": "OPKO HEALTH INC.",
+    "total": 6600
+   },
+   {
+    "employer": "SIRIS CAPITAL LLC",
+    "total": 6600
+   },
+   {
+    "employer": "KIDS CAPITAL",
+    "total": 6600
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Alexander Karp",
+    "city": "Bedford",
+    "state": "NH",
+    "total": 6600
+   },
+   {
+    "name": "Monte Friedkin",
+    "city": "Boca Raton",
+    "state": "FL",
+    "total": 5800
+   },
+   {
+    "name": "Sam Darwish",
+    "city": "Mckinney",
+    "state": "TX",
+    "total": 5000
+   },
+   {
+    "name": "Frederick Ressel Jr.",
+    "city": "Sanibel",
+    "state": "FL",
+    "total": 3300
+   },
+   {
+    "name": "Marc S. Goldman",
+    "city": "Boca Raton",
+    "state": "FL",
+    "total": 3300
+   },
+   {
+    "name": "Raymond Pinson",
+    "city": "Delray Beach",
+    "state": "FL",
+    "total": 3300
+   },
+   {
+    "name": "Robert Wood IV Johnson",
+    "city": "Palm Beach",
+    "state": "FL",
+    "total": 3300
+   },
+   {
+    "name": "Frank J. Semcer",
+    "city": "Bonita Spgs",
+    "state": "FL",
+    "total": 3000
+   },
+   {
+    "name": "Brunnhilde Bell",
+    "city": "Hallandale Beach",
+    "state": "FL",
+    "total": 2500
+   },
+   {
+    "name": "Martha Kay McRae",
+    "city": "Graceville",
+    "state": "FL",
+    "total": 2500
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2022,
+  "office": "U.S. Senate",
+  "raised": 50945461,
+  "small_individuals": 18076749,
+  "large_individuals": 26241602,
+  "pacs": 3011928,
+  "parties": 52200,
+  "self_funded": 0,
+  "other": 3562982,
+  "spent": 50630466,
+  "cash": 497453,
+  "from_date": "2017-01-01",
+  "through": "2022-12-31",
+  "url": "https://www.fec.gov/data/candidate/S0FL00338/",
+  "top_employers": [
+   {
+    "employer": "LEON MEDICAL CENTERS",
+    "total": 33000
+   },
+   {
+    "employer": "KRATOS",
+    "total": 25800
+   },
+   {
+    "employer": "THE VILLAGES",
+    "total": 24700
+   },
+   {
+    "employer": "DCI GROUP",
+    "total": 20300
+   },
+   {
+    "employer": "BGR GROUP",
+    "total": 17500
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Monte Friedkin",
+    "city": "Boca Raton",
+    "state": "FL",
+    "total": 17400
+   },
+   {
+    "name": "John C. Malone",
+    "city": "Hobe Sound",
+    "state": "FL",
+    "total": 14500
+   },
+   {
+    "name": "Mary Dawkins",
+    "city": "Palm Beach",
+    "state": "FL",
+    "total": 13050
+   },
+   {
+    "name": "Allen Ball",
+    "city": "Idaho Falls",
+    "state": "ID",
+    "total": 11600
+   },
+   {
+    "name": "Myron Wiley",
+    "city": "Buffalo",
+    "state": "MO",
+    "total": 11600
+   },
+   {
+    "name": "Robert Bishop",
+    "city": "Palm Beach",
+    "state": "FL",
+    "total": 11600
+   },
+   {
+    "name": "Kerry Stokes",
+    "city": "Callahan",
+    "state": "FL",
+    "total": 11600
+   },
+   {
+    "name": "Timothy Day",
+    "city": "Phoenix",
+    "state": "AZ",
+    "total": 11600
+   },
+   {
+    "name": "Louis Hallal",
+    "city": "Troy",
+    "state": "MI",
+    "total": 11600
+   },
+   {
+    "name": "Jean Hildebrandt",
+    "city": "Wyckoff",
+    "state": "NJ",
+    "total": 11600
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2016,
+  "office": "U.S. Senate",
+  "raised": 24689356,
+  "small_individuals": 5874990,
+  "large_individuals": 12675918,
+  "pacs": 3058624,
+  "parties": 46850,
+  "self_funded": 0,
+  "other": 3032974,
+  "spent": 21289500,
+  "cash": 182457,
+  "from_date": "2011-01-01",
+  "through": "2016-12-31",
+  "url": "https://www.fec.gov/data/candidate/S0FL00338/",
+  "top_employers": [
+   {
+    "employer": "ELLIOTT MANAGEMENT CORPORATION",
+    "total": 75600
+   },
+   {
+    "employer": "THE VILLAGES",
+    "total": 72300
+   },
+   {
+    "employer": "GREENBERG TRAURIG PA",
+    "total": 54000
+   },
+   {
+    "employer": "PUTNAM INVESTMENTS",
+    "total": 37800
+   },
+   {
+    "employer": "SHOTGUN CREEK INVESTMENTS LLC",
+    "total": 37800
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "John Sivolella",
+    "city": "Wellesley Hills",
+    "state": "MA",
+    "total": 27000
+   },
+   {
+    "name": "Randall Hogan",
+    "city": "Wellington",
+    "state": "FL",
+    "total": 27000
+   },
+   {
+    "name": "Justin Germany",
+    "city": "Alexandria",
+    "state": "VA",
+    "total": 24300
+   },
+   {
+    "name": "Rubio Victory Committee",
+    "city": "Alexandria",
+    "state": "VA",
+    "total": 23564
+   },
+   {
+    "name": "Wayne Perry",
+    "city": "Medina",
+    "state": "WA",
+    "total": 21600
+   },
+   {
+    "name": "Cody Khan",
+    "city": "Panama City Beach",
+    "state": "FL",
+    "total": 21600
+   },
+   {
+    "name": "Robert L, Mr, Reynolds",
+    "city": "Concord",
+    "state": "MA",
+    "total": 18900
+   },
+   {
+    "name": "Lothar Mayer",
+    "city": "Boca Raton",
+    "state": "FL",
+    "total": 16200
+   },
+   {
+    "name": "Martha Ogden",
+    "city": "Fort Myers",
+    "state": "FL",
+    "total": 16200
+   },
+   {
+    "name": "Dennis Dautel",
+    "city": "Austin",
+    "state": "TX",
+    "total": 16200
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2016,
+  "office": "President",
+  "raised": 48331862,
+  "small_individuals": 10729263,
+  "large_individuals": 34633045,
+  "pacs": 455971,
+  "parties": 102,
+  "self_funded": 0,
+  "other": 2513482,
+  "spent": 51557702,
+  "cash": 112614,
+  "from_date": "2015-01-01",
+  "through": "2016-12-31",
+  "url": "https://www.fec.gov/data/candidate/P60006723/",
+  "top_employers": [
+   {
+    "employer": "GOLDMAN SACHS",
+    "total": 155265
+   },
+   {
+    "employer": "MORGAN STANLEY",
+    "total": 49174
+   },
+   {
+    "employer": "BLACKSTONE",
+    "total": 48900
+   },
+   {
+    "employer": "ELLIOTT MANAGEMENT CORPORATION",
+    "total": 40750
+   },
+   {
+    "employer": "ELLIOTT MANAGEMENT",
+    "total": 37320
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Roberta A. Richardson",
+    "city": "Cheyenne",
+    "state": "WY",
+    "total": 22700
+   },
+   {
+    "name": "Herbert A. Meisler",
+    "city": "Mobile",
+    "state": "AL",
+    "total": 18900
+   },
+   {
+    "name": "Juan Carlos Vila",
+    "city": "Miami",
+    "state": "FL",
+    "total": 13500
+   },
+   {
+    "name": "David Herro",
+    "city": "Chicago",
+    "state": "IL",
+    "total": 10800
+   },
+   {
+    "name": "Joseph C. Maher Jr.",
+    "city": "West Roxbury",
+    "state": "MA",
+    "total": 10800
+   },
+   {
+    "name": "Joel Farkas",
+    "city": "Centennial",
+    "state": "CO",
+    "total": 10800
+   },
+   {
+    "name": "J. A. Folino",
+    "city": "Gibsonia",
+    "state": "PA",
+    "total": 10800
+   },
+   {
+    "name": "William Henry Roj",
+    "city": "Beachwood",
+    "state": "OH",
+    "total": 10800
+   },
+   {
+    "name": "George Rohr",
+    "city": "New York",
+    "state": "NY",
+    "total": 10800
+   },
+   {
+    "name": "Seth C. Myers",
+    "city": "Ambler",
+    "state": "PA",
+    "total": 10800
+   }
+  ],
+  "top_donors_min_gift": 2000
+ }
+]

@@ -1,0 +1,854 @@
+{
+  "reviewed": "2026-11-30",
+  "categories": {
+    "economy": {
+      "summary": "Voted Nay on the 2023 debt ceiling bill and Yea on resolutions overturning a Labor Department investment rule and a consumer lending rule.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced the Make America Active Again Act (S. 5181). Its official title: “A bill to amend the Richard B. Russell National School Lunch Act to establish minimum physical activity requirements, and for other purposes.” Latest action: referred to the Committee on Agriculture, Nutrition, and Forestry.",
+          "date": "2024-09-25",
+          "source": {
+            "title": "S. 5181: Make America Active Again Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5181"
+          }
+        },
+        {
+          "text": "Introduced the Patriotic Investment Act (S. 5188). Its official title: “A bill to amend the Internal Revenue Code of 1986 to incentivize the divestiture of certain securities connected to the People's Republic of China.” Latest action: referred to the Committee on Finance.",
+          "date": "2024-09-25",
+          "source": {
+            "title": "S. 5188: Patriotic Investment Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5188"
+          }
+        },
+        {
+          "text": "Introduced the NO GOTION Act (S. 5249). Its official title: “A bill to amend the Internal Revenue Code of 1986 to deny certain green energy tax benefits to companies connected to certain countries of concern.” Latest action: referred to the Committee on Finance.",
+          "date": "2024-09-25",
+          "source": {
+            "title": "S. 5249: NO GOTION Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5249"
+          }
+        },
+        {
+          "text": "Introduced the Stopping Adversarial Tariff Evasion Act (S. 5110). Its official title: “A bill to clarify the country of origin of certain articles imported into the United States for purposes of certain trade enforcement actions.” Latest action: referred to the Committee on Finance.",
+          "date": "2024-09-19",
+          "source": {
+            "title": "S. 5110: Stopping Adversarial Tariff Evasion Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5110"
+          }
+        },
+        {
+          "text": "Introduced the Critical Mineral Supply Chain Realignment Act of 2024 (S. 4702). Its official title: “A bill to impose duties on electromagnets, battery cells, electric storage batteries, and photovoltaic cells imported from certain countries.” Latest action: referred to the Committee on Finance.",
+          "date": "2024-07-11",
+          "source": {
+            "title": "S. 4702: Critical Mineral Supply Chain Realignment Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4702"
+          }
+        },
+        {
+          "text": "Introduced the SAFE Act (S. 4478). Its official title: “A bill to amend title 49, United States Code, to prohibit access by certain individuals to certain areas of airports, and for other purposes.” Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2024-06-05",
+          "source": {
+            "title": "S. 4478: SAFE Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4478"
+          }
+        },
+        {
+          "text": "Introduced the American Subsidies for American Autos Act of 2024 (S. 3869). Its official title: “A bill to require vehicles to comply with the rules of origin of the United States-Mexico-Canada Agreement in order to qualify for certain Federal programs.” Latest action: referred to the Committee on Finance.",
+          "date": "2024-03-05",
+          "source": {
+            "title": "S. 3869: American Subsidies for American Autos Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3869"
+          }
+        },
+        {
+          "text": "Introduced the Strengthening Tariffs on Chinese Autos Act of 2024 (S. 3868). Its official title: “A bill to impose a duty of $20,000 per motor vehicle produced in or by the People's Republic of China.” Latest action: referred to the Committee on Finance.",
+          "date": "2024-03-05",
+          "source": {
+            "title": "S. 3868: Strengthening Tariffs on Chinese Autos Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3868"
+          }
+        }
+      ],
+      "votes": [
+        {
+          "text": "Voted Nay on passage of H.R. 3746, a bill to provide for a responsible increase to the debt ceiling. It passed 63-36.",
+          "date": "2023-06-01",
+          "source": {
+            "title": "Roll Call Vote 146, H.R. 3746",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00146.htm"
+          }
+        },
+        {
+          "text": "Voted Yea on a resolution disapproving the Department of Labor rule “Prudence and Loyalty in Selecting Plan Investments and Exercising Shareholder Rights.” It passed the Senate 50-46.",
+          "date": "2023-03-01",
+          "source": {
+            "title": "Roll Call Vote 35, H.J.Res. 30",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00035.htm"
+          }
+        },
+        {
+          "text": "Voted Yea on a resolution disapproving the Consumer Financial Protection Bureau rule on small business lending under the Equal Credit Opportunity Act (Regulation B). It passed the Senate 53-44.",
+          "date": "2023-10-18",
+          "source": {
+            "title": "Roll Call Vote 260, S.J.Res. 32",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00260.htm"
+          }
+        }
+      ],
+      "statements": [],
+      "more_policy": 64
+    },
+    "immigration": {
+      "summary": "Voted Yea on the 2025 Laken Riley Act and on a 2023 resolution to overturn a Department of Homeland Security “public charge” rule.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced the Furthering Operations for Resiliency, Transparency, and Integrity to Fortify (FORTIFY) United States Research Act (S. 4722). Its official title: “A bill to prohibit the United States from collaborating with certain foreign countries of concern on fundamental research intended to support the military, intelligence, or security capabilities of the United States, to strengthen the security and integrity of the United States scientific and research enterprise, and for other purposes.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2024-07-11",
+          "source": {
+            "title": "S. 4722: Furthering Operations for Resiliency, Transparency, and Integrity to Fortify (FORTIFY) United States Research Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4722"
+          }
+        },
+        {
+          "text": "Introduced the Mandatory Removal Proceedings Act (S. 3587). Its official title: “A bill to require the Secretary of Homeland Security to immediately initiate removal proceedings for aliens whose visas are revoked on security or related grounds.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2024-01-11",
+          "source": {
+            "title": "S. 3587: Mandatory Removal Proceedings Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3587"
+          }
+        },
+        {
+          "text": "Introduced the Terrorist Inadmissibility Codification Act (S. 3183). Its official title: “A bill to consider, for purposes of the Immigration and Nationality Act, that officers, officials, representatives, spokespersons, and members of Hamas, Palestine Islamic Jihad, Hezbollah, Al-Qaeda, and ISIS, and individuals who endorse or espouse terrorist activities conducted by such organizations are engaged in terrorist activity.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2023-11-01",
+          "source": {
+            "title": "S. 3183: Terrorist Inadmissibility Codification Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3183"
+          }
+        },
+        {
+          "text": "Introduced S.Res. 413. Its official title: “A resolution condemning foreign nationals in the United States who have endorsed and espoused the actions of foreign terrorist organizations (FTO) in Gaza who, on October 7, 2023, launched attacks against the State of Israel, and killed innocent Israeli and United States citizens.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2023-10-18",
+          "source": {
+            "title": "S.Res. 413: A resolution condemning foreign nationals in the United States who have endorsed and espou",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/413"
+          }
+        },
+        {
+          "text": "Introduced the No Asylum for CCP Spies Act (S. 2905). Official summary: This bill makes a non-U.S. national ( alien under federal law) who has been affiliated with the Communist or a totalitarian party ineligible for asylum. Latest action: referred to the Committee on the Judiciary.",
+          "date": "2023-09-21",
+          "source": {
+            "title": "S. 2905: No Asylum for CCP Spies Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2905"
+          }
+        },
+        {
+          "text": "Introduced the CCP Visa Ban Act of 2023 (S. 580). Official summary: This bill prohibits the Department of State from issuing certain visas to members of the Chinese Communist Party. Specifically, the bill prohibits the issuance of temporary visas for business (B-1 visas) or tourism (B-2 visas) to party members. Latest action: referred to the Committee on the Judiciary.",
+          "date": "2023-03-01",
+          "source": {
+            "title": "S. 580: CCP Visa Ban Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/580"
+          }
+        },
+        {
+          "text": "Introduced the Securing the Visa Waiver Program Act of 2023 (S. 493). Official summary: This bill imposes additional requirements on countries that are part of the Visa Waiver Program, which allows citizens or nationals of such countries to travel to the United States without a visa. Latest action: referred to the Committee on the Judiciary.",
+          "date": "2023-02-16",
+          "source": {
+            "title": "S. 493: Securing the Visa Waiver Program Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/493"
+          }
+        },
+        {
+          "text": "Introduced the No Coyote Cash Act (S. 381). Official summary: This bill makes it a crime to transmit money or any item of value with the intent to finance the unlawful entry of a non-U.S. national ( alien under federal law) into the United States. Violators are subject to a fine equal to the value of the transmitted property, up to one year in prison, or both. Latest action: referred to the Committee on the Judiciary.",
+          "date": "2023-02-09",
+          "source": {
+            "title": "S. 381: No Coyote Cash Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/381"
+          }
+        }
+      ],
+      "votes": [
+        {
+          "text": "Voted Yea on a joint resolution disapproving the Department of Homeland Security rule “Public Charge Ground of Inadmissibility.” It passed the Senate 50-47.",
+          "date": "2023-05-17",
+          "source": {
+            "title": "Roll Call Vote 130, S.J.Res. 18",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00130.htm"
+          }
+        },
+        {
+          "text": "Voted Yea on passage of S. 5, the Laken Riley Act, which requires the Department of Homeland Security to take into custody certain noncitizens charged with specified crimes. It passed 64-35.",
+          "date": "2025-01-20",
+          "source": {
+            "title": "Roll Call Vote 7, S. 5",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00007.htm"
+          }
+        }
+      ],
+      "statements": [],
+      "more_policy": 1
+    },
+    "foreign-policy": {
+      "summary": "Voted Yea on the fiscal year 2024 National Defense Authorization Act in 2023.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced the Frank Connor and Trooper Werner Foerster Justice Act (S. 5117). Its official title: “A bill to call for the immediate extradition or return to the United States of convicted felon Joanne Chesimard, William \"Guillermo\" Morales, and all other fugitives who are receiving safe haven in Cuba to escape prosecution or confinement for criminal offenses committed in the United States.” Latest action: referred to the Committee on Foreign Relations.",
+          "date": "2024-09-19",
+          "source": {
+            "title": "S. 5117: Frank Connor and Trooper Werner Foerster Justice Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5117"
+          }
+        },
+        {
+          "text": "Introduced the No Funds for Forced Labor Act (S. 5096). Its official title: “A bill to require the Secretary of the Treasury to instruct the United States Executive Directors at the international financial institutions to advocate opposition to projects that make use of forced labor.” Latest action: referred to the Committee on Foreign Relations.",
+          "date": "2024-09-18",
+          "source": {
+            "title": "S. 5096: No Funds for Forced Labor Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5096"
+          }
+        },
+        {
+          "text": "Introduced the Sanctions Lists Harmonization Act (S. 5043). Its official title: “A bill to require coordination among Federal agencies that administer sanctions lists with respect to the inclusion of individuals and entities on such lists.” Latest action: referred to the Committee on Banking, Housing, and Urban Affairs.",
+          "date": "2024-09-12",
+          "source": {
+            "title": "S. 5043: Sanctions Lists Harmonization Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5043"
+          }
+        },
+        {
+          "text": "Introduced S.Res. 808. Official summary: This resolution congratulates the crew of the USS Carney for its successful completion of a historic deployment and expresses gratitude to the crew members. Further, the resolution commends the leadership and tactical expertise demonstrated by the commanding officers and crew members during their deployment. Latest action: referred to the Committee on Armed Services.",
+          "date": "2024-09-11",
+          "source": {
+            "title": "S.Res. 808: A resolution congratulating and expressing gratitude to Commander Jeremy Robertson and the",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/808"
+          }
+        },
+        {
+          "text": "Introduced S.Res. 796. Its official title: “A resolution calling for accountability for grave violations of internationally recognized human rights in Cuba and malign activities against the United States and democratic countries in the Western Hemisphere committed by the Communist regime in Cuba.” Latest action: referred to the Committee on Foreign Relations.",
+          "date": "2024-08-01",
+          "source": {
+            "title": "S.Res. 796: A resolution calling for accountability for grave violations of internationally recognized",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/796"
+          }
+        },
+        {
+          "text": "Introduced S.Res. 804. Its official title: “A resolution recognizing Edmundo Gonzalez Urrutia as the President-elect of Venezuela.” Latest action: referred to the Committee on Foreign Relations.",
+          "date": "2024-08-01",
+          "source": {
+            "title": "S.Res. 804: A resolution recognizing Edmundo Gonzalez Urrutia as the President-elect of Venezuela.",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/804"
+          }
+        },
+        {
+          "text": "Introduced S. 4894. Its official title: “A bill to urge the United Nations to abolish the position of Special Rapporteur on unilateral coercive measures and to withhold United States funding for such position.” Latest action: referred to the Committee on Foreign Relations.",
+          "date": "2024-07-31",
+          "source": {
+            "title": "S. 4894: A bill to urge the United Nations to abolish the position of Special Rapporteur on unilate",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4894"
+          }
+        },
+        {
+          "text": "Introduced the STOP CCP Act (S. 4913). Its official title: “A bill to provide for the imposition of sanctions on members of certain organizations of the Chinese Communist Party, and for other purposes.” Latest action: referred to the Committee on Foreign Relations.",
+          "date": "2024-07-31",
+          "source": {
+            "title": "S. 4913: STOP CCP Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4913"
+          }
+        }
+      ],
+      "votes": [
+        {
+          "text": "Voted Yea on passage of S. 2226, the fiscal year 2024 National Defense Authorization Act. It passed 86-11.",
+          "date": "2023-07-27",
+          "source": {
+            "title": "Roll Call Vote 212, S. 2226",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00212.htm"
+          }
+        }
+      ],
+      "statements": [],
+      "more_policy": 81
+    },
+    "energy-climate": {
+      "summary": "Voted Yea on resolutions to overturn federal rules on vehicle emissions, water protections, EV chargers and furnace efficiency standards.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced the Fair and Timely Citizen Suits Act of 2024 (S. 4307). Its official title: “A bill to amend the Clean Air Act, the Federal Water Pollution Control Act, and the Endangered Species Act of 1973 to modify requirements for citizen suits under those Acts, and for other purposes.” Latest action: referred to the Committee on Environment and Public Works.",
+          "date": "2024-05-09",
+          "source": {
+            "title": "S. 4307: Fair and Timely Citizen Suits Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4307"
+          }
+        },
+        {
+          "text": "Introduced the Maintaining Cooperative Permitting Act of 2024 (S. 4162). Its official title: “A bill to ensure that certain permit approvals by the Environmental Protection Agency have the force and effect of law, and for other purposes.” Latest action: referred to the Committee on Environment and Public Works.",
+          "date": "2024-04-18",
+          "source": {
+            "title": "S. 4162: Maintaining Cooperative Permitting Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4162"
+          }
+        },
+        {
+          "text": "Introduced the Expediting Natural Gas Exports to Allies Act of 2023 (S. 2028). Official summary: This bill revises the approval process for applications to export natural gas by expediting the process for exports to certain U.S. allies. Latest action: referred to the Committee on Energy and Natural Resources.",
+          "date": "2023-06-15",
+          "source": {
+            "title": "S. 2028: Expediting Natural Gas Exports to Allies Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2028"
+          }
+        },
+        {
+          "text": "Introduced the Preserving the Gulf Test Range to Ensure Military Readiness Act (S. 279). Official summary: This bill establishes a moratorium on energy development (e.g., offshore wind development) in specified areas of the Gulf of Mexico until June 30, 2032. Until that date, the Department of the Interior may not conduct certain energy development activities in any area east of the Military Mission Line in the Gulf of Mexico. Latest action: referred to the Committee on Energy and Natural Resources.",
+          "date": "2023-02-07",
+          "source": {
+            "title": "S. 279: Preserving the Gulf Test Range to Ensure Military Readiness Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/279"
+          }
+        },
+        {
+          "text": "Introduced the South Florida Ecosystem Enhancement Act of 2023 (S. 119). Official summary: This bill provides support for ecosystems in South Florida. Latest action: referred to the Committee on Environment and Public Works.",
+          "date": "2023-01-26",
+          "source": {
+            "title": "S. 119: South Florida Ecosystem Enhancement Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/119"
+          }
+        },
+        {
+          "text": "Introduced the Clean Water Allotment Modernization Act of 2023 (S. 115). Official summary: This bill revises the formula the Environmental Protection Agency (EPA) uses to determine how to distribute funds from the Clean Water State Revolving Fund (SRF) program. Under the program, the EPA allocates funding to states for water quality infrastructure projects, such as wastewater systems and stormwater management projects. Latest action: referred to the Committee on Environment and Public Works.",
+          "date": "2023-01-26",
+          "source": {
+            "title": "S. 115: Clean Water Allotment Modernization Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/115"
+          }
+        },
+        {
+          "text": "Introduced the Pensacola and Perdido Bays Estuary of National Significance Act of 2024 (S. 50). Official summary: This act revises the National Estuary Program to require the Environmental Protection Agency (EPA) to give priority consideration to selecting the Pensacola and Perdido Bays in Florida as estuaries of national significance. Latest action: Became Public Law No: 118-152.",
+          "date": "2023-01-24",
+          "source": {
+            "title": "S. 50: Pensacola and Perdido Bays Estuary of National Significance Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/50"
+          }
+        },
+        {
+          "text": "Introduced the ONSHORE Manufacturing Act of 2023 (S. 44). Official summary: Obtaining National and Secure Homeland Operations for Rare Earth Manufacturing Act of 2023 or the ONSHORE Manufacturing Act of 2023 This bill sets forth provisions to support secure supply chains of rare earth elements. Latest action: referred to the Committee on Energy and Natural Resources.",
+          "date": "2023-01-24",
+          "source": {
+            "title": "S. 44: ONSHORE Manufacturing Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/44"
+          }
+        }
+      ],
+      "votes": [
+        {
+          "text": "Voted Yea on a resolution disapproving the EPA rule “Control of Air Pollution From New Motor Vehicles: Heavy-Duty Engine and Vehicle Standards.” It passed the Senate 50-49.",
+          "date": "2023-04-26",
+          "source": {
+            "title": "Roll Call Vote 98, S.J.Res. 11",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00098.htm"
+          }
+        },
+        {
+          "text": "Voted Yea on a resolution disapproving the rule “Revised Definition of ‘Waters of the United States.’” It passed the Senate 53-43.",
+          "date": "2023-03-29",
+          "source": {
+            "title": "Roll Call Vote 79, H.J.Res. 27",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00079.htm"
+          }
+        },
+        {
+          "text": "Voted Yea on a resolution disapproving the Federal Highway Administration’s waiver of Buy America requirements for electric vehicle chargers. It passed the Senate 50-48.",
+          "date": "2023-11-08",
+          "source": {
+            "title": "Roll Call Vote 303, S.J.Res. 38",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00303.htm"
+          }
+        },
+        {
+          "text": "Voted Yea on a resolution disapproving the Department of Energy rule setting energy conservation standards for consumer furnaces. It passed the Senate 50-45.",
+          "date": "2024-05-21",
+          "source": {
+            "title": "Roll Call Vote 176, S.J.Res. 58",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00176.htm"
+          }
+        }
+      ],
+      "statements": [],
+      "more_policy": 2
+    },
+    "reproductive-rights": {
+      "summary": "Voted Nay in 2024 on motions to take up bills protecting access to fertility treatment, including IVF, and to contraception.",
+      "position": [],
+      "policy": [],
+      "votes": [
+        {
+          "text": "Voted Nay on cloture on the motion to proceed to S. 4445, a bill to protect and expand nationwide access to fertility treatment, including in vitro fertilization. It was rejected 48-47; 60 votes were required.",
+          "date": "2024-06-13",
+          "source": {
+            "title": "Roll Call Vote 197, S. 4445",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00197.htm"
+          }
+        },
+        {
+          "text": "Voted Nay on cloture on the motion to proceed to S. 4381, a bill to protect an individual’s ability to access contraceptives. It was rejected 51-39; 60 votes were required.",
+          "date": "2024-06-05",
+          "source": {
+            "title": "Roll Call Vote 190, S. 4381",
+            "publisher": "U.S. Senate",
+            "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1182/vote_118_2_00190.htm"
+          }
+        }
+      ],
+      "statements": []
+    },
+    "public-safety": {
+      "summary": "Introduced 14 bills on this issue in the 118th-119th Congresses, including the FREED Act and the SPIES Act.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced the FREED Act (S. 5202). Its official title: “A bill to amend the Fentanyl Sanctions Act to strengthen the imposition of sanctions under that Act, and for other purposes.” Latest action: referred to the Committee on Banking, Housing, and Urban Affairs.",
+          "date": "2024-09-25",
+          "source": {
+            "title": "S. 5202: FREED Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5202"
+          }
+        },
+        {
+          "text": "Introduced the SPIES Act (S. 4857). Its official title: “A bill to eliminate the period of limitations for certain offenses, and for other purposes.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2024-07-30",
+          "source": {
+            "title": "S. 4857: SPIES Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4857"
+          }
+        },
+        {
+          "text": "Introduced S.Res. 746. Official summary: This resolution commemorates the passage of three years since the tragic building collapse in Surfside, Florida, on June 24, 2021, and honors the survivors and lives lost in the collapse. Latest action: Resolution agreed to in Senate without amendment and with a preamble by Unanimous Consent. (consideration: S4334; text: 6/20/2024 CR S4185).",
+          "date": "2024-06-20",
+          "source": {
+            "title": "S.Res. 746: A resolution commemorating the passage of 3 years since the tragic building collapse in Su",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/746"
+          }
+        },
+        {
+          "text": "Introduced the Punishing Medicare Fraudsters Act (S. 3800). Its official title: “A bill to increase the penalties for health care fraud, and for other purposes.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2024-02-12",
+          "source": {
+            "title": "S. 3800: Punishing Medicare Fraudsters Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3800"
+          }
+        },
+        {
+          "text": "Introduced the Parity for Child Exploitation Offenders Act (S. 3629). Its official title: “A bill to amend title 18, United States Code, to revise recidivist penalty provisions for child sexual exploitation offenses to uniformly account for prior military convictions, thereby ensuring parity among Federal, State, and military convictions, and for other purposes.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2024-01-18",
+          "source": {
+            "title": "S. 3629: Parity for Child Exploitation Offenders Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3629"
+          }
+        },
+        {
+          "text": "Introduced the Disaster Relief Fund Replenishment Act (S. 2029). Official summary: This bill provides $11.5 billion in emergency funding for the Federal Emergency Management Agency to carry out the Robert T. Stafford Disaster Relief and Emergency Assistance Act with respect to major disasters. Latest action: referred to the Committee on Appropriations.",
+          "date": "2023-06-15",
+          "source": {
+            "title": "S. 2029: Disaster Relief Fund Replenishment Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2029"
+          }
+        },
+        {
+          "text": "Introduced the Lacey Act Amendments of 2023 (S. 1614). Official summary: This bill modifies the injurious wildlife provision of the Lacey Act, which generally prohibits the import and shipment of listed living creatures and their eggs. First, the bill specifies that the prohibition on shipment applies to interstate shipments within the continental United States. Latest action: referred to the Committee on Environment and Public Works.",
+          "date": "2023-05-16",
+          "source": {
+            "title": "S. 1614: Lacey Act Amendments of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1614"
+          }
+        },
+        {
+          "text": "Introduced the FEMA Loan Interest Payment Relief Act (S. 1180). Official summary: This bill directs the Federal Emergency Management Agency (FEMA) to provide financial assistance to a local government or electric cooperative as reimbursement for qualifying interest on disaster-related loans. Latest action: referred to the Committee on Homeland Security and Governmental Affairs.",
+          "date": "2023-04-18",
+          "source": {
+            "title": "S. 1180: FEMA Loan Interest Payment Relief Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1180"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 6
+    },
+    "healthcare": {
+      "summary": "Introduced 23 bills on this issue in the 118th-119th Congresses, including the SENIOR Act and the DRUGS Act.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced S.Res. 867. Official summary: This resolution designates September 2024 as National Spinal Cord Injury Awareness Month. Latest action: referred to the Committee on the Judiciary.",
+          "date": "2024-09-25",
+          "source": {
+            "title": "S.Res. 867: A resolution designating September 2024 as \"National Spinal Cord Injury Awareness Month\".",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/867"
+          }
+        },
+        {
+          "text": "Introduced the SENIOR Act (S. 4374). Its official title: “A bill to amend the Older Americans Act of 1965 to include screening for loneliness and coordination of supportive services and health care to address the negative health effects of loneliness, to require a report on loneliness, and for other purposes.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2024-05-21",
+          "source": {
+            "title": "S. 4374: SENIOR Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4374"
+          }
+        },
+        {
+          "text": "Introduced S.Res. 691. Official summary: This resolution expresses support for the designation of May 17, 2024, as DIPG Awareness Day. DIPG refers to diffuse intrinsic pontine glioma, a terminal childhood brain cancer. Latest action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S3739; text: CR S3719).",
+          "date": "2024-05-15",
+          "source": {
+            "title": "S.Res. 691: A resolution expressing support for the designation of May 17, 2024, as \"DIPG Pediatric Br",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/691"
+          }
+        },
+        {
+          "text": "Introduced the DRUGS Act (S. 4108). Its official title: “A bill to amend the Federal Food, Drug, and Cosmetic Act to provide a process to lock and suspend domain names used to facilitate the online sale of drugs illegally, and for other purposes.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2024-04-11",
+          "source": {
+            "title": "S. 4108: DRUGS Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4108"
+          }
+        },
+        {
+          "text": "Introduced the Medicare Organization Report Enhancing (MORE) Summaries Act (S. 3799). Official summary: This bill requires the Center for Medicare and Medicaid Innovation to test a model under which explanations of Medicare benefits are sent more frequently to beneficiaries, either by mail or virtually, and through which the Centers for Medicare & Medicaid Services annually evaluates how well beneficiaries are able to identify fraud based on explanations of their benefits. Latest action: referred to the Committee on Finance.",
+          "date": "2024-02-12",
+          "source": {
+            "title": "S. 3799: Medicare Organization Report Enhancing (MORE) Summaries Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3799"
+          }
+        },
+        {
+          "text": "Introduced the At HOME Services Act of 2024 (S. 3756). Its official title: “A bill to establish a new pilot program that would test coverage of outpatient observation services furnished outside a hospital under the Acute Hospital Care at Home initiative.” Latest action: referred to the Committee on Finance.",
+          "date": "2024-02-07",
+          "source": {
+            "title": "S. 3756: At HOME Services Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3756"
+          }
+        },
+        {
+          "text": "Introduced the Ensuring Medicaid Continuity for Children in Foster Care Act of 2023 (S. 3196). Its official title: “A bill to amend title XIX of the Social Security Act to provide a State option to extend Medicaid coverage for foster care children while receiving treatment from a qualified residential treatment program.” Latest action: referred to the Committee on Finance.",
+          "date": "2023-11-01",
+          "source": {
+            "title": "S. 3196: Ensuring Medicaid Continuity for Children in Foster Care Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3196"
+          }
+        },
+        {
+          "text": "Introduced the Further Strengthening America’s Supply Chain and National Security Act (S. 3143). Its official title: “A bill to establish postmarket reporting requirements for pharmaceuticals, and for other purposes.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2023-10-26",
+          "source": {
+            "title": "S. 3143: Further Strengthening America’s Supply Chain and National Security Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3143"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 15
+    },
+    "democracy": {
+      "summary": "Introduced 19 bills on this issue in the 118th-119th Congresses, including the Preventing Antisemitic Harassment on Campus Act of 2024 and the Strengthening Cybersecurity in Health Care Act.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced the Preventing Antisemitic Harassment on Campus Act of 2024 (S. 5161). Its official title: “A bill to amend title VI of the Civil Rights Act of 1964 to prohibit discrimination under any program or activity receiving Federal financial assistance on the ground of religion, to amend the Higher Education Act of 1965 to provide for rigorous enforcement of prohibitions against discrimination by institutions of higher education on the basis of antisemitism, and for other purposes.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2024-09-24",
+          "source": {
+            "title": "S. 5161: Preventing Antisemitic Harassment on Campus Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/5161"
+          }
+        },
+        {
+          "text": "Introduced S. 4021. Its official title: “A bill to place restrictions on the official display of flags, seals, or emblems other than the United States flag.” Latest action: referred to the Committee on the Judiciary.",
+          "date": "2024-03-21",
+          "source": {
+            "title": "S. 4021: A bill to place restrictions on the official display of flags, seals, or emblems other tha",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4021"
+          }
+        },
+        {
+          "text": "Introduced the Strengthening Cybersecurity in Health Care Act (S. 3773). Its official title: “A bill to require the Inspector General of the Department of Health and Human Services to evaluate the cybersecurity practices and protocols of the Department, and for other purposes.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2024-02-08",
+          "source": {
+            "title": "S. 3773: Strengthening Cybersecurity in Health Care Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3773"
+          }
+        },
+        {
+          "text": "Introduced the Beautifying Federal Civic Architecture Act of 2023 (S. 1943). Official summary: This bill establishes policy on the preferred architecture of federal public buildings. Latest action: referred to the Committee on Environment and Public Works.",
+          "date": "2023-06-13",
+          "source": {
+            "title": "S. 1943: Beautifying Federal Civic Architecture Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1943"
+          }
+        },
+        {
+          "text": "Introduced the TSP Act of 2023 (S. 1650). Official summary: Taxpayers and Savers Protection Act of 2023 or the TSP Act of 2023 This bill prohibits the Thrift Savings Fund from investing in any security that has certain connections to a country of concern. (A country of concern is a country listed in the Annual Threat Assessment that the Office of the Director of National Intelligence provides to Congress. Latest action: referred to the Committee on Homeland Security and Governmental Affairs.",
+          "date": "2023-05-17",
+          "source": {
+            "title": "S. 1650: TSP Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1650"
+          }
+        },
+        {
+          "text": "Introduced the Protecting Ballot Measures from Foreign Influence Act (S. 1638). Official summary: This bill prohibits contributions or donations by foreign nationals in connection with state or local ballot initiatives or referenda. Latest action: referred to the Committee on Rules and Administration.",
+          "date": "2023-05-17",
+          "source": {
+            "title": "S. 1638: Protecting Ballot Measures from Foreign Influence Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1638"
+          }
+        },
+        {
+          "text": "Introduced the Financial Oversight and Management Board Integrity Act of 2023 (S. 922). Official summary: This bill disqualifies certain third-party advisory or consulting firms with a potential conflict of interest from advising a Financial Oversight and Management Board. Such a board has been established for Puerto Rico. Latest action: referred to the Committee on Energy and Natural Resources.",
+          "date": "2023-03-22",
+          "source": {
+            "title": "S. 922: Financial Oversight and Management Board Integrity Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/922"
+          }
+        },
+        {
+          "text": "Introduced the No Funds for Enablers of Adversarial Propaganda Act (S. 875). Official summary: This bill prohibits the receipt of federal funds by individuals or entities (including a government entity) conducting business with social media companies associated with countries of concern, defined as China, Russia, Iran, North Korea, Cuba, and Venezuela. Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2023-03-16",
+          "source": {
+            "title": "S. 875: No Funds for Enablers of Adversarial Propaganda Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/875"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 11
+    },
+    "ai-technology": {
+      "summary": "Introduced 9 bills on this issue in the 118th-119th Congresses, including the Artificial Intelligence Acquisitions Act of 2024 and the PRESERVE Online Speech Act of 2023.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced the Artificial Intelligence Acquisitions Act of 2024 (S. 4976). Its official title: “A bill to require the Office of Information and Communication Technology Services and other Federal agencies to develop a list of artificial intelligence products and services, and for other purposes.” Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2024-08-01",
+          "source": {
+            "title": "S. 4976: Artificial Intelligence Acquisitions Act of 2024",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4976"
+          }
+        },
+        {
+          "text": "Introduced the PRESERVE Online Speech Act of 2023 (S. 2314). Official summary: Preventing Restrictions and Empowering Speakers to Enable Robust and Varied Exchanges in Online Speech Act of 2023 or the PRESERVE Online Speech Act of 2023 This bill requires interactive computer services (e.g., social media companies) to issue a public disclosure containing specified information related to a request or recommendation by a government entity that the service moderate content on its platform. Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2023-07-13",
+          "source": {
+            "title": "S. 2314: PRESERVE Online Speech Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2314"
+          }
+        },
+        {
+          "text": "Introduced the Foreign Adversary Communications Transparency Act (S. 2114). Official summary: This bill requires the Federal Communications Commission (FCC) to annually publish a list of entities that hold a license or other authorization granted by the FCC and have ties to specified countries. Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2023-06-22",
+          "source": {
+            "title": "S. 2114: Foreign Adversary Communications Transparency Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2114"
+          }
+        },
+        {
+          "text": "Introduced the SPACE Act (S. 1483). Official summary: Space Protection of American Command and Enterprise Act or the SPACE Act This bill prohibits the purchase of certain telecommunications or aerospace equipment and services from China and requires reporting on investment by foreign entities in U.S. space companies. Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2023-05-09",
+          "source": {
+            "title": "S. 1483: SPACE Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1483"
+          }
+        },
+        {
+          "text": "Introduced the Removing Section 230 Immunity for Official Accounts of Censoring Foreign Adversaries Act (S. 941). Official summary: This bill eliminates liability protection (sometimes referred to as Section 230 protection) for particular social media platforms related to content generated or shared by adversarial foreign governments that restrict access to or censor social media platforms. Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2023-03-22",
+          "source": {
+            "title": "S. 941: Removing Section 230 Immunity for Official Accounts of Censoring Foreign Adversaries Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/941"
+          }
+        },
+        {
+          "text": "Introduced the DISCOURSE Act (S. 921). Official summary: Disincentivizing Internet Service Censorship of Online Users and Restrictions on Speech and Expression Act or the DISCOURSE Act This bill limits federal liability protections for a user or provider of an interactive computer service (e.g., a social media company) related to content provided by third parties. Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2023-03-22",
+          "source": {
+            "title": "S. 921: DISCOURSE Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/921"
+          }
+        },
+        {
+          "text": "Introduced the PATRIA Y VIDA Act of 2023 (S. 861). Official summary: Protecting Against Tyrants by Restoring Internet Access and Yielding Vital Interconnectivity in Designated Areas Act of 2023 or the PATRIA Y VIDA Act of 2023 This bill requires activities to expand the capacity of the U.S. government to transmit internet access and counter foreign internet censorship. Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2023-03-16",
+          "source": {
+            "title": "S. 861: PATRIA Y VIDA Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/861"
+          }
+        },
+        {
+          "text": "Introduced the COMETS Act (S. 590). Official summary: Contracts and Obligations Modernization for Efficient Terms of Service Act or the COMETS Act This bill permits the National Aeronautics and Space Administration (NASA) to acquire supplies and services through its procurement channels for non-NASA space activities carried out by other entities on NASA properties if certain conditions are met. Latest action: referred to the Committee on Commerce, Science, and Transportation.",
+          "date": "2023-03-01",
+          "source": {
+            "title": "S. 590: COMETS Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/590"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 1
+    },
+    "education": {
+      "summary": "Introduced 12 bills on this issue in the 118th-119th Congresses, including the Protecting Education from Malign Foreign Influence Act of 2023 and the Ending Subsidies for Pro-Terrorist Activity on Campus Act.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Introduced S.Res. 539. Official summary: This resolution supports the goals of National Catholic Schools Week, an event cosponsored by the National Catholic Educational Association and the U.S. Conference of Catholic Bishops and established to recognize the contributions of Catholic elementary and secondary schools in the United States. Latest action: Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent. (consideration: CR S322; text: CR S312-313).",
+          "date": "2024-01-31",
+          "source": {
+            "title": "S.Res. 539: A resolution supporting the contributions of Catholic schools in the United States and cel",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-resolution/539"
+          }
+        },
+        {
+          "text": "Introduced the Protecting Education from Malign Foreign Influence Act of 2023 (S. 3443). Its official title: “A bill to prohibit institutions of higher education, elementary schools, and secondary schools from receiving Federal funds if those schools or institutions have covered relationships with covered persons, and for other purposes.” Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2023-12-07",
+          "source": {
+            "title": "S. 3443: Protecting Education from Malign Foreign Influence Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3443"
+          }
+        },
+        {
+          "text": "Introduced the Ending Subsidies for Pro-Terrorist Activity on Campus Act (S. 3184). Official summary: This bill requires certain actions related to preventing terrorism and antisemitism on campus. Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2023-11-01",
+          "source": {
+            "title": "S. 3184: Ending Subsidies for Pro-Terrorist Activity on Campus Act",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/3184"
+          }
+        },
+        {
+          "text": "Introduced the Pregnant Students’ Rights Act of 2023 (S. 2974). Official summary: Pregnant Students' Rights Act of 2023 This bill requires a public institution of higher education (IHE) that participates in federal student-aid programs to provide information to admitted and enrolled students on the rights and resources for students who are pregnant or may become pregnant. Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2023-09-28",
+          "source": {
+            "title": "S. 2974: Pregnant Students’ Rights Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2974"
+          }
+        },
+        {
+          "text": "Introduced the PEACE Act of 2023 (S. 2468). Official summary: Protect Equality And Civics Education Act of 2023 or the PEACE Act of 2023 This bill prohibits the use of FY2023 funding made available for the American History and Civics Education program to fund a curriculum, teaching, or counseling that promotes a divisive concept (e.g., race stereotyping or scapegoating) under the priorities noticed in the Department of Education's proposed rule titled Proposed Priorities-American History and Civics Education , published on April 19, 2021. Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2023-07-25",
+          "source": {
+            "title": "S. 2468: PEACE Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2468"
+          }
+        },
+        {
+          "text": "Introduced the ELEVATE Act of 2023 (S. 2467). Official summary: Ensuring Linguistic Excellence and Vocational Aptitude by Teaching English Act of 2023 or the ELEVATE Act of 2023 This bill allows elementary and secondary school students who have migrated from Puerto Rico to the states to be fully considered as English learners for annual state allotments under the English Language Acquisition grant program. Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2023-07-25",
+          "source": {
+            "title": "S. 2467: ELEVATE Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2467"
+          }
+        },
+        {
+          "text": "Introduced the ACADEMIC Act of 2023 (S. 2469). Official summary: Assessing Children's Academic Development and the Emotional and Mental health Implications of COVID-19 Act of 2023 or the ACADEMIC Ac t of 2023 This bill directs the Department of Education (ED) to include an additional longitudinal component in an existing prekindergarten through 12th grade longitudinal educational study. Latest action: referred to the Committee on Health, Education, Labor, and Pensions.",
+          "date": "2023-07-25",
+          "source": {
+            "title": "S. 2469: ACADEMIC Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/2469"
+          }
+        },
+        {
+          "text": "Introduced the No Federal Funding for CCP Spying and Persuasion In Education Settings (SPIES) Act of 2023 (S. 1864). Official summary: This bill generally prohibits an institution of higher education (IHE) that hosts a Confucius Institute from receiving funding from the Department of Defense (DOD). A Confucius Institute is a cultural institute directly or indirectly funded by the Chinese government. Latest action: referred to the Committee on Armed Services.",
+          "date": "2023-06-07",
+          "source": {
+            "title": "S. 1864: No Federal Funding for CCP Spying and Persuasion In Education Settings (SPIES) Act of 2023",
+            "publisher": "Congress.gov (Library of Congress)",
+            "url": "https://www.congress.gov/bill/118th-congress/senate-bill/1864"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 4
+    }
+  }
+}

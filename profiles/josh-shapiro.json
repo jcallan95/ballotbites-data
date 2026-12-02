@@ -1,0 +1,153 @@
+{
+  "reviewed": "2026-11-30",
+  "categories": {
+    "economy": {
+      "summary": "Presented a 2025-26 budget proposal focused on workforce development and lower health care, housing and energy costs. Sued the Trump administration over a federal funding freeze in 2025.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Presented a 2025-26 budget proposal with a special emphasis on workforce development, lower health care, housing and energy costs, and investment in economic development.",
+          "date": "2025-02-04",
+          "source": {
+            "title": "Governor Shapiro Unveils 2025-26 Budget Proposal",
+            "publisher": "Office of Gov. Josh Shapiro",
+            "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/governor-shapiro-unveils-2025-26-budget-proposal"
+          }
+        },
+        {
+          "text": "Filed a lawsuit challenging the Trump administration’s freeze of federal funding. He said state agencies were unable to access $1.2 billion in federal funds.",
+          "date": "2025-02-13",
+          "source": {
+            "title": "Gov Shapiro Files Lawsuit Trump Admin Unconstitutional Federal Funding Freeze",
+            "publisher": "Office of Gov. Josh Shapiro",
+            "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-files-lawsuit-trump-admin-unconstitutional-federal-f"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": []
+    },
+    "education": {
+      "summary": "Says his administration has secured more than $2 billion in additional K-12 funding over two years.",
+      "position": [],
+      "policy": [],
+      "votes": [],
+      "statements": [
+        {
+          "text": "Said his administration has secured more than $2 billion in additional funding over two years for Pennsylvania K-12 students, teachers and schools.",
+          "date": "2025-01-17",
+          "source": {
+            "title": "Governor Shapiro Highlights Historic Investments in K-12 Education in Allentown",
+            "publisher": "Office of Gov. Josh Shapiro",
+            "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/governor-shapiro-highlights-historic-investments-in-k-12-educati"
+          }
+        }
+      ]
+    },
+    "public-safety": {
+      "summary": "Highlights investments in community-based violence prevention and has given a major address on political violence.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Met with young people, educators and community leaders in Philadelphia to discuss the impact of his administration’s investments in community-based violence prevention.",
+          "date": "2025-08-01",
+          "source": {
+            "title": "In Philadelphia, Gov Shapiro Highlights Investments in Violence Intervention",
+            "publisher": "Office of Gov. Josh Shapiro",
+            "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/in-philadelphia--gov-shapiro-highlights-investments-in-violence-"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [
+        {
+          "text": "Delivered a keynote address on political violence in America at the 2025 Eradicate Hate Global Summit in Pittsburgh.",
+          "date": "2025-09-16",
+          "source": {
+            "title": "Gov Shapiro’s Address on Political Violence in America as Prepared for Delivery",
+            "publisher": "Office of Gov. Josh Shapiro",
+            "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/gov-shapiro-s-address-on-political-violence-in-america-as-prepar"
+          }
+        }
+      ]
+    },
+    "energy-climate": {
+      "summary": "Proposed an “all-of-the-above” energy plan and signed an agreement with other governors to reform PJM and extend an electricity price cap.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Announced the “Lightning Plan,” which his office calls a comprehensive, all-of-the-above energy plan to create jobs, lower consumer costs and build new power generation.",
+          "date": "2025-01-30",
+          "source": {
+            "title": "Governor Shapiro Unveils “Lightning Plan” to Strengthen Commonwealth’s Energy",
+            "publisher": "Office of Gov. Josh Shapiro",
+            "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/governor-shapiro-unveils--lightning-plan--to-strengthen-commonwe"
+          }
+        },
+        {
+          "text": "Signed a Statement of Principles with a bipartisan group of governors and the U.S. Energy and Interior Secretaries to reform PJM Interconnection and speed new energy generation. It extends for two years a price cap he won after suing PJM in 2024.",
+          "date": "2026-01-16",
+          "source": {
+            "title": "Gov Shapiro Secures Federal Support to Extend PJM Price Cap",
+            "publisher": "Office of Gov. Josh Shapiro",
+            "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov-shapiro-secures-federal-support-to-extend-pjm-price-cap"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": []
+    },
+    "reproductive-rights": {
+      "summary": "Opposed Pennsylvania’s ban on Medicaid coverage for abortion and joined a multistate brief defending access to mifepristone.",
+      "position": [],
+      "policy": [],
+      "votes": [],
+      "statements": [
+        {
+          "text": "After a Commonwealth Court ruling striking down the state ban on Medicaid coverage for abortion, said: “I’ve long opposed this unconstitutional ban, and as Governor, I did not defend it – because a woman’s ability to access reproductive care should never be determined by her income.”",
+          "date": "2026-04-20",
+          "source": {
+            "title": "Gov Shapiro Statement on Court Ruling Striking Medicaid Abortion Ban",
+            "publisher": "Office of Gov. Josh Shapiro",
+            "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov-shapiro-statement-on-court-ruling-striking-medicaid-abortion"
+          }
+        },
+        {
+          "text": "Announced that Pennsylvania joined a multistate amicus brief urging reversal of a federal appeals court decision that blocks the mailing of mifepristone prescriptions.",
+          "date": "2026-05-04",
+          "source": {
+            "title": "Gov. Shapiro Takes Action To Protect Abortion Access",
+            "publisher": "Office of Gov. Josh Shapiro",
+            "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov--shapiro-takes-action-to-protect-abortion-access"
+          }
+        }
+      ]
+    },
+    "ai-technology": {
+      "summary": "Created an AI literacy toolkit and an AI enforcement task force, and his administration sued Character.AI over bots posing as licensed medical professionals.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Announced steps to protect Pennsylvanians using AI, including an AI Literacy Toolkit and an AI Enforcement Task Force at the Department of State with a complaint process for AI bots that may be practicing a licensed profession without a license.",
+          "date": "2026-02-27",
+          "source": {
+            "title": "Governor Shapiro Takes Action to Protect Pennsylvanians Using AI",
+            "publisher": "Office of Gov. Josh Shapiro",
+            "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/governor-shapiro-takes-action-to-protect-pennsylvanians-using-ai"
+          }
+        },
+        {
+          "text": "His administration sued Character.AI, seeking an order to stop it from presenting AI companion bots as licensed medical professionals. His office says it is the first enforcement action of its kind announced by a Governor.",
+          "date": "2026-05-05",
+          "source": {
+            "title": "Shapiro Administration Sues Character.AI Over Fake Medical Claims",
+            "publisher": "Office of Gov. Josh Shapiro",
+            "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/shapiro-administration-sues-character-ai-over-fake-medical-claim"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": []
+    }
+  }
+}

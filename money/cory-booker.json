@@ -1,0 +1,204 @@
+[
+ {
+  "year": 2026,
+  "office": "U.S. Senate",
+  "raised": 35910076,
+  "small_individuals": 14263794,
+  "large_individuals": 9988079,
+  "pacs": 569540,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 11088663,
+  "spent": 18897772,
+  "cash": 22899411,
+  "from_date": "2021-01-01",
+  "through": "2026-10-14",
+  "url": "https://www.fec.gov/data/candidate/S4NJ00185/",
+  "top_employers": [
+   {
+    "employer": "APOLLO GLOBAL MANAGEMENT",
+    "total": 39400
+   },
+   {
+    "employer": "LOWENSTEIN SANDLER LLP",
+    "total": 37200
+   },
+   {
+    "employer": "WINSTON & STRAWN LLP",
+    "total": 36855
+   },
+   {
+    "employer": "APOLLO",
+    "total": 33500
+   },
+   {
+    "employer": "BLACKSTONE",
+    "total": 29250
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Yechezkel Leider",
+    "city": "Lakewood",
+    "state": "NJ",
+    "total": 13200
+   },
+   {
+    "name": "Chana Gelbwachs",
+    "city": "Lakewood",
+    "state": "NJ",
+    "total": 13200
+   },
+   {
+    "name": "Karen E. Wagner",
+    "city": "New York",
+    "state": "NY",
+    "total": 12800
+   },
+   {
+    "name": "Martha Gabbert",
+    "city": "Minneapolis",
+    "state": "MN",
+    "total": 11700
+   },
+   {
+    "name": "Henry Iseman",
+    "city": "New York",
+    "state": "NY",
+    "total": 11600
+   },
+   {
+    "name": "Brian S. Snyder",
+    "city": "New York",
+    "state": "NY",
+    "total": 10800
+   },
+   {
+    "name": "Norman J. Radow",
+    "city": "Atlanta",
+    "state": "GA",
+    "total": 10200
+   },
+   {
+    "name": "Benjamin Shabtai",
+    "city": "Miami Beach",
+    "state": "FL",
+    "total": 10000
+   },
+   {
+    "name": "Kristin Hull",
+    "city": "Piedmont",
+    "state": "CA",
+    "total": 8700
+   },
+   {
+    "name": "David Levine",
+    "city": "New York",
+    "state": "NY",
+    "total": 8500
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2020,
+  "office": "U.S. Senate",
+  "raised": 16619139,
+  "small_individuals": 3936760,
+  "large_individuals": 7005908,
+  "pacs": 1265745,
+  "parties": 2850,
+  "self_funded": 0,
+  "other": 4407877,
+  "spent": 11579012,
+  "cash": 5887106,
+  "from_date": "2015-01-01",
+  "through": "2020-12-31",
+  "url": "https://www.fec.gov/data/candidate/S4NJ00185/",
+  "top_employers": [
+   {
+    "employer": "APOLLO GLOBAL MANAGEMENT",
+    "total": 48000
+   },
+   {
+    "employer": "UNITED AIRLINES",
+    "total": 39025
+   },
+   {
+    "employer": "LOWENSTEIN SANDLER LLP",
+    "total": 35700
+   },
+   {
+    "employer": "THE CHARMER SUNBELT GROUP",
+    "total": 32600
+   },
+   {
+    "employer": "SULLIVAN & CROMWELL LLP",
+    "total": 28970
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Margaret Crotty",
+    "city": "New York",
+    "state": "NY",
+    "total": 13200
+   },
+   {
+    "name": "Steven Ungerleider",
+    "city": "Healdsburg",
+    "state": "CA",
+    "total": 12000
+   },
+   {
+    "name": "Sean Parker",
+    "city": "Palo Alto",
+    "state": "CA",
+    "total": 11200
+   },
+   {
+    "name": "Camille Fishel",
+    "city": "Bensalem",
+    "state": "PA",
+    "total": 11200
+   },
+   {
+    "name": "Christina M. Dunican",
+    "city": "Ridgewood",
+    "state": "NJ",
+    "total": 11000
+   },
+   {
+    "name": "Mark Gallogly",
+    "city": "New York",
+    "state": "NY",
+    "total": 11000
+   },
+   {
+    "name": "Michael Novogratz",
+    "city": "New York",
+    "state": "NY",
+    "total": 11000
+   },
+   {
+    "name": "Emanuel Friedman",
+    "city": "Washington",
+    "state": "DC",
+    "total": 10800
+   },
+   {
+    "name": "Donald R, , Mullen Jr.",
+    "city": "New York",
+    "state": "NY",
+    "total": 10800
+   },
+   {
+    "name": "Wayne C. Paglieri",
+    "city": "Summit",
+    "state": "NJ",
+    "total": 10800
+   }
+  ],
+  "top_donors_min_gift": 2000
+ }
+]

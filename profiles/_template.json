@@ -1,0 +1,14 @@
+{
+  "reviewed": "YYYY-MM-DD",
+  "categories": {
+    "economy": {
+      "summary": "One or two plain sentences, 40 words or fewer, that a reader can take in within 30 seconds.",
+      "position": [
+        { "text": "What the candidate has said their position is.", "date": "YYYY-MM-DD", "source": { "title": "Page or document title", "publisher": "Who published it", "url": "https://..." } }
+      ],
+      "policy": [],
+      "votes": [],
+      "statements": []
+    }
+  }
+}

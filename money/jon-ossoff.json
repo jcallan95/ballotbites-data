@@ -1,0 +1,204 @@
+[
+ {
+  "year": 2026,
+  "office": "U.S. Senate",
+  "raised": 136610982,
+  "small_individuals": 66786530,
+  "large_individuals": 54223515,
+  "pacs": 1211678,
+  "parties": 13319,
+  "self_funded": 0,
+  "other": 14375940,
+  "spent": 125808380,
+  "cash": 15134336,
+  "from_date": "2021-01-01",
+  "through": "2026-10-14",
+  "url": "https://www.fec.gov/data/candidate/S8GA00180/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 135141
+   },
+   {
+    "employer": "DELTA AIR LINES",
+    "total": 86001
+   },
+   {
+    "employer": "EMORY UNIVERSITY",
+    "total": 81740
+   },
+   {
+    "employer": "ANTHROPIC",
+    "total": 71500
+   },
+   {
+    "employer": "KAISER PERMANENTE",
+    "total": 43727
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Deborah McManus",
+    "city": "New York",
+    "state": "NY",
+    "total": 20500
+   },
+   {
+    "name": "Frank Archibald IV Critz",
+    "city": "Atlanta",
+    "state": "GA",
+    "total": 16500
+   },
+   {
+    "name": "Tori Thomas",
+    "city": "Mclean",
+    "state": "VA",
+    "total": 14900
+   },
+   {
+    "name": "Marcia Kunstel",
+    "city": "Jackson",
+    "state": "WY",
+    "total": 14000
+   },
+   {
+    "name": "John Mansfield",
+    "city": "Gainesville",
+    "state": "GA",
+    "total": 13500
+   },
+   {
+    "name": "Jane Cafritz",
+    "city": "Washington",
+    "state": "DC",
+    "total": 13500
+   },
+   {
+    "name": "Susan Dix Clymer",
+    "city": "Suwanee",
+    "state": "GA",
+    "total": 11600
+   },
+   {
+    "name": "Sarah Merner",
+    "city": "Seattle",
+    "state": "WA",
+    "total": 10500
+   },
+   {
+    "name": "Jonathan Kramer",
+    "city": "Eagle",
+    "state": "ID",
+    "total": 10500
+   },
+   {
+    "name": "Karen Conway",
+    "city": "Boston",
+    "state": "MA",
+    "total": 10500
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2020,
+  "office": "U.S. Senate",
+  "raised": 156146538,
+  "small_individuals": 69694694,
+  "large_individuals": 75460308,
+  "pacs": 863565,
+  "parties": 64473,
+  "self_funded": 450000,
+  "other": 9613497,
+  "spent": 151814804,
+  "cash": 4331733,
+  "from_date": "2019-06-25",
+  "through": "2020-12-31",
+  "url": "https://www.fec.gov/data/candidate/S8GA00180/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 751643
+   },
+   {
+    "employer": "MICROSOFT",
+    "total": 200733
+   },
+   {
+    "employer": "APPLE",
+    "total": 192267
+   },
+   {
+    "employer": "FACEBOOK",
+    "total": 181079
+   },
+   {
+    "employer": "AMAZON",
+    "total": 172977
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Pete Desimone",
+    "city": "Trabuco Canyon",
+    "state": "CA",
+    "total": 17800
+   },
+   {
+    "name": "Deborah L. Beckett",
+    "city": "Rochester",
+    "state": "MN",
+    "total": 15200
+   },
+   {
+    "name": "Saul Rosenthal",
+    "city": "New York",
+    "state": "NY",
+    "total": 11200
+   },
+   {
+    "name": "Stephen Mandel",
+    "city": "Greenwich",
+    "state": "CT",
+    "total": 11200
+   },
+   {
+    "name": "Robert Epstein",
+    "city": "Birmingham",
+    "state": "MI",
+    "total": 11200
+   },
+   {
+    "name": "Deborah Simon",
+    "city": "Carmel",
+    "state": "IN",
+    "total": 10900
+   },
+   {
+    "name": "Tomas Fuller",
+    "city": "Santa Monica",
+    "state": "CA",
+    "total": 10750
+   },
+   {
+    "name": "Bruce Tully",
+    "city": "New York",
+    "state": "NY",
+    "total": 10700
+   },
+   {
+    "name": "Richard Anderson",
+    "city": "Shepherdstown",
+    "state": "WV",
+    "total": 8400
+   },
+   {
+    "name": "Richard Katz",
+    "city": "New York",
+    "state": "NY",
+    "total": 8400
+   }
+  ],
+  "top_donors_min_gift": 2000
+ }
+]

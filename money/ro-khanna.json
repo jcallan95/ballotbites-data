@@ -1,0 +1,608 @@
+[
+ {
+  "year": 2026,
+  "office": "U.S. House",
+  "raised": 15320813,
+  "small_individuals": 1885097,
+  "large_individuals": 12376973,
+  "pacs": 1000,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 1057743,
+  "spent": 9451502,
+  "cash": 16578402,
+  "from_date": "2025-01-01",
+  "through": "2026-10-14",
+  "url": "https://www.fec.gov/data/candidate/H4CA12055/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 152730
+   },
+   {
+    "employer": "KKR",
+    "total": 138300
+   },
+   {
+    "employer": "STANFORD UNIVERSITY",
+    "total": 41105
+   },
+   {
+    "employer": "ANTHROPIC",
+    "total": 41000
+   },
+   {
+    "employer": "MICROSOFT",
+    "total": 38000
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Sujit Banerjee",
+    "city": "Atherton",
+    "state": "CA",
+    "total": 14000
+   },
+   {
+    "name": "Charles Ortner",
+    "city": "Los Angeles",
+    "state": "CA",
+    "total": 14000
+   },
+   {
+    "name": "Girish Sastry",
+    "city": "Santa Fe",
+    "state": "NM",
+    "total": 14000
+   },
+   {
+    "name": "Hisao Kushi",
+    "city": "New York",
+    "state": "NY",
+    "total": 14000
+   },
+   {
+    "name": "Arun Kumar",
+    "city": "Los Altos Hills",
+    "state": "CA",
+    "total": 14000
+   },
+   {
+    "name": "Kavitha Bhatia",
+    "city": "Los Angeles",
+    "state": "CA",
+    "total": 14000
+   },
+   {
+    "name": "Khaldoun Baghdadi",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 14000
+   },
+   {
+    "name": "Susan Lord",
+    "city": "Santa Monica",
+    "state": "CA",
+    "total": 12000
+   },
+   {
+    "name": "Rakesh Mathur",
+    "city": "Monte Sereno",
+    "state": "CA",
+    "total": 10600
+   },
+   {
+    "name": "Suzan Halabi",
+    "city": "Menlo Park",
+    "state": "CA",
+    "total": 10500
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2024,
+  "office": "U.S. House",
+  "raised": 10570516,
+  "small_individuals": 647965,
+  "large_individuals": 9483000,
+  "pacs": 2000,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 437551,
+  "spent": 5149946,
+  "cash": 10709091,
+  "from_date": "2023-01-01",
+  "through": "2024-12-31",
+  "url": "https://www.fec.gov/data/candidate/H4CA12055/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 160885
+   },
+   {
+    "employer": "APPLE",
+    "total": 33025
+   },
+   {
+    "employer": "ACCEL",
+    "total": 29700
+   },
+   {
+    "employer": "COOLEY LLP",
+    "total": 28800
+   },
+   {
+    "employer": "MORGAN STANLEY",
+    "total": 28300
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Motasim Sirhan",
+    "city": "Milpitas",
+    "state": "CA",
+    "total": 19800
+   },
+   {
+    "name": "Ian Slome",
+    "city": "New York",
+    "state": "NY",
+    "total": 19800
+   },
+   {
+    "name": "Jack Cogen",
+    "city": "New York",
+    "state": "NY",
+    "total": 13200
+   },
+   {
+    "name": "Jason Papier",
+    "city": "San Jose",
+    "state": "CA",
+    "total": 13200
+   },
+   {
+    "name": "Nicole Clemens",
+    "city": "Pacific Palisades",
+    "state": "CA",
+    "total": 13200
+   },
+   {
+    "name": "Susan Papier",
+    "city": "San Jose",
+    "state": "CA",
+    "total": 13200
+   },
+   {
+    "name": "Shuba Raghavan",
+    "city": "Oakland",
+    "state": "CA",
+    "total": 13200
+   },
+   {
+    "name": "Deidre Scaramucci",
+    "city": "Manhasset",
+    "state": "NY",
+    "total": 13200
+   },
+   {
+    "name": "Sumir Chadha",
+    "city": "Hillsborough",
+    "state": "CA",
+    "total": 13200
+   },
+   {
+    "name": "Sumit Sadana",
+    "city": "Fremont",
+    "state": "CA",
+    "total": 13200
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2022,
+  "office": "U.S. House",
+  "raised": 5949744,
+  "small_individuals": 245834,
+  "large_individuals": 5669265,
+  "pacs": 0,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 34645,
+  "spent": 2922351,
+  "cash": 5288521,
+  "from_date": "2021-01-01",
+  "through": "2022-12-31",
+  "url": "https://www.fec.gov/data/candidate/H4CA12055/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 96971
+   },
+   {
+    "employer": "COOLEY LLP",
+    "total": 23800
+   },
+   {
+    "employer": "KLEINER PERKINS",
+    "total": 23200
+   },
+   {
+    "employer": "STANFORD UNIVERSITY",
+    "total": 21130
+   },
+   {
+    "employer": "WILSON SONSINI",
+    "total": 20200
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Tom Chavez",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 11600
+   },
+   {
+    "name": "David Magerman",
+    "city": "Merion Station",
+    "state": "PA",
+    "total": 11600
+   },
+   {
+    "name": "Saumya Nandi",
+    "city": "Chicago",
+    "state": "IL",
+    "total": 11600
+   },
+   {
+    "name": "Molly J. Coye",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 11400
+   },
+   {
+    "name": "John Cumbers",
+    "city": "Lafayette",
+    "state": "CA",
+    "total": 11200
+   },
+   {
+    "name": "Drew Perkins",
+    "city": "Los Gatos",
+    "state": "CA",
+    "total": 11200
+   },
+   {
+    "name": "Ricardo Jenez",
+    "city": "Mountain View",
+    "state": "CA",
+    "total": 11200
+   },
+   {
+    "name": "James Kirkland",
+    "city": "San Jose",
+    "state": "CA",
+    "total": 10800
+   },
+   {
+    "name": "Wences Casares",
+    "city": "Woodside",
+    "state": "CA",
+    "total": 10600
+   },
+   {
+    "name": "Purva Sinha",
+    "city": "Palo Alto",
+    "state": "CA",
+    "total": 8700
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2020,
+  "office": "U.S. House",
+  "raised": 3917727,
+  "small_individuals": 458130,
+  "large_individuals": 3448779,
+  "pacs": 0,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 10818,
+  "spent": 2535202,
+  "cash": 2261128,
+  "from_date": "2019-01-01",
+  "through": "2020-12-31",
+  "url": "https://www.fec.gov/data/candidate/H4CA12055/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 34775
+   },
+   {
+    "employer": "ACCEL",
+    "total": 22400
+   },
+   {
+    "employer": "Y COMBINATOR",
+    "total": 20600
+   },
+   {
+    "employer": "KLEINER PERKINS",
+    "total": 17800
+   },
+   {
+    "employer": "STANFORD UNIVERSITY",
+    "total": 17170
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Chris Larsen",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 16200
+   },
+   {
+    "name": "Jacob Helberg",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 11200
+   },
+   {
+    "name": "Roger McNamee",
+    "city": "Campbell",
+    "state": "CA",
+    "total": 11000
+   },
+   {
+    "name": "Loren Dakin",
+    "city": "Portola Valley",
+    "state": "CA",
+    "total": 11000
+   },
+   {
+    "name": "Andrew Thorburn",
+    "city": "Villa Park",
+    "state": "CA",
+    "total": 8400
+   },
+   {
+    "name": "Julie Packard",
+    "city": "Soquel",
+    "state": "CA",
+    "total": 8300
+   },
+   {
+    "name": "Shaun Modi",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 5600
+   },
+   {
+    "name": "Robert Trahan",
+    "city": "Hillsborough",
+    "state": "CA",
+    "total": 5600
+   },
+   {
+    "name": "Cooper Hefner",
+    "city": "Los Angeles",
+    "state": "CA",
+    "total": 5600
+   },
+   {
+    "name": "Bruce Ackerman",
+    "city": "Branford",
+    "state": "CT",
+    "total": 5600
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2018,
+  "office": "U.S. House",
+  "raised": 2745646,
+  "small_individuals": 165194,
+  "large_individuals": 2565347,
+  "pacs": 2000,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 13105,
+  "spent": 1922134,
+  "cash": 878604,
+  "from_date": "2017-01-01",
+  "through": "2018-12-31",
+  "url": "https://www.fec.gov/data/candidate/H4CA12055/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 26625
+   },
+   {
+    "employer": "ACCEL PARTNERS",
+    "total": 18900
+   },
+   {
+    "employer": "ACCEL-KKR",
+    "total": 18049
+   },
+   {
+    "employer": "Y COMBINATOR",
+    "total": 13500
+   },
+   {
+    "employer": "BLACKSTONE",
+    "total": 12900
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Brad Garlinghouse",
+    "city": "Atherton",
+    "state": "CA",
+    "total": 8100
+   },
+   {
+    "name": "Andrew Cleeland",
+    "city": "Portola Valley",
+    "state": "CA",
+    "total": 8100
+   },
+   {
+    "name": "Ashmeet Sidana",
+    "city": "Palo Alto",
+    "state": "CA",
+    "total": 5400
+   },
+   {
+    "name": "Manahar Shah",
+    "city": "Orange",
+    "state": "CA",
+    "total": 5400
+   },
+   {
+    "name": "Tracy Sedlock",
+    "city": "Atherton",
+    "state": "CA",
+    "total": 5400
+   },
+   {
+    "name": "Sarah Sands",
+    "city": "Palo Alto",
+    "state": "CA",
+    "total": 5400
+   },
+   {
+    "name": "Meredith Rothrock",
+    "city": "Portola Valley",
+    "state": "CA",
+    "total": 5400
+   },
+   {
+    "name": "William Romans",
+    "city": "Menlo Park",
+    "state": "CA",
+    "total": 5400
+   },
+   {
+    "name": "Paula Rantz",
+    "city": "Palo Alto",
+    "state": "CA",
+    "total": 5400
+   },
+   {
+    "name": "Deepak Raj",
+    "city": "Princeton",
+    "state": "NJ",
+    "total": 5400
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2016,
+  "office": "U.S. House",
+  "raised": 3732538,
+  "small_individuals": 55245,
+  "large_individuals": 3662676,
+  "pacs": 0,
+  "parties": 0,
+  "self_funded": 5400,
+  "other": 9217,
+  "spent": 3679116,
+  "cash": 55092,
+  "from_date": "2015-01-01",
+  "through": "2016-12-31",
+  "url": "https://www.fec.gov/data/candidate/H4CA12055/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 62900
+   },
+   {
+    "employer": "SALESFORCE.COM",
+    "total": 21600
+   },
+   {
+    "employer": "BLACKSTONE GROUP",
+    "total": 21200
+   },
+   {
+    "employer": "ORACLE",
+    "total": 19050
+   },
+   {
+    "employer": "WILSON SONSINI GOODRICH & ROSATI",
+    "total": 17751
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Stephen Luczo",
+    "city": "Los Gatos",
+    "state": "CA",
+    "total": 10800
+   },
+   {
+    "name": "Sarah Sands",
+    "city": "Palo Alto",
+    "state": "CA",
+    "total": 10800
+   },
+   {
+    "name": "Kanwal S Rekhi",
+    "city": "Monte Sereno",
+    "state": "CA",
+    "total": 10800
+   },
+   {
+    "name": "Ann Rekhi",
+    "city": "Monte Sereno",
+    "state": "CA",
+    "total": 10800
+   },
+   {
+    "name": "Mauree Jane Perry",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 10800
+   },
+   {
+    "name": "Mark Steven Perry",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 10800
+   },
+   {
+    "name": "Drew Perkins",
+    "city": "Saratoga",
+    "state": "CA",
+    "total": 10800
+   },
+   {
+    "name": "Sujay Jaswa",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 10800
+   },
+   {
+    "name": "Lily Sarafan",
+    "city": "Los Gatos",
+    "state": "CA",
+    "total": 8100
+   },
+   {
+    "name": "Amy Joyce Rao",
+    "city": "Palo Alto",
+    "state": "CA",
+    "total": 8100
+   }
+  ],
+  "top_donors_min_gift": 2000
+ }
+]

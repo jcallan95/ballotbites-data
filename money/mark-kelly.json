@@ -1,0 +1,305 @@
+[
+ {
+  "year": 2028,
+  "office": "U.S. Senate",
+  "raised": 58403856,
+  "small_individuals": 36027143,
+  "large_individuals": 21635952,
+  "pacs": 89847,
+  "parties": 0,
+  "self_funded": 23,
+  "other": 650891,
+  "spent": 33363582,
+  "cash": 26498149,
+  "from_date": "2023-01-01",
+  "through": "2026-09-30",
+  "url": "https://www.fec.gov/data/candidate/S0AZ00350/",
+  "top_employers": [
+   {
+    "employer": "UNIVERSITY OF ARIZONA",
+    "total": 20022
+   },
+   {
+    "employer": "JOHN GORRIE INVESTMENT GROUP, LLC",
+    "total": 17500
+   },
+   {
+    "employer": "ARIZONA STATE UNIVERSITY",
+    "total": 17278
+   },
+   {
+    "employer": "GOOGLE",
+    "total": 14802
+   },
+   {
+    "employer": "REGLAGENE, INC.",
+    "total": 14500
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "David H Anderson",
+    "city": "Ketchum",
+    "state": "ID",
+    "total": 14000
+   },
+   {
+    "name": "Craig Greene",
+    "city": "Carlsbad",
+    "state": "CA",
+    "total": 14000
+   },
+   {
+    "name": "Paul Lewis",
+    "city": "Kingman",
+    "state": "AZ",
+    "total": 13300
+   },
+   {
+    "name": "Jonathan Coon",
+    "city": "West Lake Hills",
+    "state": "TX",
+    "total": 13200
+   },
+   {
+    "name": "Delores B Weaver",
+    "city": "Jacksonville",
+    "state": "FL",
+    "total": 13100
+   },
+   {
+    "name": "Dinah Larsen",
+    "city": "Tualatin",
+    "state": "OR",
+    "total": 12800
+   },
+   {
+    "name": "Margot B Perot",
+    "city": "Dallas",
+    "state": "TX",
+    "total": 12100
+   },
+   {
+    "name": "Mary Gillar",
+    "city": "Austin",
+    "state": "TX",
+    "total": 11300
+   },
+   {
+    "name": "Alan Jones",
+    "city": "New York",
+    "state": "NY",
+    "total": 10500
+   },
+   {
+    "name": "James C Chambers",
+    "city": "Hillsdale",
+    "state": "NY",
+    "total": 10500
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2022,
+  "office": "U.S. Senate",
+  "raised": 92771344,
+  "small_individuals": 38607395,
+  "large_individuals": 47574805,
+  "pacs": 1477485,
+  "parties": 51200,
+  "self_funded": 0,
+  "other": 5060459,
+  "spent": 92715992,
+  "cash": 1457875,
+  "from_date": "2021-01-01",
+  "through": "2022-12-31",
+  "url": "https://www.fec.gov/data/candidate/S0AZ00350/",
+  "top_employers": [
+   {
+    "employer": "UNIVERSITY OF ARIZONA",
+    "total": 94106
+   },
+   {
+    "employer": "GOOGLE",
+    "total": 83352
+   },
+   {
+    "employer": "ARIZONA STATE UNIVERSITY",
+    "total": 59513
+   },
+   {
+    "employer": "APPLE",
+    "total": 55479
+   },
+   {
+    "employer": "MICROSOFT",
+    "total": 48773
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Dale Taylor",
+    "city": "Chicago",
+    "state": "IL",
+    "total": 17633
+   },
+   {
+    "name": "Bryan Cranston",
+    "city": "Encino",
+    "state": "CA",
+    "total": 16800
+   },
+   {
+    "name": "Stephen Curtin",
+    "city": "Tucson",
+    "state": "AZ",
+    "total": 14500
+   },
+   {
+    "name": "Stephen Cormier",
+    "city": "Mansfield",
+    "state": "LA",
+    "total": 13500
+   },
+   {
+    "name": "Jonathan Soros",
+    "city": "New York",
+    "state": "NY",
+    "total": 12214
+   },
+   {
+    "name": "Michael L. Klein",
+    "city": "Marble Falls",
+    "state": "TX",
+    "total": 11600
+   },
+   {
+    "name": "Don Martin",
+    "city": "Tucson",
+    "state": "AZ",
+    "total": 11600
+   },
+   {
+    "name": "Susan Celia Swan",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 11600
+   },
+   {
+    "name": "Robert Katz",
+    "city": "Boulder",
+    "state": "CO",
+    "total": 11600
+   },
+   {
+    "name": "Donna L Moog",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "total": 11600
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2020,
+  "office": "U.S. Senate",
+  "raised": 101106584,
+  "small_individuals": 47330086,
+  "large_individuals": 50903150,
+  "pacs": 837391,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 2035957,
+  "spent": 99704060,
+  "cash": 1402523,
+  "from_date": "2019-01-01",
+  "through": "2020-12-31",
+  "url": "https://www.fec.gov/data/candidate/S0AZ00350/",
+  "top_employers": [
+   {
+    "employer": "GOOGLE",
+    "total": 181521
+   },
+   {
+    "employer": "UNIVERSITY OF ARIZONA",
+    "total": 148368
+   },
+   {
+    "employer": "FACEBOOK",
+    "total": 77848
+   },
+   {
+    "employer": "ARIZONA STATE UNIVERSITY",
+    "total": 70206
+   },
+   {
+    "employer": "MICROSOFT",
+    "total": 65621
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Paul Lipton",
+    "city": "Tucson",
+    "state": "AZ",
+    "total": 14825
+   },
+   {
+    "name": "David Karp",
+    "city": "Brooklyn",
+    "state": "NY",
+    "total": 11200
+   },
+   {
+    "name": "Paul Asente",
+    "city": "Redwood City",
+    "state": "CA",
+    "total": 11200
+   },
+   {
+    "name": "Michael Ryan",
+    "city": "New York",
+    "state": "NY",
+    "total": 11200
+   },
+   {
+    "name": "Cheryl Cahill",
+    "city": "Tucson",
+    "state": "AZ",
+    "total": 11200
+   },
+   {
+    "name": "David Zuckerman",
+    "city": "Los Angeles",
+    "state": "CA",
+    "total": 10600
+   },
+   {
+    "name": "Bryan Cranston",
+    "city": "Encino",
+    "state": "CA",
+    "total": 10600
+   },
+   {
+    "name": "Alexander Barbanell",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "total": 9800
+   },
+   {
+    "name": "Marcia Barinaga",
+    "city": "Marshall",
+    "state": "CA",
+    "total": 8400
+   },
+   {
+    "name": "Howard Specter",
+    "city": "Naples",
+    "state": "FL",
+    "total": 8400
+   }
+  ],
+  "top_donors_min_gift": 2000
+ }
+]

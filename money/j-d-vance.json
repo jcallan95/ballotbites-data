@@ -1,0 +1,204 @@
+[
+ {
+  "year": 2028,
+  "office": "U.S. Senate",
+  "raised": 2935738,
+  "small_individuals": 1137009,
+  "large_individuals": 1004419,
+  "pacs": 440400,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 353910,
+  "spent": 3220540,
+  "cash": 156507,
+  "from_date": "2023-01-01",
+  "through": "2026-09-30",
+  "url": "https://www.fec.gov/data/candidate/S2OH00436/",
+  "top_employers": [
+   {
+    "employer": "KAIVAC INC",
+    "total": 14500
+   },
+   {
+    "employer": "CHARTER COMMUNICATIONS",
+    "total": 13200
+   },
+   {
+    "employer": "KAIVAC INC.",
+    "total": 9500
+   },
+   {
+    "employer": "SITE DEVELOPMENT",
+    "total": 9451
+   },
+   {
+    "employer": "TRIHEALTH",
+    "total": 8750
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Alison Kay",
+    "city": "Beverly Hills",
+    "state": "CA",
+    "total": 6600
+   },
+   {
+    "name": "Brian Armstrong",
+    "city": "San Francisco",
+    "state": "CA",
+    "total": 6600
+   },
+   {
+    "name": "Wallis Watson",
+    "city": "Green Valley",
+    "state": "AZ",
+    "total": 6600
+   },
+   {
+    "name": "Eugene Murphy",
+    "city": "Plandome",
+    "state": "NY",
+    "total": 6600
+   },
+   {
+    "name": "Russell B. Klein",
+    "city": "Columbus",
+    "state": "OH",
+    "total": 5800
+   },
+   {
+    "name": "Louis Rene Robichaud",
+    "city": "Cincinnati",
+    "state": "OH",
+    "total": 5800
+   },
+   {
+    "name": "John William III Lodge",
+    "city": "Houston",
+    "state": "TX",
+    "total": 5000
+   },
+   {
+    "name": "Karma Newverry",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "total": 4950
+   },
+   {
+    "name": "Charles Shor",
+    "city": "Cincinnati",
+    "state": "OH",
+    "total": 3435
+   },
+   {
+    "name": "Scott Weber",
+    "city": "Minneapolis",
+    "state": "MN",
+    "total": 3300
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2022,
+  "office": "U.S. Senate",
+  "raised": 15994977,
+  "small_individuals": 3748116,
+  "large_individuals": 5205513,
+  "pacs": 793473,
+  "parties": 51700,
+  "self_funded": 1400000,
+  "other": 4796175,
+  "spent": 15553668,
+  "cash": 441309,
+  "from_date": "2021-03-17",
+  "through": "2022-12-31",
+  "url": "https://www.fec.gov/data/candidate/S2OH00436/",
+  "top_employers": [
+   {
+    "employer": "BLACKSTONE",
+    "total": 20305
+   },
+   {
+    "employer": "AMERICAN FINANCIAL GROUP",
+    "total": 17400
+   },
+   {
+    "employer": "KIMBLE COMPANIES",
+    "total": 17400
+   },
+   {
+    "employer": "TRIHEALTH",
+    "total": 17215
+   },
+   {
+    "employer": "HASLAM SPORTS GROUP",
+    "total": 14500
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "John Stock",
+    "city": "Sandusky",
+    "state": "OH",
+    "total": 11800
+   },
+   {
+    "name": "David Campbell",
+    "city": "Davidsonville",
+    "state": "MD",
+    "total": 11600
+   },
+   {
+    "name": "Craig Sumerel",
+    "city": "Cincinnati",
+    "state": "OH",
+    "total": 10800
+   },
+   {
+    "name": "Regina Mitchell",
+    "city": "Warren",
+    "state": "OH",
+    "total": 10000
+   },
+   {
+    "name": "Sue A. Clarke",
+    "city": "Cincinnati",
+    "state": "OH",
+    "total": 9200
+   },
+   {
+    "name": "Kate O'Scannlain",
+    "city": "Chevy Chase",
+    "state": "MD",
+    "total": 8700
+   },
+   {
+    "name": "Matt Johnson",
+    "city": "Chevy Chase",
+    "state": "MD",
+    "total": 8700
+   },
+   {
+    "name": "Dean Rosen",
+    "city": "Washington",
+    "state": "DC",
+    "total": 8700
+   },
+   {
+    "name": "James Robertson",
+    "city": "Mobile",
+    "state": "AL",
+    "total": 8700
+   },
+   {
+    "name": "Jonathan Baron",
+    "city": "Washington",
+    "state": "DC",
+    "total": 7900
+   }
+  ],
+  "top_donors_min_gift": 2000
+ }
+]

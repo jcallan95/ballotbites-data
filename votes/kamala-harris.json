@@ -1,0 +1,119 @@
+[
+ {
+  "key": "115-1-111",
+  "vote": "Nay"
+ },
+ {
+  "key": "115-1-199",
+  "vote": "Yea"
+ },
+ {
+  "key": "115-1-303",
+  "vote": "Nay"
+ },
+ {
+  "key": "115-1-311",
+  "vote": "Nay"
+ },
+ {
+  "key": "115-2-128",
+  "vote": "Nay"
+ },
+ {
+  "key": "115-2-139",
+  "vote": "Yea"
+ },
+ {
+  "key": "115-2-180",
+  "vote": "Yea"
+ },
+ {
+  "key": "115-2-181",
+  "vote": "Nay"
+ },
+ {
+  "key": "115-2-193",
+  "vote": "Yea"
+ },
+ {
+  "key": "115-2-207",
+  "vote": "Yea"
+ },
+ {
+  "key": "115-2-212",
+  "vote": "Yea"
+ },
+ {
+  "key": "115-2-223",
+  "vote": "Nay"
+ },
+ {
+  "key": "115-2-271",
+  "vote": "Yea"
+ },
+ {
+  "key": "116-1-26",
+  "vote": "Nay"
+ },
+ {
+  "key": "116-1-188",
+  "vote": "Not Voting"
+ },
+ {
+  "key": "116-1-262",
+  "vote": "Not Voting"
+ },
+ {
+  "key": "116-1-311",
+  "vote": "Yea"
+ },
+ {
+  "key": "116-1-341",
+  "vote": "Not Voting"
+ },
+ {
+  "key": "116-1-400",
+  "vote": "Not Voting"
+ },
+ {
+  "key": "116-2-14",
+  "vote": "Nay"
+ },
+ {
+  "key": "116-2-33",
+  "vote": "Guilty"
+ },
+ {
+  "key": "116-2-34",
+  "vote": "Guilty"
+ },
+ {
+  "key": "116-2-80",
+  "vote": "Yea"
+ },
+ {
+  "key": "116-2-121",
+  "vote": "Yea"
+ },
+ {
+  "key": "116-2-140",
+  "vote": "Nay"
+ },
+ {
+  "key": "116-2-197",
+  "vote": "Not Voting"
+ },
+ {
+  "key": "116-2-224",
+  "vote": "Nay"
+ },
+ {
+  "key": "116-2-264",
+  "vote": "Not Voting"
+ },
+ {
+  "key": "117-2-325",
+  "vote": "Yea",
+  "note": "Vice President, broke the tie"
+ }
+]

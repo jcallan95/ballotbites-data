@@ -1,0 +1,787 @@
+{
+  "reviewed": "2026-12-01",
+  "categories": {
+    "ai-technology": {
+      "summary": "Signed 28 executive orders on this issue, by title. The 8 most recent are listed.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Signed Executive Order 14423, “Establishing the United States Space Academy.”",
+          "date": "2026-08-28",
+          "source": {
+            "title": "Executive Order 14423: Establishing the United States Space Academy",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/09/03/2026-18141/establishing-the-united-states-space-academy"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14413, “Ushering in the Next Frontier of Quantum Innovation.”",
+          "date": "2026-06-22",
+          "source": {
+            "title": "Executive Order 14413: Ushering in the Next Frontier of Quantum Innovation",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/06/25/2026-12910/ushering-in-the-next-frontier-of-quantum-innovation"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14409, “Promoting Advanced Artificial Intelligence Innovation and Security.”",
+          "date": "2026-06-02",
+          "source": {
+            "title": "Executive Order 14409: Promoting Advanced Artificial Intelligence Innovation and Security",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/06/05/2026-11415/promoting-advanced-artificial-intelligence-innovation-and-security"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14390, “Combating Cybercrime, Fraud, and Predatory Schemes Against American Citizens.”",
+          "date": "2026-03-06",
+          "source": {
+            "title": "Executive Order 14390: Combating Cybercrime, Fraud, and Predatory Schemes Against American Citizens",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/03/11/2026-04826/combating-cybercrime-fraud-and-predatory-schemes-against-american-citizens"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14369, “Ensuring American Space Superiority.”",
+          "date": "2025-12-18",
+          "source": {
+            "title": "Executive Order 14369: Ensuring American Space Superiority",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/12/23/2025-23845/ensuring-american-space-superiority"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14365, “Ensuring a National Policy Framework for Artificial Intelligence.”",
+          "date": "2025-12-11",
+          "source": {
+            "title": "Executive Order 14365: Ensuring a National Policy Framework for Artificial Intelligence",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/12/16/2025-23092/ensuring-a-national-policy-framework-for-artificial-intelligence"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14320, “Promoting the Export of the American AI Technology Stack.”",
+          "date": "2025-07-23",
+          "source": {
+            "title": "Executive Order 14320: Promoting the Export of the American AI Technology Stack",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/07/28/2025-14218/promoting-the-export-of-the-american-ai-technology-stack"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14319, “Preventing Woke AI in the Federal Government.”",
+          "date": "2025-07-23",
+          "source": {
+            "title": "Executive Order 14319: Preventing Woke AI in the Federal Government",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/07/28/2025-14217/preventing-woke-ai-in-the-federal-government"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 20,
+      "more_noun": "executive orders",
+      "more_url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump",
+      "more_label": "See all executive orders in the Federal Register"
+    },
+    "foreign-policy": {
+      "summary": "Signed 43 executive orders on this issue, by title. The 8 most recent are listed.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Signed Executive Order 14436, “Implementing the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026.”",
+          "date": "2026-10-16",
+          "source": {
+            "title": "Executive Order 14436: Implementing the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/10/21/2026-21599/implementing-the-lindsey-o-graham-sanctioning-russia-and-iran-act-of-2026"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14417, “Establishing the President's Military Spouse Commission.”",
+          "date": "2026-08-03",
+          "source": {
+            "title": "Executive Order 14417: Establishing the President's Military Spouse Commission",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/08/06/2026-16125/establishing-the-presidents-military-spouse-commission"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14404, “Imposing Sanctions on Those Responsible for Repression in Cuba and for Threats to United States National Security and Foreign Policy.”",
+          "date": "2026-05-01",
+          "source": {
+            "title": "Executive Order 14404: Imposing Sanctions on Those Responsible for Repression in Cuba and for Threat",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/05/07/2026-09173/imposing-sanctions-on-those-responsible-for-repression-in-cuba-and-for-threats-to-united-states"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14384, “Modifying Duties To Address Threats to the United States by the Government of the Russian Federation.”",
+          "date": "2026-02-06",
+          "source": {
+            "title": "Executive Order 14384: Modifying Duties To Address Threats to the United States by the Government of",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/02/11/2026-02818/modifying-duties-to-address-threats-to-the-united-states-by-the-government-of-the-russian-federation"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14382, “Addressing Threats to the United States by the Government of Iran.”",
+          "date": "2026-02-06",
+          "source": {
+            "title": "Executive Order 14382: Addressing Threats to the United States by the Government of Iran",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/02/11/2026-02813/addressing-threats-to-the-united-states-by-the-government-of-iran"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14380, “Addressing Threats to the United States by the Government of Cuba.”",
+          "date": "2026-01-29",
+          "source": {
+            "title": "Executive Order 14380: Addressing Threats to the United States by the Government of Cuba",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/02/03/2026-02250/addressing-threats-to-the-united-states-by-the-government-of-cuba"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14375, “Designating the Board of Peace as a Public International Organization Entitled To Enjoy Certain Privileges, Exemptions, and Immunities.”",
+          "date": "2026-01-16",
+          "source": {
+            "title": "Executive Order 14375: Designating the Board of Peace as a Public International Organization Entitle",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/01/22/2026-01271/designating-the-board-of-peace-as-a-public-international-organization-entitled-to-enjoy-certain"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14366, “Protecting American Investors From Foreign-Owned and Politically-Motivated Proxy Advisors.”",
+          "date": "2025-12-11",
+          "source": {
+            "title": "Executive Order 14366: Protecting American Investors From Foreign-Owned and Politically-Motivated Pr",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/12/16/2025-23093/protecting-american-investors-from-foreign-owned-and-politically-motivated-proxy-advisors"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 35,
+      "more_noun": "executive orders",
+      "more_url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump",
+      "more_label": "See all executive orders in the Federal Register"
+    },
+    "public-safety": {
+      "summary": "Signed 14 executive orders on this issue, by title. The 8 most recent are listed.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Signed Executive Order 14367, “Designating Fentanyl as a Weapon of Mass Destruction.”",
+          "date": "2025-12-15",
+          "source": {
+            "title": "Executive Order 14367: Designating Fentanyl as a Weapon of Mass Destruction",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/12/18/2025-23417/designating-fentanyl-as-a-weapon-of-mass-destruction"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14339, “Additional Measures To Address the Crime Emergency in the District of Columbia.”",
+          "date": "2025-08-25",
+          "source": {
+            "title": "Executive Order 14339: Additional Measures To Address the Crime Emergency in the District of Columbi",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/08/28/2025-16614/additional-measures-to-address-the-crime-emergency-in-the-district-of-columbia"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14333, “Declaring a Crime Emergency in the District of Columbia.”",
+          "date": "2025-08-11",
+          "source": {
+            "title": "Executive Order 14333: Declaring a Crime Emergency in the District of Columbia",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/08/14/2025-15550/declaring-a-crime-emergency-in-the-district-of-columbia"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14321, “Ending Crime and Disorder on America's Streets.”",
+          "date": "2025-07-24",
+          "source": {
+            "title": "Executive Order 14321: Ending Crime and Disorder on America's Streets",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/07/29/2025-14391/ending-crime-and-disorder-on-americas-streets"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14288, “Strengthening and Unleashing America's Law Enforcement To Pursue Criminals and Protect Innocent Citizens.”",
+          "date": "2025-04-28",
+          "source": {
+            "title": "Executive Order 14288: Strengthening and Unleashing America's Law Enforcement To Pursue Criminals an",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/05/02/2025-07790/strengthening-and-unleashing-americas-law-enforcement-to-pursue-criminals-and-protect-innocent"
+          }
+        },
+        {
+          "text": "Signed Executive Order 13977, “Protecting Law Enforcement Officers, Judges, Prosecutors, and Their Families.”",
+          "date": "2021-01-18",
+          "source": {
+            "title": "Executive Order 13977: Protecting Law Enforcement Officers, Judges, Prosecutors, and Their Families",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2021/01/22/2021-01635/protecting-law-enforcement-officers-judges-prosecutors-and-their-families"
+          }
+        },
+        {
+          "text": "Signed Executive Order 13903, “Combating Human Trafficking and Online Child Exploitation in the United States.”",
+          "date": "2020-01-31",
+          "source": {
+            "title": "Executive Order 13903: Combating Human Trafficking and Online Child Exploitation in the United State",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2020/02/05/2020-02438/combating-human-trafficking-and-online-child-exploitation-in-the-united-states"
+          }
+        },
+        {
+          "text": "Signed Executive Order 13896, “Commission on Law Enforcement and the Administration of Justice.”",
+          "date": "2019-10-28",
+          "source": {
+            "title": "Executive Order 13896: Commission on Law Enforcement and the Administration of Justice",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2019/11/01/2019-24040/commission-on-law-enforcement-and-the-administration-of-justice"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 6,
+      "more_noun": "executive orders",
+      "more_url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump",
+      "more_label": "See all executive orders in the Federal Register"
+    },
+    "democracy": {
+      "summary": "Signed 19 executive orders on this issue, by title. The 8 most recent are listed.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Signed Executive Order 14402, “Promoting Efficiency, Accountability, and Performance in Federal Contracting.”",
+          "date": "2026-04-30",
+          "source": {
+            "title": "Executive Order 14402: Promoting Efficiency, Accountability, and Performance in Federal Contracting",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/05/05/2026-08900/promoting-efficiency-accountability-and-performance-in-federal-contracting"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14356, “Ensuring Continued Accountability in Federal Hiring.”",
+          "date": "2025-10-15",
+          "source": {
+            "title": "Executive Order 14356: Ensuring Continued Accountability in Federal Hiring",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/10/20/2025-19614/ensuring-continued-accountability-in-federal-hiring"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14341, “Prosecuting Burning of the American Flag.”",
+          "date": "2025-08-25",
+          "source": {
+            "title": "Executive Order 14341: Prosecuting Burning of the American Flag",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/08/28/2025-16616/prosecuting-burning-of-the-american-flag"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14248, “Preserving and Protecting the Integrity of American Elections.”",
+          "date": "2025-03-25",
+          "source": {
+            "title": "Executive Order 14248: Preserving and Protecting the Integrity of American Elections",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/03/28/2025-05523/preserving-and-protecting-the-integrity-of-american-elections"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14215, “Ensuring Accountability for All Agencies.”",
+          "date": "2025-02-18",
+          "source": {
+            "title": "Executive Order 14215: Ensuring Accountability for All Agencies",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/02/24/2025-03063/ensuring-accountability-for-all-agencies"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14152, “Holding Former Government Officials Accountable for Election Interference and Improper Disclosure of Sensitive Governmental Information.”",
+          "date": "2025-01-20",
+          "source": {
+            "title": "Executive Order 14152: Holding Former Government Officials Accountable for Election Interference and",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/01/29/2025-01954/holding-former-government-officials-accountable-for-election-interference-and-improper-disclosure-of"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14149, “Restoring Freedom of Speech and Ending Federal Censorship.”",
+          "date": "2025-01-20",
+          "source": {
+            "title": "Executive Order 14149: Restoring Freedom of Speech and Ending Federal Censorship",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/01/28/2025-01902/restoring-freedom-of-speech-and-ending-federal-censorship"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14147, “Ending the Weaponization of the Federal Government.”",
+          "date": "2025-01-20",
+          "source": {
+            "title": "Executive Order 14147: Ending the Weaponization of the Federal Government",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/01/28/2025-01900/ending-the-weaponization-of-the-federal-government"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 11,
+      "more_noun": "executive orders",
+      "more_url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump",
+      "more_label": "See all executive orders in the Federal Register"
+    },
+    "energy-climate": {
+      "summary": "Signed 24 executive orders on this issue, by title. The 8 most recent are listed.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Signed Executive Order 14428, “Providing Meaningful Water Quality Improvements Through Collaboration and Oversight of Federal Support.”",
+          "date": "2026-09-16",
+          "source": {
+            "title": "Executive Order 14428: Providing Meaningful Water Quality Improvements Through Collaboration and Ove",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/09/21/2026-19335/providing-meaningful-water-quality-improvements-through-collaboration-and-oversight-of-federal"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14386, “Strengthening United States National Defense With America's Beautiful Clean Coal Power Generation Fleet.”",
+          "date": "2026-02-11",
+          "source": {
+            "title": "Executive Order 14386: Strengthening United States National Defense With America's Beautiful Clean C",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/02/17/2026-03156/strengthening-united-states-national-defense-with-americas-beautiful-clean-coal-power-generation"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14377, “Addressing State and Local Failures To Rebuild Los Angeles After Wildfire Disasters.”",
+          "date": "2026-01-23",
+          "source": {
+            "title": "Executive Order 14377: Addressing State and Local Failures To Rebuild Los Angeles After Wildfire Dis",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/01/29/2026-01871/addressing-state-and-local-failures-to-rebuild-los-angeles-after-wildfire-disasters"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14308, “Empowering Commonsense Wildfire Prevention and Response.”",
+          "date": "2025-06-12",
+          "source": {
+            "title": "Executive Order 14308: Empowering Commonsense Wildfire Prevention and Response",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/06/18/2025-11358/empowering-commonsense-wildfire-prevention-and-response"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14302, “Reinvigorating the Nuclear Industrial Base.”",
+          "date": "2025-05-23",
+          "source": {
+            "title": "Executive Order 14302: Reinvigorating the Nuclear Industrial Base",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/05/29/2025-09801/reinvigorating-the-nuclear-industrial-base"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14301, “Reforming Nuclear Reactor Testing at the Department of Energy.”",
+          "date": "2025-05-23",
+          "source": {
+            "title": "Executive Order 14301: Reforming Nuclear Reactor Testing at the Department of Energy",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/05/29/2025-09799/reforming-nuclear-reactor-testing-at-the-department-of-energy"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14300, “Ordering the Reform of the Nuclear Regulatory Commission.”",
+          "date": "2025-05-23",
+          "source": {
+            "title": "Executive Order 14300: Ordering the Reform of the Nuclear Regulatory Commission",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/05/29/2025-09798/ordering-the-reform-of-the-nuclear-regulatory-commission"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14285, “Unleashing America's Offshore Critical Minerals and Resources.”",
+          "date": "2025-04-24",
+          "source": {
+            "title": "Executive Order 14285: Unleashing America's Offshore Critical Minerals and Resources",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/04/29/2025-07470/unleashing-americas-offshore-critical-minerals-and-resources"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 16,
+      "more_noun": "executive orders",
+      "more_url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump",
+      "more_label": "See all executive orders in the Federal Register"
+    },
+    "economy": {
+      "summary": "Signed 55 executive orders on this issue, by title. The 8 most recent are listed.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Signed Executive Order 14438, “Decreasing Housing Costs for the American People.”",
+          "date": "2026-10-22",
+          "source": {
+            "title": "Executive Order 14438: Decreasing Housing Costs for the American People",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/10/28/2026-22051/decreasing-housing-costs-for-the-american-people"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14424, “Promoting Fair Competition in Livestock Markets and Expanding Market Access for American Meat Producers.”",
+          "date": "2026-09-04",
+          "source": {
+            "title": "Executive Order 14424: Promoting Fair Competition in Livestock Markets and Expanding Market Access f",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/09/10/2026-18567/promoting-fair-competition-in-livestock-markets-and-expanding-market-access-for-american-meat"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14414, “Advancing Regenerative Agriculture and Strengthening American Farm Resilience.”",
+          "date": "2026-06-25",
+          "source": {
+            "title": "Executive Order 14414: Advancing Regenerative Agriculture and Strengthening American Farm Resilience",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/06/30/2026-13254/advancing-regenerative-agriculture-and-strengthening-american-farm-resilience"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14406, “Restoring Integrity to America's Financial System.”",
+          "date": "2026-05-19",
+          "source": {
+            "title": "Executive Order 14406: Restoring Integrity to America's Financial System",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/05/22/2026-10400/restoring-integrity-to-americas-financial-system"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14403, “Promoting Retirement-Savings Access for American Workers by Establishing TrumpIRA.gov.”",
+          "date": "2026-04-30",
+          "source": {
+            "title": "Executive Order 14403: Promoting Retirement-Savings Access for American Workers by Establishing Trum",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/05/05/2026-08908/promoting-retirement-savings-access-for-american-workers-by-establishing-trumpiragov"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14389, “Ending Certain Tariff Actions.”",
+          "date": "2026-02-20",
+          "source": {
+            "title": "Executive Order 14389: Ending Certain Tariff Actions",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/02/25/2026-03832/ending-certain-tariff-actions"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14374, “Establishing a Second Emergency Board To Investigate Disputes Between the Long Island Rail Road Company and Certain of Its Employees Represented by Certain Labor Organizations.”",
+          "date": "2026-01-14",
+          "source": {
+            "title": "Executive Order 14374: Establishing a Second Emergency Board To Investigate Disputes Between the Lon",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/01/20/2026-01061/establishing-a-second-emergency-board-to-investigate-disputes-between-the-long-island-rail-road"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14364, “Addressing Security Risks From Price Fixing and Anti-Competitive Behavior in the Food Supply Chain.”",
+          "date": "2025-12-06",
+          "source": {
+            "title": "Executive Order 14364: Addressing Security Risks From Price Fixing and Anti-Competitive Behavior in ",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/12/10/2025-22537/addressing-security-risks-from-price-fixing-and-anti-competitive-behavior-in-the-food-supply-chain"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 47,
+      "more_noun": "executive orders",
+      "more_url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump",
+      "more_label": "See all executive orders in the Federal Register"
+    },
+    "education": {
+      "summary": "Signed 11 executive orders on this issue, by title. The 8 most recent are listed.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Signed Executive Order 14400, “Urgent National Action To Save College Sports.”",
+          "date": "2026-04-03",
+          "source": {
+            "title": "Executive Order 14400: Urgent National Action To Save College Sports",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/04/09/2026-06961/urgent-national-action-to-save-college-sports"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14322, “Saving College Sports.”",
+          "date": "2025-07-24",
+          "source": {
+            "title": "Executive Order 14322: Saving College Sports",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/07/29/2025-14392/saving-college-sports"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14283, “White House Initiative To Promote Excellence and Innovation at Historically Black Colleges and Universities.”",
+          "date": "2025-04-23",
+          "source": {
+            "title": "Executive Order 14283: White House Initiative To Promote Excellence and Innovation at Historically B",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/04/28/2025-07380/white-house-initiative-to-promote-excellence-and-innovation-at-historically-black-colleges-and"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14280, “Reinstating Commonsense School Discipline Policies.”",
+          "date": "2025-04-23",
+          "source": {
+            "title": "Executive Order 14280: Reinstating Commonsense School Discipline Policies",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/04/28/2025-07377/reinstating-commonsense-school-discipline-policies"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14279, “Reforming Accreditation To Strengthen Higher Education.”",
+          "date": "2025-04-23",
+          "source": {
+            "title": "Executive Order 14279: Reforming Accreditation To Strengthen Higher Education",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/04/28/2025-07376/reforming-accreditation-to-strengthen-higher-education"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14242, “Improving Education Outcomes by Empowering Parents, States, and Communities.”",
+          "date": "2025-03-20",
+          "source": {
+            "title": "Executive Order 14242: Improving Education Outcomes by Empowering Parents, States, and Communities",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/03/25/2025-05213/improving-education-outcomes-by-empowering-parents-states-and-communities"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14191, “Expanding Educational Freedom and Opportunity for Families.”",
+          "date": "2025-01-29",
+          "source": {
+            "title": "Executive Order 14191: Expanding Educational Freedom and Opportunity for Families",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/02/03/2025-02233/expanding-educational-freedom-and-opportunity-for-families"
+          }
+        },
+        {
+          "text": "Signed Executive Order 13969, “Expanding Educational Opportunity Through School Choice.”",
+          "date": "2020-12-28",
+          "source": {
+            "title": "Executive Order 13969: Expanding Educational Opportunity Through School Choice",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2021/01/04/2020-29235/expanding-educational-opportunity-through-school-choice"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 3,
+      "more_noun": "executive orders",
+      "more_url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump",
+      "more_label": "See all executive orders in the Federal Register"
+    },
+    "healthcare": {
+      "summary": "Signed 24 executive orders on this issue, by title. The 8 most recent are listed.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Signed Executive Order 14437, “Advancing Women's Health To Improve Outcomes in All Phases of Life.”",
+          "date": "2026-10-19",
+          "source": {
+            "title": "Executive Order 14437: Advancing Women's Health To Improve Outcomes in All Phases of Life",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/10/22/2026-21666/advancing-womens-health-to-improve-outcomes-in-all-phases-of-life"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14433, “Eliminating Disease-Carrying Pests and Restoring Enjoyment of the Great Outdoors.”",
+          "date": "2026-09-29",
+          "source": {
+            "title": "Executive Order 14433: Eliminating Disease-Carrying Pests and Restoring Enjoyment of the Great Outdo",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/10/02/2026-20320/eliminating-disease-carrying-pests-and-restoring-enjoyment-of-the-great-outdoors"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14420, “Delivering Gold Standard Childhood Vaccine Recommendations for Americans.”",
+          "date": "2026-08-10",
+          "source": {
+            "title": "Executive Order 14420: Delivering Gold Standard Childhood Vaccine Recommendations for Americans",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/08/14/2026-16730/delivering-gold-standard-childhood-vaccine-recommendations-for-americans"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14407, “Realigning United States Core Childhood Vaccine Recommendations With Best Practices From Peer, Developed Countries.”",
+          "date": "2026-05-29",
+          "source": {
+            "title": "Executive Order 14407: Realigning United States Core Childhood Vaccine Recommendations With Best Pra",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/06/03/2026-11180/realigning-united-states-core-childhood-vaccine-recommendations-with-best-practices-from-peer"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14401, “Accelerating Medical Treatments for Serious Mental Illness.”",
+          "date": "2026-04-18",
+          "source": {
+            "title": "Executive Order 14401: Accelerating Medical Treatments for Serious Mental Illness",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/04/22/2026-07907/accelerating-medical-treatments-for-serious-mental-illness"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14370, “Increasing Medical Marijuana and Cannabidiol Research.”",
+          "date": "2025-12-18",
+          "source": {
+            "title": "Executive Order 14370: Increasing Medical Marijuana and Cannabidiol Research",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/12/23/2025-23846/increasing-medical-marijuana-and-cannabidiol-research"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14336, “Ensuring American Pharmaceutical Supply Chain Resilience by Filling the Strategic Active Pharmaceutical Ingredients Reserve.”",
+          "date": "2025-08-13",
+          "source": {
+            "title": "Executive Order 14336: Ensuring American Pharmaceutical Supply Chain Resilience by Filling the Strat",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/08/19/2025-15823/ensuring-american-pharmaceutical-supply-chain-resilience-by-filling-the-strategic-active"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14297, “Delivering Most-Favored-Nation Prescription Drug Pricing to American Patients.”",
+          "date": "2025-05-12",
+          "source": {
+            "title": "Executive Order 14297: Delivering Most-Favored-Nation Prescription Drug Pricing to American Patients",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/05/15/2025-08876/delivering-most-favored-nation-prescription-drug-pricing-to-american-patients"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 16,
+      "more_noun": "executive orders",
+      "more_url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump",
+      "more_label": "See all executive orders in the Federal Register"
+    },
+    "immigration": {
+      "summary": "Signed 12 executive orders on this issue, by title. The 8 most recent are listed.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Signed Executive Order 14431, “Enhancing Program Integrity and Interagency Coordination in the Administration of the H-1B Nonimmigrant Visa Program.”",
+          "date": "2026-09-18",
+          "source": {
+            "title": "Executive Order 14431: Enhancing Program Integrity and Interagency Coordination in the Administratio",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/09/23/2026-19555/enhancing-program-integrity-and-interagency-coordination-in-the-administration-of-the-h-1b"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14418, “Continuing To Protect the Meaning and Value of American Citizenship.”",
+          "date": "2026-08-06",
+          "source": {
+            "title": "Executive Order 14418: Continuing To Protect the Meaning and Value of American Citizenship",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2026/08/11/2026-16403/continuing-to-protect-the-meaning-and-value-of-american-citizenship"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14227, “Amendment to Duties To Address the Situation at Our Southern Border.”",
+          "date": "2025-03-02",
+          "source": {
+            "title": "Executive Order 14227: Amendment to Duties To Address the Situation at Our Southern Border",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/03/06/2025-03729/amendment-to-duties-to-address-the-situation-at-our-southern-border"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14198, “Progress on the Situation at Our Southern Border.”",
+          "date": "2025-02-03",
+          "source": {
+            "title": "Executive Order 14198: Progress on the Situation at Our Southern Border",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/02/10/2025-02479/progress-on-the-situation-at-our-southern-border"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14197, “Progress on the Situation at Our Northern Border.”",
+          "date": "2025-02-03",
+          "source": {
+            "title": "Executive Order 14197: Progress on the Situation at Our Northern Border",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/02/10/2025-02478/progress-on-the-situation-at-our-northern-border"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14194, “Imposing Duties To Address the Situation at Our Southern Border.”",
+          "date": "2025-02-01",
+          "source": {
+            "title": "Executive Order 14194: Imposing Duties To Address the Situation at Our Southern Border",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/02/07/2025-02407/imposing-duties-to-address-the-situation-at-our-southern-border"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14163, “Realigning the United States Refugee Admissions Program.”",
+          "date": "2025-01-20",
+          "source": {
+            "title": "Executive Order 14163: Realigning the United States Refugee Admissions Program",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/01/30/2025-02011/realigning-the-united-states-refugee-admissions-program"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14160, “Protecting the Meaning and Value of American Citizenship.”",
+          "date": "2025-01-20",
+          "source": {
+            "title": "Executive Order 14160: Protecting the Meaning and Value of American Citizenship",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/01/29/2025-02007/protecting-the-meaning-and-value-of-american-citizenship"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": [],
+      "more_policy": 4,
+      "more_noun": "executive orders",
+      "more_url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump",
+      "more_label": "See all executive orders in the Federal Register"
+    },
+    "reproductive-rights": {
+      "summary": "Signed 2 executive orders on this issue, by title. The 2 most recent are listed.",
+      "position": [],
+      "policy": [
+        {
+          "text": "Signed Executive Order 14216, “Expanding Access to In Vitro Fertilization.”",
+          "date": "2025-02-18",
+          "source": {
+            "title": "Executive Order 14216: Expanding Access to In Vitro Fertilization",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/02/24/2025-03064/expanding-access-to-in-vitro-fertilization"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14182, “Enforcing the Hyde Amendment.”",
+          "date": "2025-01-24",
+          "source": {
+            "title": "Executive Order 14182: Enforcing the Hyde Amendment",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02175/enforcing-the-hyde-amendment"
+          }
+        }
+      ],
+      "votes": [],
+      "statements": []
+    }
+  }
+}

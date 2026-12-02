@@ -1,0 +1,259 @@
+{
+  "jon-ossoff": {
+    "name": "Jon Ossoff",
+    "photo": "images/people/jon-ossoff.jpg",
+    "party": "Democratic",
+    "state": "Georgia",
+    "bite": "Jon Ossoff is a Democrat and the senior U.S. senator from Georgia. Born in Atlanta in 1987, he studied at Georgetown University and the London School of Economics, then worked as a congressional staffer and as managing director of a documentary production company. He lost a 2017 special election for a U.S. House seat, won his Senate seat in a 2021 runoff, and was reelected in 2026.",
+    "bite_source": "https://en.wikipedia.org/wiki/Jon_Ossoff",
+    "records": {
+      "congress": "https://www.congress.gov/member/jon-ossoff/O000174",
+      "votesmart": "https://justfacts.votesmart.org/candidate/176134",
+      "cspan": "https://www.c-span.org/person/?jonossoff"
+    }
+  },
+  "alexandria-ocasio-cortez": {
+    "name": "Alexandria Ocasio-Cortez",
+    "photo": "images/people/alexandria-ocasio-cortez.jpg",
+    "party": "Democratic",
+    "state": "New York",
+    "bite": "Alexandria Ocasio-Cortez is a Democrat who has represented New York’s 14th congressional district since 2019. Born in 1989, she was first elected in 2018 after defeating longtime incumbent Joe Crowley in the Democratic primary, and was reelected in 2020, 2022, 2024 and 2026. She is a member of the Democratic Socialists of America and has supported Medicare for All, tuition-free public colleges and a Green New Deal.",
+    "bite_source": "https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez",
+    "records": {
+      "congress": "https://www.congress.gov/member/alexandria-ocasio-cortez/O000172",
+      "votesmart": "https://justfacts.votesmart.org/candidate/180416",
+      "cspan": "https://www.c-span.org/person/?109304"
+    }
+  },
+  "j-d-vance": {
+    "name": "J.D. Vance",
+    "photo": "images/people/j-d-vance.jpg",
+    "party": "Republican",
+    "state": "Ohio",
+    "bite": "J.D. Vance is the 50th Vice President of the United States and a Republican from Ohio. He grew up in Middletown, Ohio, served in the Marine Corps from 2003 to 2007, and earned degrees from Ohio State University and Yale Law School. He became widely known for his 2016 memoir Hillbilly Elegy, worked in venture capital, and served as a U.S. senator from Ohio from 2023 to 2025.",
+    "bite_source": "https://en.wikipedia.org/wiki/JD_Vance",
+    "records": {
+      "congress": "https://www.congress.gov/member/j-vance/V000137",
+      "votesmart": "https://justfacts.votesmart.org/candidate/201794",
+      "cspan": "https://www.c-span.org/person/?105171"
+    }
+  },
+  "marco-rubio": {
+    "name": "Marco Rubio",
+    "photo": "images/people/marco-rubio.jpg",
+    "party": "Republican",
+    "state": "Florida",
+    "bite": "Marco Rubio is the U.S. Secretary of State and national security advisor, and a Republican from Florida. Born and raised in Miami, he served in the Florida House, including as Speaker from 2006 to 2008, before winning a U.S. Senate seat in 2010. He ran for president in 2016, withdrew after losing the Florida primary to Donald Trump, won a second Senate term that year, and served in the Senate until 2025.",
+    "bite_source": "https://en.wikipedia.org/wiki/Marco_Rubio",
+    "records": {
+      "congress": "https://www.congress.gov/member/marco-rubio/R000595",
+      "votesmart": "https://justfacts.votesmart.org/candidate/1601",
+      "cspan": "https://www.c-span.org/person/?87599"
+    }
+  },
+  "gavin-newsom": {
+    "name": "Gavin Newsom",
+    "photo": "images/people/gavin-newsom.jpg",
+    "party": "Democratic",
+    "state": "California",
+    "bite": "Gavin Newsom is a Democrat and has been the 40th governor of California since 2019. Born and raised in San Francisco, he founded the PlumpJack Group, a winery and hospitality business, before entering politics. He served on the San Francisco Board of Supervisors, as the city’s mayor from 2004 to 2011, and as California’s lieutenant governor from 2011 to 2019.",
+    "bite_source": "https://en.wikipedia.org/wiki/Gavin_Newsom",
+    "records": {
+      "votesmart": "https://justfacts.votesmart.org/candidate/70386",
+      "cspan": "https://www.c-span.org/person/?1010790"
+    }
+  },
+  "ron-desantis": {
+    "name": "Ron DeSantis",
+    "photo": "images/people/ron-desantis.jpg",
+    "party": "Republican",
+    "state": "Florida",
+    "bite": "Ron DeSantis is a Republican and has been the 46th governor of Florida since 2019. Born in Jacksonville, he graduated from Yale University and Harvard Law School and served in the Navy, including as a legal adviser to a SEAL team and a deployment to Iraq. He represented Florida’s 6th congressional district in the U.S. House from 2013 to 2018, and ran for the 2024 Republican presidential nomination before withdrawing in January 2024.",
+    "bite_source": "https://en.wikipedia.org/wiki/Ron_DeSantis",
+    "records": {
+      "congress": "https://www.congress.gov/member/ron-desantis/D000621",
+      "votesmart": "https://justfacts.votesmart.org/candidate/137630",
+      "cspan": "https://www.c-span.org/person/?79744"
+    }
+  },
+  "kamala-harris": {
+    "name": "Kamala Harris",
+    "photo": "images/people/kamala-harris.jpg",
+    "party": "Democratic",
+    "state": "California",
+    "bite": "Kamala Harris is a Democrat who served as the 49th Vice President of the United States from 2021 to 2025. Born in Oakland, California, she graduated from Howard University and UC Hastings College of the Law and began her career as a prosecutor. She was San Francisco’s district attorney, California’s attorney general from 2011 to 2017, and a U.S. senator from 2017 to 2021, and she was the Democratic nominee for president in 2024.",
+    "bite_source": "https://en.wikipedia.org/wiki/Kamala_Harris",
+    "records": {
+      "congress": "https://www.congress.gov/member/kamala-harris/H001075",
+      "cspan": "https://www.c-span.org/person/?kamalaharris"
+    }
+  },
+  "pete-buttigieg": {
+    "name": "Pete Buttigieg",
+    "photo": "images/people/pete-buttigieg.jpg",
+    "party": "Democratic",
+    "state": "Indiana",
+    "bite": "Pete Buttigieg is a Democrat who served as U.S. Secretary of Transportation from 2021 to 2025. A graduate of Harvard and Oxford, he worked at the consulting firm McKinsey and served as a Navy Reserve intelligence officer, including a 2014 deployment to Afghanistan. He was mayor of South Bend, Indiana, from 2012 to 2020.",
+    "bite_source": "https://en.wikipedia.org/wiki/Pete_Buttigieg",
+    "records": {
+      "votesmart": "https://justfacts.votesmart.org/candidate/127151",
+      "cspan": "https://www.c-span.org/person/?petebuttigieg"
+    }
+  },
+  "josh-shapiro": {
+    "name": "Josh Shapiro",
+    "photo": "images/people/josh-shapiro.jpg",
+    "party": "Democratic",
+    "state": "Pennsylvania",
+    "bite": "Josh Shapiro is a Democrat and has been the 48th governor of Pennsylvania since 2023. Born in Kansas City, Missouri, and raised in Montgomery County, Pennsylvania, he studied at the University of Rochester and Georgetown Law. He served in the Pennsylvania House from 2005 to 2012, on the Montgomery County Board of Commissioners from 2012 to 2017, and as the state’s attorney general from 2017 to 2023.",
+    "bite_source": "https://en.wikipedia.org/wiki/Josh_Shapiro",
+    "records": {
+      "votesmart": "https://justfacts.votesmart.org/candidate/46832",
+      "cspan": "https://www.c-span.org/person/?68026"
+    }
+  },
+  "mark-kelly": {
+    "name": "Mark Kelly",
+    "photo": "images/people/mark-kelly.jpg",
+    "party": "Democratic",
+    "state": "Arizona",
+    "bite": "Mark Kelly is a Democrat and the senior U.S. senator from Arizona, serving since 2020. He flew combat missions in the Gulf War as a naval aviator and flew four Space Shuttle missions as a NASA astronaut before retiring in 2011. After his wife, then-Rep. Gabby Giffords, was shot that year, the couple founded a gun-safety political action committee that later merged into Giffords. He won a 2020 special election to the Senate.",
+    "bite_source": "https://en.wikipedia.org/wiki/Mark_Kelly",
+    "records": {
+      "congress": "https://www.congress.gov/member/mark-kelly/K000377",
+      "votesmart": "https://justfacts.votesmart.org/candidate/190594",
+      "cspan": "https://www.c-span.org/person/?1020482"
+    }
+  },
+  "andy-beshear": {
+    "name": "Andy Beshear",
+    "photo": "images/people/andy-beshear.jpg",
+    "party": "Democratic",
+    "state": "Kentucky",
+    "bite": "Andy Beshear is a Democrat and has been the 63rd governor of Kentucky since 2019. He was the state’s attorney general from 2016 to 2019, and is the son of former Kentucky governor Steve Beshear. He won the 2019 governor’s race by about 0.4 percentage points over Republican incumbent Matt Bevin and was reelected in 2023 by about 5 points. He has said he is interested in running for president in 2028.",
+    "bite_source": "https://en.wikipedia.org/wiki/Andy_Beshear"
+  },
+  "raphael-warnock": {
+    "name": "Raphael Warnock",
+    "photo": "images/people/raphael-warnock.jpg",
+    "party": "Democratic",
+    "state": "Georgia",
+    "bite": "Raphael Warnock is a Democrat and has been the junior U.S. senator from Georgia since 2021. He is a Baptist minister and has been senior pastor of Atlanta’s Ebenezer Baptist Church since 2005. He became known as an activist in the campaign to expand Medicaid in Georgia, and won his Senate seat in a runoff against Republican incumbent Kelly Loeffler.",
+    "bite_source": "https://en.wikipedia.org/wiki/Raphael_Warnock",
+    "records": {
+      "congress": "https://www.congress.gov/member/raphael-warnock/W000790"
+    }
+  },
+  "j-b-pritzker": {
+    "name": "J.B. Pritzker",
+    "photo": "images/people/j-b-pritzker.jpg",
+    "party": "Democratic",
+    "state": "Illinois",
+    "bite": "J.B. Pritzker is a Democrat and has been the 43rd governor of Illinois since 2019. A businessman whose family owns the Hyatt hotel chain, he helped create several Chicago-based venture capital and investment firms and was a major Democratic donor before holding office. He lost a 1998 bid for a U.S. House seat, won the 2018 governor’s race against Republican incumbent Bruce Rauner, and was reelected in 2022.",
+    "bite_source": "https://en.wikipedia.org/wiki/JB_Pritzker"
+  },
+  "wes-moore": {
+    "name": "Wes Moore",
+    "photo": "images/people/wes-moore.jpg",
+    "party": "Democratic",
+    "state": "Maryland",
+    "bite": "Wes Moore is a Democrat and has been the 63rd governor of Maryland since 2023. Born in Maryland and raised mainly in New York, he graduated from Johns Hopkins University and studied at Oxford as a Rhodes Scholar. He served in the U.S. Army and Army Reserve, worked as an investment banker, wrote several books, and led the Robin Hood Foundation from 2017 to 2021. He is Maryland’s first Black governor.",
+    "bite_source": "https://en.wikipedia.org/wiki/Wes_Moore"
+  },
+  "rahm-emanuel": {
+    "name": "Rahm Emanuel",
+    "photo": "images/people/rahm-emanuel.jpg",
+    "party": "Democratic",
+    "state": "Illinois",
+    "bite": "Rahm Emanuel is a Democrat who represented Illinois in the U.S. House for three terms. He served as White House chief of staff under President Barack Obama from 2009 to 2010, as mayor of Chicago from 2011 to 2019, and as U.S. ambassador to Japan from 2022 to 2025. Born in Chicago, he earlier worked on Bill Clinton’s 1992 campaign and in the Clinton administration.",
+    "bite_source": "https://en.wikipedia.org/wiki/Rahm_Emanuel"
+  },
+  "james-talarico": {
+    "name": "James Talarico",
+    "photo": "images/people/james-talarico.jpg",
+    "party": "Democratic",
+    "state": "Texas",
+    "bite": "James Talarico is a Democrat and the U.S. senator-elect from Texas, elected in 2026. Born in Round Rock, he taught sixth-grade language arts in San Antonio, graduated from the University of Texas at Austin, and earned a master’s in education at Harvard. He has served in the Texas House of Representatives since 2018.",
+    "bite_source": "https://en.wikipedia.org/wiki/James_Talarico"
+  },
+  "tucker-carlson": {
+    "name": "Tucker Carlson",
+    "photo": "images/people/tucker-carlson.jpg",
+    "bite": "Tucker Carlson is a conservative political commentator and journalist who has hosted The Tucker Carlson Show since 2023. He hosted Tucker Carlson Tonight on Fox News from 2016 to 2023. Earlier in his career he wrote for The Weekly Standard, co-hosted CNN’s Crossfire from 2001 to 2005, hosted a show on MSNBC, and co-founded The Daily Caller in 2010.",
+    "bite_source": "https://en.wikipedia.org/wiki/Tucker_Carlson"
+  },
+  "ro-khanna": {
+    "name": "Ro Khanna",
+    "photo": "images/people/ro-khanna.jpg",
+    "party": "Democratic",
+    "state": "California",
+    "bite": "Ro Khanna is a Democrat who has represented California’s 17th congressional district since 2017. Born in Philadelphia to Indian parents, he is an attorney who worked at the U.S. Department of Commerce under President Obama from 2009 to 2011. He won his House seat by defeating eight-term Democratic incumbent Mike Honda in 2016, and co-chaired Bernie Sanders’s 2020 presidential campaign.",
+    "bite_source": "https://en.wikipedia.org/wiki/Ro_Khanna",
+    "records": {
+      "congress": "https://www.congress.gov/member/ro-khanna/K000389"
+    }
+  },
+  "ted-cruz": {
+    "name": "Ted Cruz",
+    "photo": "images/people/ted-cruz.jpg",
+    "party": "Republican",
+    "state": "Texas",
+    "bite": "Ted Cruz is a Republican and has been the junior U.S. senator from Texas since 2013. He graduated from Princeton University and Harvard Law School, worked as a policy adviser in the George W. Bush administration, and served as Texas solicitor general from 2003 to 2008. First elected to the Senate in 2012, he has chaired the Senate Commerce Committee since 2025.",
+    "bite_source": "https://en.wikipedia.org/wiki/Ted_Cruz",
+    "records": {
+      "congress": "https://www.congress.gov/member/ted-cruz/C001098"
+    }
+  },
+  "donald-j-trump": {
+    "name": "Donald J. Trump",
+    "photo": "images/people/donald-j-trump.jpg",
+    "party": "Republican",
+    "bite": "Donald Trump is a Republican and the 47th President of the United States. He also served as the 45th president, from 2017 to 2021. Born into a New York City family, he graduated from the University of Pennsylvania in 1968, ran his family’s real estate business (renamed the Trump Organization), and hosted the television show The Apprentice from 2004 to 2015. He won the 2016 presidential election against Democrat Hillary Clinton.",
+    "bite_source": "https://en.wikipedia.org/wiki/Donald_Trump"
+  },
+  "thomas-massie": {
+    "name": "Thomas Massie",
+    "photo": "images/people/thomas-massie.jpg",
+    "party": "Republican",
+    "state": "Kentucky",
+    "bite": "Thomas Massie is a libertarian-leaning Republican who has represented Kentucky’s 4th congressional district since 2012. Raised in Vanceburg, Kentucky, he earned two degrees from the Massachusetts Institute of Technology and founded a technology startup. He was elected Lewis County judge-executive in 2010 and first won his House seat in a 2012 special election.",
+    "bite_source": "https://en.wikipedia.org/wiki/Thomas_Massie",
+    "records": {
+      "congress": "https://www.congress.gov/member/thomas-massie/M001184"
+    }
+  },
+  "john-mcentee": {
+    "name": "John McEntee",
+    "photo": "images/people/john-mcentee.png",
+    "party": "Republican",
+    "bite": "John McEntee is an entrepreneur and political adviser who served in the first Trump administration. He began as a personal aide to President Trump, was dismissed in March 2018 after failing a security clearance background check, and was rehired and named Director of the White House Presidential Personnel Office in February 2020. He is also a conservative social media influencer.",
+    "bite_source": "https://en.wikipedia.org/wiki/John_McEntee_(political_aide)"
+  },
+  "glenn-youngkin": {
+    "name": "Glenn Youngkin",
+    "photo": "images/people/glenn-youngkin.jpg",
+    "party": "Republican",
+    "state": "Virginia",
+    "bite": "Glenn Youngkin is a Republican who served as the 74th governor of Virginia from 2022 to 2026. Born in Richmond, he spent 25 years at the private equity firm The Carlyle Group, where he became co-CEO in 2018. He won the 2021 governor’s race against former Democratic governor Terry McAuliffe, becoming the state’s first Republican governor since 2009.",
+    "bite_source": "https://en.wikipedia.org/wiki/Glenn_Youngkin"
+  },
+  "abdul-el-sayed": {
+    "name": "Abdul El-Sayed",
+    "photo": "images/people/abdul-el-sayed.jpg",
+    "party": "Democratic",
+    "state": "Michigan",
+    "bite": "Abdul El-Sayed is a Democrat and the U.S. senator-elect from Michigan, elected in 2026. Born and raised in southeast Michigan, he is a physician and epidemiologist who studied at the University of Michigan, Oxford and Columbia. He ran the Detroit Health Department from 2015 to 2017 and the Wayne County Department of Health, Human, and Veterans Services from 2023 to 2025.",
+    "bite_source": "https://en.wikipedia.org/wiki/Abdul_El-Sayed"
+  },
+  "cory-booker": {
+    "name": "Cory Booker",
+    "photo": "images/people/cory-booker.jpg",
+    "party": "Democratic",
+    "state": "New Jersey",
+    "bite": "Cory Booker is a Democrat and has been the senior U.S. senator from New Jersey since 2013. Born in Washington, D.C., and raised in New Jersey, he studied at Stanford University, at Oxford as a Rhodes Scholar, and at Yale Law School. Before the Senate, he served on the Newark Municipal Council from 1998 to 2002 and as mayor of Newark from 2006 to 2013.",
+    "bite_source": "https://en.wikipedia.org/wiki/Cory_Booker",
+    "records": {
+      "congress": "https://www.congress.gov/member/cory-booker/B001288"
+    }
+  }
+}

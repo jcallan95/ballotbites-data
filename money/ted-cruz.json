@@ -1,0 +1,305 @@
+[
+ {
+  "year": 2030,
+  "office": "U.S. Senate",
+  "raised": 12422145,
+  "small_individuals": 4821534,
+  "large_individuals": 5464056,
+  "pacs": 538050,
+  "parties": 0,
+  "self_funded": 0,
+  "other": 1598505,
+  "spent": 10969205,
+  "cash": 3239647,
+  "from_date": "2025-01-01",
+  "through": "2026-09-30",
+  "url": "https://www.fec.gov/data/candidate/S2TX00312/",
+  "top_employers": [
+   {
+    "employer": "BGR GROUP",
+    "total": 39800
+   },
+   {
+    "employer": "COMCAST",
+    "total": 29000
+   },
+   {
+    "employer": "AMERICAN AIRLINES",
+    "total": 23869
+   },
+   {
+    "employer": "NU CYBERTEK INC.",
+    "total": 17350
+   },
+   {
+    "employer": "FORTRESS INVESTMENT GROUP",
+    "total": 15500
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Cheryl A. Kolchins",
+    "city": "Mays Landing",
+    "state": "NJ",
+    "total": 15200
+   },
+   {
+    "name": "Adam Smith",
+    "city": "Westlake",
+    "state": "TX",
+    "total": 14000
+   },
+   {
+    "name": "Joseph H. Butcher",
+    "city": "Humble",
+    "state": "TX",
+    "total": 10000
+   },
+   {
+    "name": "Arlene Starr",
+    "city": "San Antonio",
+    "state": "TX",
+    "total": 10000
+   },
+   {
+    "name": "Margaretta J. Taylor",
+    "city": "New York",
+    "state": "NY",
+    "total": 10000
+   },
+   {
+    "name": "Douglas G. Walker",
+    "city": "Key West",
+    "state": "FL",
+    "total": 8500
+   },
+   {
+    "name": "Maurice A. Rosenstein",
+    "city": "College Station",
+    "state": "TX",
+    "total": 8300
+   },
+   {
+    "name": "Larry Smead",
+    "city": "Essex",
+    "state": "NY",
+    "total": 8000
+   },
+   {
+    "name": "Martin Obst",
+    "city": "Washington",
+    "state": "DC",
+    "total": 7500
+   },
+   {
+    "name": "Dan Schulman",
+    "city": "Hilger",
+    "state": "MT",
+    "total": 7000
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2024,
+  "office": "U.S. Senate",
+  "raised": 107113866,
+  "small_individuals": 47077922,
+  "large_individuals": 49732003,
+  "pacs": 1567451,
+  "parties": 5595,
+  "self_funded": 0,
+  "other": 8730896,
+  "spent": 105485117,
+  "cash": 1786707,
+  "from_date": "2019-01-01",
+  "through": "2024-12-31",
+  "url": "https://www.fec.gov/data/candidate/S2TX00312/",
+  "top_employers": [
+   {
+    "employer": "RDV CORPORATION",
+    "total": 39600
+   },
+   {
+    "employer": "AMERICAN AIRLINES",
+    "total": 33432
+   },
+   {
+    "employer": "BLACKSTONE",
+    "total": 27400
+   },
+   {
+    "employer": "AT&T",
+    "total": 26915
+   },
+   {
+    "employer": "BOEING",
+    "total": 26432
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "John Peck Jr.",
+    "city": "Dallas",
+    "state": "TX",
+    "total": 25000
+   },
+   {
+    "name": "Erick R. Jimenez",
+    "city": "Long Beach",
+    "state": "CA",
+    "total": 20400
+   },
+   {
+    "name": "Larry Sundquist",
+    "city": "Mill Creek",
+    "state": "WA",
+    "total": 19800
+   },
+   {
+    "name": "James E. Hall",
+    "city": "Midland",
+    "state": "TX",
+    "total": 16600
+   },
+   {
+    "name": "John W. Cook",
+    "city": "The Woodlands",
+    "state": "TX",
+    "total": 16000
+   },
+   {
+    "name": "John W. III Lodge",
+    "city": "Houston",
+    "state": "TX",
+    "total": 15300
+   },
+   {
+    "name": "Gary Tooker",
+    "city": "Scottsdale",
+    "state": "AZ",
+    "total": 15205
+   },
+   {
+    "name": "Darlene Pendery",
+    "city": "Flower Mound",
+    "state": "TX",
+    "total": 15000
+   },
+   {
+    "name": "William Lee",
+    "city": "Nashville",
+    "state": "TN",
+    "total": 15000
+   },
+   {
+    "name": "Michael T. Rydin",
+    "city": "Houston",
+    "state": "TX",
+    "total": 14800
+   }
+  ],
+  "top_donors_min_gift": 2000
+ },
+ {
+  "year": 2018,
+  "office": "U.S. Senate",
+  "raised": 45668718,
+  "small_individuals": 14121131,
+  "large_individuals": 18803870,
+  "pacs": 1512582,
+  "parties": 100,
+  "self_funded": 260000,
+  "other": 10971035,
+  "spent": 45990176,
+  "cash": 157959,
+  "from_date": "2013-01-01",
+  "through": "2018-12-31",
+  "url": "https://www.fec.gov/data/candidate/S2TX00312/",
+  "top_employers": [
+   {
+    "employer": "WOODFOREST NATIONAL BANK",
+    "total": 81450
+   },
+   {
+    "employer": "PBF ENERGY",
+    "total": 40500
+   },
+   {
+    "employer": "LOCKHEED MARTIN",
+    "total": 35295
+   },
+   {
+    "employer": "STATE OF TEXAS",
+    "total": 29902
+   },
+   {
+    "employer": "SOUTHWEST AIRLINES",
+    "total": 28808
+   }
+  ],
+  "top_donors": [
+   {
+    "name": "Cindy R Youell",
+    "city": "Altamonte Spg",
+    "state": "FL",
+    "total": 16200
+   },
+   {
+    "name": "Angela Wommack",
+    "city": "Dallas",
+    "state": "TX",
+    "total": 15800
+   },
+   {
+    "name": "Lauren Zammerilla",
+    "city": "Dallas",
+    "state": "TX",
+    "total": 15400
+   },
+   {
+    "name": "Michael T Rydin",
+    "city": "Houston",
+    "state": "TX",
+    "total": 12900
+   },
+   {
+    "name": "Timothy M Dunn",
+    "city": "Midland",
+    "state": "TX",
+    "total": 11200
+   },
+   {
+    "name": "Shahla Ansary",
+    "city": "Houston",
+    "state": "TX",
+    "total": 10800
+   },
+   {
+    "name": "Hushang Ansary",
+    "city": "Houston",
+    "state": "TX",
+    "total": 10800
+   },
+   {
+    "name": "Larry D Johnson",
+    "city": "Houston",
+    "state": "TX",
+    "total": 10800
+   },
+   {
+    "name": "Susan Ketchmark",
+    "city": "Leawood",
+    "state": "KS",
+    "total": 10800
+   },
+   {
+    "name": "Ronald M. Cameron",
+    "city": "Little Rock",
+    "state": "AR",
+    "total": 10800
+   }
+  ],
+  "top_donors_min_gift": 2000
+ }
+]
