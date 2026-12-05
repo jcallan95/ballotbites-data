@@ -9,6 +9,7 @@ The public data behind [ballotbites.com](https://ballotbites.com). The site read
 | `profiles/<slug>.json` | The 10 issues for each person (summary, stated positions, policies, votes, statements), every entry with a dated source |
 | `votes/<slug>.json`, `key_votes.json` | Key roll-call votes and how each person voted |
 | `money/<slug>.json` | Campaign totals and top donors from FEC filings |
+| `quiz.json` | The votes shown in the issue picker: title, plain-language description, issues, and which roll calls count (edit the wording here) |
 | `profiles/README.md` | The editorial rules (neutrality, sources, length) |
 
 `<slug>` is the lowercase name with hyphens, for example `jon-ossoff`.
