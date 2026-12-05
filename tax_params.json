@@ -1,0 +1,17 @@
+{
+ "tax_year": 2025,
+ "note": "Federal income tax brackets, standard deduction and payroll-tax figures for tax year 2025 (IRS Revenue Procedure 2024-40, as amended by the One Big Beautiful Bill Act for the standard deduction; Social Security Administration for the wage base). Update each year.",
+ "source_url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025",
+ "single": {
+  "standard_deduction": 15750,
+  "brackets": [[0, 0.10], [11925, 0.12], [48475, 0.22], [103350, 0.24], [197300, 0.32], [250525, 0.35], [626350, 0.37]],
+  "addl_medicare_threshold": 200000
+ },
+ "married": {
+  "standard_deduction": 31500,
+  "brackets": [[0, 0.10], [23850, 0.12], [96950, 0.22], [206700, 0.24], [394600, 0.32], [501050, 0.35], [751600, 0.37]],
+  "addl_medicare_threshold": 250000
+ },
+ "social_security": {"rate": 0.062, "wage_base": 176100},
+ "medicare": {"rate": 0.0145, "additional_rate": 0.009}
+}

@@ -12,6 +12,7 @@ The public data behind [ballotbites.com](https://ballotbites.com). The site read
 | `quiz.json` | The votes shown in the Find your Candidate tool: title, plain-language description, issues, and which roll calls count (edit the wording here) |
 | `electoral.json
 - `receipt.json` — fiscal-year federal spending by function from the Treasury Monthly Treasury Statement (built by scripts/build_receipt.py)
+- `tax_params.json` — federal tax brackets and payroll-tax figures used to estimate taxes in Your Taxpayer Receipt (update each year)
 - `stand.json` — the 20 "Where do you stand?" questions (plain wording) and the party-platform positions behind each
 | `profiles/README.md` | The editorial rules (neutrality, sources, length) |
 
