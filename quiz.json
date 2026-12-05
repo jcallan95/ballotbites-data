@@ -1,321 +1,429 @@
 [
-  {
-    "id": "115-PN55",
-    "title": "Confirm Neil Gorsuch to the Supreme Court (2017)",
-    "blurb": "Whether to confirm President Trump’s nominee as a Supreme Court justice.",
-    "issues": [
-      "democracy"
-    ],
-    "votes": [
-      "115-1-111"
-    ]
-  },
-  {
-    "id": "115-HR1",
-    "title": "Tax Cuts and Jobs Act (2017)",
-    "blurb": "Reduced tax rates and changed deductions and credits for individuals and businesses, and opened part of the Alaska coastal plain to oil and gas leasing.",
-    "issues": [
-      "economy",
-      "energy-climate"
-    ],
-    "votes": [
-      "115-1-303",
-      "H-115-1-637",
-      "H-115-1-692",
-      "H-115-1-699"
-    ]
-  },
-  {
-    "id": "115-PN2259",
-    "title": "Confirm Brett Kavanaugh to the Supreme Court (2018)",
-    "blurb": "Whether to confirm President Trump’s nominee as a Supreme Court justice.",
-    "issues": [
-      "democracy"
-    ],
-    "votes": [
-      "115-2-223"
-    ]
-  },
-  {
-    "id": "115-S756",
-    "title": "First Step Act (2018)",
-    "blurb": "Changed federal sentencing rules and prison programs, including a system to assess prisoners’ risk of reoffending and earn time credits.",
-    "issues": [
-      "public-safety"
-    ],
-    "votes": [
-      "115-2-271"
-    ]
-  },
-  {
-    "id": "116-HR3877",
-    "title": "Bipartisan Budget Act of 2019 (debt limit)",
-    "blurb": "Suspended the federal debt limit and raised defense and non-defense spending limits for two years.",
-    "issues": [
-      "economy"
-    ],
-    "votes": [
-      "116-1-262",
-      "H-116-1-511"
-    ]
-  },
-  {
-    "id": "116-HR5430",
-    "title": "USMCA trade agreement (2020)",
-    "blurb": "Put into law the trade agreement between the U.S., Mexico and Canada that replaced NAFTA, including labor and environmental rules.",
-    "issues": [
-      "economy",
-      "foreign-policy"
-    ],
-    "votes": [
-      "116-2-14",
-      "H-116-1-701"
-    ]
-  },
-  {
-    "id": "116-HRES755",
-    "title": "Impeachment of President Trump (2019–2020)",
-    "blurb": "Articles of impeachment charging abuse of power and obstruction of Congress. The House voted whether to impeach; the Senate voted whether to convict.",
-    "issues": [
-      "democracy"
-    ],
-    "votes": [
-      "116-2-33",
-      "116-2-34",
-      "H-116-1-695",
-      "H-116-1-696"
-    ]
-  },
-  {
-    "id": "116-HR748",
-    "title": "CARES Act (2020)",
-    "blurb": "COVID-19 relief law: payments to individuals, expanded unemployment benefits, loans to businesses, and funds for hospitals and state governments.",
-    "issues": [
-      "economy",
-      "healthcare"
-    ],
-    "votes": [
-      "116-2-80"
-    ]
-  },
-  {
-    "id": "116-HR1957",
-    "title": "Great American Outdoors Act (2020)",
-    "blurb": "Created a fund, paid from energy development revenue, to cover maintenance backlogs on national parks and other public lands, and funded the Land and Water Conservation Fund.",
-    "issues": [
-      "energy-climate"
-    ],
-    "votes": [
-      "116-2-121",
-      "H-116-2-155"
-    ]
-  },
-  {
-    "id": "116-PN2252",
-    "title": "Confirm Amy Coney Barrett to the Supreme Court (2020)",
-    "blurb": "Whether to confirm President Trump’s nominee as a Supreme Court justice.",
-    "issues": [
-      "democracy"
-    ],
-    "votes": [
-      "116-2-224"
-    ]
-  },
-  {
-    "id": "117-HRES24",
-    "title": "Impeachment of former President Trump (2021)",
-    "blurb": "An article of impeachment charging incitement of insurrection. The House voted whether to impeach; the Senate voted whether to convict.",
-    "issues": [
-      "democracy"
-    ],
-    "votes": [
-      "117-1-59",
-      "H-117-1-17"
-    ]
-  },
-  {
-    "id": "117-HR1319",
-    "title": "American Rescue Plan Act (2021)",
-    "blurb": "COVID-19 relief law: $1,400 payments, expanded child tax credit and unemployment benefits, vaccine and testing funds, and aid to states and schools.",
-    "issues": [
-      "economy",
-      "healthcare"
-    ],
-    "votes": [
-      "117-1-110",
-      "H-117-1-49",
-      "H-117-1-72"
-    ]
-  },
-  {
-    "id": "117-HR3684",
-    "title": "Infrastructure Investment and Jobs Act (2021)",
-    "blurb": "Funding for roads, bridges, rail, transit, broadband, water systems, ports, airports and the power grid.",
-    "issues": [
-      "economy",
-      "energy-climate"
-    ],
-    "votes": [
-      "117-1-314",
-      "H-117-1-208",
-      "H-117-1-369"
-    ]
-  },
-  {
-    "id": "117-SJRES33",
-    "title": "Raise the debt limit by $2.5 trillion (2021)",
-    "blurb": "Increased the amount the federal government may borrow by $2.5 trillion.",
-    "issues": [
-      "economy"
-    ],
-    "votes": [
-      "117-1-498",
-      "H-117-1-449"
-    ]
-  },
-  {
-    "id": "117-PN1783",
-    "title": "Confirm Ketanji Brown Jackson to the Supreme Court (2022)",
-    "blurb": "Whether to confirm President Biden’s nominee as a Supreme Court justice.",
-    "issues": [
-      "democracy"
-    ],
-    "votes": [
-      "117-2-134"
-    ]
-  },
-  {
-    "id": "117-S2938",
-    "title": "Bipartisan Safer Communities Act (2022)",
-    "blurb": "Expanded background checks for young gun buyers, added new gun offenses, and funded mental health, school safety and crisis programs.",
-    "issues": [
-      "public-safety"
-    ],
-    "votes": [
-      "117-2-242",
-      "H-117-2-212",
-      "H-117-2-299"
-    ]
-  },
-  {
-    "id": "117-HR4346",
-    "title": "CHIPS and Science Act (2022)",
-    "blurb": "Funding to boost U.S. semiconductor manufacturing and research, plus programs at federal science agencies.",
-    "issues": [
-      "ai-technology",
-      "economy"
-    ],
-    "votes": [
-      "117-2-271",
-      "H-117-1-239",
-      "H-117-2-404"
-    ]
-  },
-  {
-    "id": "117-HR5376",
-    "title": "Inflation Reduction Act (2022)",
-    "blurb": "Corporate minimum tax, tax credits for clean energy, Medicare drug-price negotiation, extended health insurance subsidies, and deficit reduction.",
-    "issues": [
-      "energy-climate",
-      "healthcare",
-      "economy"
-    ],
-    "votes": [
-      "117-2-325",
-      "H-117-1-385",
-      "H-117-2-420"
-    ]
-  },
-  {
-    "id": "117-HR8404",
-    "title": "Respect for Marriage Act (2022)",
-    "blurb": "Requires federal recognition of marriages valid under state law, including same-sex and interracial marriages.",
-    "issues": [
-      "democracy",
-      "social-issues"
-    ],
-    "votes": [
-      "117-2-362",
-      "H-117-2-373",
-      "H-117-2-513"
-    ]
-  },
-  {
-    "id": "118-HR3746",
-    "title": "Fiscal Responsibility Act (2023, debt limit)",
-    "blurb": "Raised the debt limit, set spending limits for two years, and expanded work requirements for some federal programs.",
-    "issues": [
-      "economy"
-    ],
-    "votes": [
-      "118-1-146",
-      "H-118-1-243"
-    ]
-  },
-  {
-    "id": "118-HRES863",
-    "title": "Impeachment of Secretary Mayorkas (2024)",
-    "blurb": "Articles charging the Homeland Security Secretary with refusing to enforce immigration law and breaching public trust. Decided by the House only.",
-    "issues": [
-      "immigration",
-      "democracy"
-    ],
-    "votes": [
-      "H-118-2-43"
-    ]
-  },
-  {
-    "id": "119-S5",
-    "title": "Laken Riley Act (2025)",
-    "blurb": "Requires detention of certain non-citizens arrested for theft-related and other listed crimes, and lets states sue the federal government over immigration enforcement.",
-    "issues": [
-      "immigration",
-      "public-safety"
-    ],
-    "votes": [
-      "119-1-7",
-      "H-119-1-23"
-    ]
-  },
-  {
-    "id": "119-S1582",
-    "title": "GENIUS Act (2025)",
-    "blurb": "Created a federal framework for payment stablecoins, including who may issue them and reserve requirements.",
-    "issues": [
-      "ai-technology",
-      "economy"
-    ],
-    "votes": [
-      "119-1-318",
-      "H-119-1-200"
-    ]
-  },
-  {
-    "id": "119-HR1",
-    "title": "One Big Beautiful Bill Act (2025)",
-    "blurb": "Budget reconciliation law that changed taxes, raised some spending and cut other spending across many federal programs, and raised the debt limit.",
-    "issues": [
-      "economy",
-      "healthcare",
-      "immigration",
-      "energy-climate"
-    ],
-    "votes": [
-      "119-1-372",
-      "H-119-1-145",
-      "H-119-1-190"
-    ]
-  },
-  {
-    "id": "119-S2",
-    "title": "Secure America Act (2026)",
-    "blurb": "Budget reconciliation law providing $70 billion through fiscal 2029 to the Department of Homeland Security, border agencies and ICE for immigration enforcement and border security.",
-    "issues": [
-      "immigration"
-    ],
-    "votes": [
-      "119-2-163",
-      "H-119-2-214"
-    ]
-  }
+ {
+  "id": "115-PN55",
+  "title": "Confirm Neil Gorsuch to the Supreme Court (2017)",
+  "blurb": "Whether to confirm President Trump’s nominee as a Supreme Court justice.",
+  "issues": [
+   "democracy"
+  ],
+  "votes": [
+   "115-1-111"
+  ]
+ },
+ {
+  "id": "115-HR1",
+  "title": "Tax Cuts and Jobs Act (2017)",
+  "blurb": "Reduced tax rates and changed deductions and credits for individuals and businesses, and opened part of the Alaska coastal plain to oil and gas leasing.",
+  "issues": [
+   "economy",
+   "energy-climate"
+  ],
+  "votes": [
+   "115-1-303",
+   "H-115-1-637",
+   "H-115-1-692",
+   "H-115-1-699"
+  ]
+ },
+ {
+  "id": "115-PN2259",
+  "title": "Confirm Brett Kavanaugh to the Supreme Court (2018)",
+  "blurb": "Whether to confirm President Trump’s nominee as a Supreme Court justice.",
+  "issues": [
+   "democracy"
+  ],
+  "votes": [
+   "115-2-223"
+  ]
+ },
+ {
+  "id": "115-S756",
+  "title": "First Step Act (2018)",
+  "blurb": "Changed federal sentencing rules and prison programs, including a system to assess prisoners’ risk of reoffending and earn time credits.",
+  "issues": [
+   "public-safety"
+  ],
+  "votes": [
+   "115-2-271"
+  ]
+ },
+ {
+  "id": "116-HR3877",
+  "title": "Bipartisan Budget Act of 2019 (debt limit)",
+  "blurb": "Suspended the federal debt limit and raised defense and non-defense spending limits for two years.",
+  "issues": [
+   "economy"
+  ],
+  "votes": [
+   "116-1-262",
+   "H-116-1-511"
+  ]
+ },
+ {
+  "id": "116-HR5430",
+  "title": "USMCA trade agreement (2020)",
+  "blurb": "Put into law the trade agreement between the U.S., Mexico and Canada that replaced NAFTA, including labor and environmental rules.",
+  "issues": [
+   "economy",
+   "foreign-policy"
+  ],
+  "votes": [
+   "116-2-14",
+   "H-116-1-701"
+  ]
+ },
+ {
+  "id": "116-HRES755",
+  "title": "Impeachment of President Trump (2019–2020)",
+  "blurb": "Articles of impeachment charging abuse of power and obstruction of Congress. The House voted whether to impeach; the Senate voted whether to convict.",
+  "issues": [
+   "democracy"
+  ],
+  "votes": [
+   "116-2-33",
+   "116-2-34",
+   "H-116-1-695",
+   "H-116-1-696"
+  ]
+ },
+ {
+  "id": "116-HR748",
+  "title": "CARES Act (2020)",
+  "blurb": "COVID-19 relief law: payments to individuals, expanded unemployment benefits, loans to businesses, and funds for hospitals and state governments.",
+  "issues": [
+   "economy",
+   "healthcare"
+  ],
+  "votes": [
+   "116-2-80"
+  ]
+ },
+ {
+  "id": "116-HR1957",
+  "title": "Great American Outdoors Act (2020)",
+  "blurb": "Created a fund, paid from energy development revenue, to cover maintenance backlogs on national parks and other public lands, and funded the Land and Water Conservation Fund.",
+  "issues": [
+   "energy-climate"
+  ],
+  "votes": [
+   "116-2-121",
+   "H-116-2-155"
+  ]
+ },
+ {
+  "id": "116-PN2252",
+  "title": "Confirm Amy Coney Barrett to the Supreme Court (2020)",
+  "blurb": "Whether to confirm President Trump’s nominee as a Supreme Court justice.",
+  "issues": [
+   "democracy"
+  ],
+  "votes": [
+   "116-2-224"
+  ]
+ },
+ {
+  "id": "117-HRES24",
+  "title": "Impeachment of former President Trump (2021)",
+  "blurb": "An article of impeachment charging incitement of insurrection. The House voted whether to impeach; the Senate voted whether to convict.",
+  "issues": [
+   "democracy"
+  ],
+  "votes": [
+   "117-1-59",
+   "H-117-1-17"
+  ]
+ },
+ {
+  "id": "117-HR1319",
+  "title": "American Rescue Plan Act (2021)",
+  "blurb": "COVID-19 relief law: $1,400 payments, expanded child tax credit and unemployment benefits, vaccine and testing funds, and aid to states and schools.",
+  "issues": [
+   "economy",
+   "healthcare"
+  ],
+  "votes": [
+   "117-1-110",
+   "H-117-1-49",
+   "H-117-1-72"
+  ]
+ },
+ {
+  "id": "117-HR3684",
+  "title": "Infrastructure Investment and Jobs Act (2021)",
+  "blurb": "Funding for roads, bridges, rail, transit, broadband, water systems, ports, airports and the power grid.",
+  "issues": [
+   "economy",
+   "energy-climate"
+  ],
+  "votes": [
+   "117-1-314",
+   "H-117-1-208",
+   "H-117-1-369"
+  ]
+ },
+ {
+  "id": "117-SJRES33",
+  "title": "Raise the debt limit by $2.5 trillion (2021)",
+  "blurb": "Increased the amount the federal government may borrow by $2.5 trillion.",
+  "issues": [
+   "economy"
+  ],
+  "votes": [
+   "117-1-498",
+   "H-117-1-449"
+  ]
+ },
+ {
+  "id": "117-PN1783",
+  "title": "Confirm Ketanji Brown Jackson to the Supreme Court (2022)",
+  "blurb": "Whether to confirm President Biden’s nominee as a Supreme Court justice.",
+  "issues": [
+   "democracy"
+  ],
+  "votes": [
+   "117-2-134"
+  ]
+ },
+ {
+  "id": "117-S2938",
+  "title": "Bipartisan Safer Communities Act (2022)",
+  "blurb": "Expanded background checks for young gun buyers, added new gun offenses, and funded mental health, school safety and crisis programs.",
+  "issues": [
+   "public-safety"
+  ],
+  "votes": [
+   "117-2-242",
+   "H-117-2-212",
+   "H-117-2-299"
+  ]
+ },
+ {
+  "id": "117-HR4346",
+  "title": "CHIPS and Science Act (2022)",
+  "blurb": "Funding to boost U.S. semiconductor manufacturing and research, plus programs at federal science agencies.",
+  "issues": [
+   "ai-technology",
+   "economy"
+  ],
+  "votes": [
+   "117-2-271",
+   "H-117-1-239",
+   "H-117-2-404"
+  ]
+ },
+ {
+  "id": "117-HR5376",
+  "title": "Inflation Reduction Act (2022)",
+  "blurb": "Corporate minimum tax, tax credits for clean energy, Medicare drug-price negotiation, extended health insurance subsidies, and deficit reduction.",
+  "issues": [
+   "energy-climate",
+   "healthcare",
+   "economy"
+  ],
+  "votes": [
+   "117-2-325",
+   "H-117-1-385",
+   "H-117-2-420"
+  ]
+ },
+ {
+  "id": "117-HR8404",
+  "title": "Respect for Marriage Act (2022)",
+  "blurb": "Requires federal recognition of marriages valid under state law, including same-sex and interracial marriages.",
+  "issues": [
+   "democracy",
+   "social-issues"
+  ],
+  "votes": [
+   "117-2-362",
+   "H-117-2-373",
+   "H-117-2-513"
+  ]
+ },
+ {
+  "id": "118-HR3746",
+  "title": "Fiscal Responsibility Act (2023, debt limit)",
+  "blurb": "Raised the debt limit, set spending limits for two years, and expanded work requirements for some federal programs.",
+  "issues": [
+   "economy"
+  ],
+  "votes": [
+   "118-1-146",
+   "H-118-1-243"
+  ]
+ },
+ {
+  "id": "118-HRES863",
+  "title": "Impeachment of Secretary Mayorkas (2024)",
+  "blurb": "Articles charging the Homeland Security Secretary with refusing to enforce immigration law and breaching public trust. Decided by the House only.",
+  "issues": [
+   "immigration",
+   "democracy"
+  ],
+  "votes": [
+   "H-118-2-43"
+  ]
+ },
+ {
+  "id": "119-S5",
+  "title": "Laken Riley Act (2025)",
+  "blurb": "Requires detention of certain non-citizens arrested for theft-related and other listed crimes, and lets states sue the federal government over immigration enforcement.",
+  "issues": [
+   "immigration",
+   "public-safety"
+  ],
+  "votes": [
+   "119-1-7",
+   "H-119-1-23"
+  ]
+ },
+ {
+  "id": "119-S1582",
+  "title": "GENIUS Act (2025)",
+  "blurb": "Created a federal framework for payment stablecoins, including who may issue them and reserve requirements.",
+  "issues": [
+   "ai-technology",
+   "economy"
+  ],
+  "votes": [
+   "119-1-318",
+   "H-119-1-200"
+  ]
+ },
+ {
+  "id": "119-HR1",
+  "title": "One Big Beautiful Bill Act (2025)",
+  "blurb": "Budget reconciliation law that changed taxes, raised some spending and cut other spending across many federal programs, and raised the debt limit.",
+  "issues": [
+   "economy",
+   "healthcare",
+   "immigration",
+   "energy-climate"
+  ],
+  "votes": [
+   "119-1-372",
+   "H-119-1-145",
+   "H-119-1-190"
+  ]
+ },
+ {
+  "id": "119-S2",
+  "title": "Secure America Act (2026)",
+  "blurb": "Budget reconciliation law providing $70 billion through fiscal 2029 to the Department of Homeland Security, border agencies and ICE for immigration enforcement and border security.",
+  "issues": [
+   "immigration"
+  ],
+  "votes": [
+   "119-2-163",
+   "H-119-2-214"
+  ]
+ },
+ {
+  "id": "social-wh",
+  "title": "Women’s Health Protection Act",
+  "blurb": "Would bar many state and federal limits on abortion services, such as certain waiting periods and extra requirements on providers, and protect providers’ ability to offer them. In the Senate the recorded vote was on whether to begin debate (a cloture vote, which needs 60 votes), not on final passage.",
+  "issues": [
+   "social-issues",
+   "healthcare"
+  ],
+  "votes": [
+   "117-2-65",
+   "117-2-170",
+   "H-117-1-295",
+   "H-117-2-360"
+  ]
+ },
+ {
+  "id": "social-contra",
+  "title": "Right to Contraception Act",
+  "blurb": "Would protect a person’s ability to get and use contraception, and a health care provider’s ability to offer it and information about it. In the Senate the recorded vote was on whether to begin debate (a cloture vote, which needs 60 votes), not on final passage.",
+  "issues": [
+   "social-issues",
+   "healthcare"
+  ],
+  "votes": [
+   "118-2-190",
+   "H-117-2-385"
+  ]
+ },
+ {
+  "id": "social-ivf",
+  "title": "Access to fertility treatment and IVF (2024)",
+  "blurb": "Would protect and expand nationwide access to fertility treatment, including in vitro fertilization. In the Senate the recorded vote was on whether to begin debate (a cloture vote, which needs 60 votes), not on final passage.",
+  "issues": [
+   "social-issues",
+   "healthcare"
+  ],
+  "votes": [
+   "118-2-197",
+   "118-2-242"
+  ]
+ },
+ {
+  "id": "social-equality",
+  "title": "Equality Act",
+  "blurb": "Would add sexual orientation and gender identity to the characteristics protected by federal civil rights law in areas such as employment, housing, public accommodations and education. Decided by the House only.",
+  "issues": [
+   "social-issues"
+  ],
+  "votes": [
+   "H-116-1-217",
+   "H-117-1-39"
+  ]
+ },
+ {
+  "id": "social-pain",
+  "title": "Pain-Capable Unborn Child Protection Act",
+  "blurb": "Would generally ban abortion after 20 weeks after fertilization, with limited exceptions. In the Senate the recorded vote was on whether to begin debate (a cloture vote, which needs 60 votes), not on final passage.",
+  "issues": [
+   "social-issues"
+  ],
+  "votes": [
+   "H-115-1-549",
+   "115-2-25",
+   "116-2-57"
+  ]
+ },
+ {
+  "id": "social-alive",
+  "title": "Born-Alive Abortion Survivors Protection Act",
+  "blurb": "Would require health care practitioners to give a child who survives an abortion or attempted abortion the same care as any other child born alive at that stage, with penalties for violations. In the Senate the recorded vote was on whether to begin debate (a cloture vote, which needs 60 votes), not on final passage.",
+  "issues": [
+   "social-issues",
+   "healthcare"
+  ],
+  "votes": [
+   "116-1-27",
+   "116-2-58",
+   "H-118-1-29",
+   "H-119-1-27",
+   "119-1-11"
+  ]
+ },
+ {
+  "id": "social-hyde",
+  "title": "Ban on taxpayer-funded abortions",
+  "blurb": "Would bar federal funds from paying for most abortions or for health plans that cover them, with limited exceptions. In the Senate the recorded vote was on whether to begin debate (a cloture vote, which needs 60 votes), not on final passage.",
+  "issues": [
+   "social-issues",
+   "healthcare"
+  ],
+  "votes": [
+   "H-115-1-65",
+   "116-1-7"
+  ]
+ },
+ {
+  "id": "social-sports",
+  "title": "Protection of Women and Girls in Sports Act (2025)",
+  "blurb": "Would define sex by biology at birth for school sports under Title IX, so that girls’ and women’s teams are limited to females. In the Senate the recorded vote was on whether to begin debate (a cloture vote, which needs 60 votes), not on final passage.",
+  "issues": [
+   "social-issues",
+   "education"
+  ],
+  "votes": [
+   "H-119-1-12",
+   "119-1-100"
+  ]
+ }
 ]
