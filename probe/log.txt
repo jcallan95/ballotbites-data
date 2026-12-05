@@ -1,3 +1,0 @@
-200 https://www.uscis.gov/citizenship/find-study-materials-and-resources/study-for-the-test
-403 https://www.uscis.gov/citizenship/find-study-materials-and-resources
-200 https://www.uscis.gov/citizenship
