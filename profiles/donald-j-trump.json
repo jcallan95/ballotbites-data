@@ -164,7 +164,7 @@
       ],
       "votes": [],
       "statements": [],
-      "more_policy": 35,
+      "more_policy": 34,
       "more_noun": "executive orders",
       "more_url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump",
       "more_label": "See all executive orders in the Federal Register"
@@ -332,7 +332,7 @@
       ],
       "votes": [],
       "statements": [],
-      "more_policy": 11,
+      "more_policy": 10,
       "more_noun": "executive orders",
       "more_url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump",
       "more_label": "See all executive orders in the Federal Register"
@@ -757,10 +757,19 @@
       "more_url": "https://www.federalregister.gov/presidential-documents/executive-orders/donald-trump",
       "more_label": "See all executive orders in the Federal Register"
     },
-    "reproductive-rights": {
-      "summary": "Signed 2 executive orders on this issue, by title. The 2 most recent are listed.",
+    "social-issues": {
+      "summary": "Signed 6 executive orders on this issue, by title. The 6 most recent are listed.",
       "position": [],
       "policy": [
+        {
+          "text": "Signed Executive Order 14291, “Establishment of the Religious Liberty Commission.”",
+          "date": "2025-05-01",
+          "source": {
+            "title": "Executive Order 14291: Establishment of the Religious Liberty Commission",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/05/07/2025-08134/establishment-of-the-religious-liberty-commission"
+          }
+        },
         {
           "text": "Signed Executive Order 14216, “Expanding Access to In Vitro Fertilization.”",
           "date": "2025-02-18",
@@ -771,12 +780,39 @@
           }
         },
         {
+          "text": "Signed Executive Order 14205, “Establishment of the White House Faith Office.”",
+          "date": "2025-02-07",
+          "source": {
+            "title": "Executive Order 14205: Establishment of the White House Faith Office",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/02/12/2025-02635/establishment-of-the-white-house-faith-office"
+          }
+        },
+        {
           "text": "Signed Executive Order 14182, “Enforcing the Hyde Amendment.”",
           "date": "2025-01-24",
           "source": {
             "title": "Executive Order 14182: Enforcing the Hyde Amendment",
             "publisher": "Federal Register",
             "url": "https://www.federalregister.gov/documents/2025/01/31/2025-02175/enforcing-the-hyde-amendment"
+          }
+        },
+        {
+          "text": "Signed Executive Order 14168, “Defending Women From Gender Ideology Extremism and Restoring Biological Truth to the Federal Government.”",
+          "date": "2025-01-20",
+          "source": {
+            "title": "Executive Order 14168: Defending Women From Gender Ideology Extremism and Restoring Biological Truth",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2025/01/30/2025-02090/defending-women-from-gender-ideology-extremism-and-restoring-biological-truth-to-the-federal"
+          }
+        },
+        {
+          "text": "Signed Executive Order 13831, “Establishment of a White House Faith and Opportunity Initiative.”",
+          "date": "2018-05-03",
+          "source": {
+            "title": "Executive Order 13831: Establishment of a White House Faith and Opportunity Initiative",
+            "publisher": "Federal Register",
+            "url": "https://www.federalregister.gov/documents/2018/05/08/2018-09895/establishment-of-a-white-house-faith-and-opportunity-initiative"
           }
         }
       ],

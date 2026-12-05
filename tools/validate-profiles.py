@@ -2,7 +2,7 @@
 """Checks every candidate profile in profiles against the editorial format."""
 import glob, json, re, sys
 CATS = ['economy','democracy','healthcare','immigration','foreign-policy','education',
-        'public-safety','energy-climate','reproductive-rights','ai-technology']
+        'public-safety','energy-climate','social-issues','ai-technology']
 KINDS = ['position','policy','votes','statements']
 errors = []
 for path in sorted(glob.glob('profiles/*.json')):
