@@ -1,0 +1,319 @@
+{
+ "years": [
+  1960,
+  1964,
+  1968,
+  1972,
+  1976,
+  1980,
+  1984,
+  1988,
+  1992,
+  1996,
+  2000,
+  2004,
+  2008,
+  2012,
+  2016,
+  2020,
+  2024
+ ],
+ "nominees": {
+  "1960": "Kennedy (D) / Nixon (R)",
+  "1964": "Johnson (D) / Goldwater (R)",
+  "1968": "Humphrey (D) / Nixon (R) / Wallace (American Independent)",
+  "1972": "McGovern (D) / Nixon (R)",
+  "1976": "Carter (D) / Ford (R)",
+  "1980": "Carter (D) / Reagan (R)",
+  "1984": "Mondale (D) / Reagan (R)",
+  "1988": "Dukakis (D) / G.H.W. Bush (R)",
+  "1992": "Clinton (D) / G.H.W. Bush (R)",
+  "1996": "Clinton (D) / Dole (R)",
+  "2000": "Gore (D) / G.W. Bush (R)",
+  "2004": "Kerry (D) / G.W. Bush (R)",
+  "2008": "Obama (D) / McCain (R)",
+  "2012": "Obama (D) / Romney (R)",
+  "2016": "Clinton (D) / Trump (R)",
+  "2020": "Biden (D) / Trump (R)",
+  "2024": "Harris (D) / Trump (R)"
+ },
+ "districts": {
+  "ME-2": {
+   "years": [
+    2008,
+    2012,
+    2016,
+    2020,
+    2024
+   ],
+   "history": "DDRRR"
+  },
+  "NE-2": {
+   "years": [
+    2008,
+    2012,
+    2016,
+    2020,
+    2024
+   ],
+   "history": "DRRDD"
+  }
+ },
+ "states": {
+  "AL": {
+   "name": "Alabama",
+   "ev": 9,
+   "history": "ORORDRRRRRRRRRRRR"
+  },
+  "AK": {
+   "name": "Alaska",
+   "ev": 3,
+   "history": "RDRRRRRRRRRRRRRRR"
+  },
+  "AZ": {
+   "name": "Arizona",
+   "ev": 11,
+   "history": "RRRRRRRRRDRRRRRDR"
+  },
+  "AR": {
+   "name": "Arkansas",
+   "ev": 6,
+   "history": "DDORDRRRDDRRRRRRR"
+  },
+  "CA": {
+   "name": "California",
+   "ev": 54,
+   "history": "RDRRRRRRDDDDDDDDD"
+  },
+  "CO": {
+   "name": "Colorado",
+   "ev": 10,
+   "history": "RDRRRRRRDRRRDDDDD"
+  },
+  "CT": {
+   "name": "Connecticut",
+   "ev": 7,
+   "history": "DDDRRRRRDDDDDDDDD"
+  },
+  "DE": {
+   "name": "Delaware",
+   "ev": 3,
+   "history": "DDRRDRRRDDDDDDDDD"
+  },
+  "DC": {
+   "name": "District of Columbia",
+   "ev": 3,
+   "history": "XDDDDDDDDDDDDDDDD"
+  },
+  "FL": {
+   "name": "Florida",
+   "ev": 30,
+   "history": "RDRRDRRRRDRRDDRRR"
+  },
+  "GA": {
+   "name": "Georgia",
+   "ev": 16,
+   "history": "DRORDDRRDRRRRRRDR"
+  },
+  "HI": {
+   "name": "Hawaii",
+   "ev": 4,
+   "history": "DDDRDDRDDDDDDDDDD"
+  },
+  "ID": {
+   "name": "Idaho",
+   "ev": 4,
+   "history": "RDRRRRRRRRRRRRRRR"
+  },
+  "IL": {
+   "name": "Illinois",
+   "ev": 19,
+   "history": "DDRRRRRRDDDDDDDDD"
+  },
+  "IN": {
+   "name": "Indiana",
+   "ev": 11,
+   "history": "RDRRRRRRRRRRDRRRR"
+  },
+  "IA": {
+   "name": "Iowa",
+   "ev": 6,
+   "history": "RDRRRRRDDDDRDDRRR"
+  },
+  "KS": {
+   "name": "Kansas",
+   "ev": 6,
+   "history": "RDRRRRRRRRRRRRRRR"
+  },
+  "KY": {
+   "name": "Kentucky",
+   "ev": 8,
+   "history": "RDRRDRRRDDRRRRRRR"
+  },
+  "LA": {
+   "name": "Louisiana",
+   "ev": 8,
+   "history": "DRORDRRRDDRRRRRRR"
+  },
+  "ME": {
+   "name": "Maine",
+   "ev": 4,
+   "history": "RDDRRRRRDDDDDDDDD"
+  },
+  "MD": {
+   "name": "Maryland",
+   "ev": 10,
+   "history": "DDDRDDRRDDDDDDDDD"
+  },
+  "MA": {
+   "name": "Massachusetts",
+   "ev": 11,
+   "history": "DDDDDRRDDDDDDDDDD"
+  },
+  "MI": {
+   "name": "Michigan",
+   "ev": 15,
+   "history": "DDDRRRRRDDDDDDRDR"
+  },
+  "MN": {
+   "name": "Minnesota",
+   "ev": 10,
+   "history": "DDDRDDDDDDDDDDDDD"
+  },
+  "MS": {
+   "name": "Mississippi",
+   "ev": 6,
+   "history": "ORORDRRRRRRRRRRRR"
+  },
+  "MO": {
+   "name": "Missouri",
+   "ev": 10,
+   "history": "DDRRDRRRDDRRRRRRR"
+  },
+  "MT": {
+   "name": "Montana",
+   "ev": 4,
+   "history": "RDRRRRRRDRRRRRRRR"
+  },
+  "NE": {
+   "name": "Nebraska",
+   "ev": 5,
+   "history": "RDRRRRRRRRRRRRRRR"
+  },
+  "NV": {
+   "name": "Nevada",
+   "ev": 6,
+   "history": "DDRRRRRRDDRRDDDDR"
+  },
+  "NH": {
+   "name": "New Hampshire",
+   "ev": 4,
+   "history": "RDRRRRRRDDRDDDDDD"
+  },
+  "NJ": {
+   "name": "New Jersey",
+   "ev": 14,
+   "history": "DDRRRRRRDDDDDDDDD"
+  },
+  "NM": {
+   "name": "New Mexico",
+   "ev": 5,
+   "history": "DDRRRRRRDDDRDDDDD"
+  },
+  "NY": {
+   "name": "New York",
+   "ev": 28,
+   "history": "DDDRDRRDDDDDDDDDD"
+  },
+  "NC": {
+   "name": "North Carolina",
+   "ev": 16,
+   "history": "DDRRDRRRRRRRDRRRR"
+  },
+  "ND": {
+   "name": "North Dakota",
+   "ev": 3,
+   "history": "RDRRRRRRRRRRRRRRR"
+  },
+  "OH": {
+   "name": "Ohio",
+   "ev": 17,
+   "history": "RDRRDRRRDDRRDDRRR"
+  },
+  "OK": {
+   "name": "Oklahoma",
+   "ev": 7,
+   "history": "RDRRRRRRRRRRRRRRR"
+  },
+  "OR": {
+   "name": "Oregon",
+   "ev": 8,
+   "history": "RDRRRRRDDDDDDDDDD"
+  },
+  "PA": {
+   "name": "Pennsylvania",
+   "ev": 19,
+   "history": "DDDRDRRRDDDDDDRDR"
+  },
+  "RI": {
+   "name": "Rhode Island",
+   "ev": 4,
+   "history": "DDDRDDRDDDDDDDDDD"
+  },
+  "SC": {
+   "name": "South Carolina",
+   "ev": 9,
+   "history": "DRRRDRRRRRRRRRRRR"
+  },
+  "SD": {
+   "name": "South Dakota",
+   "ev": 3,
+   "history": "RDRRRRRRRRRRRRRRR"
+  },
+  "TN": {
+   "name": "Tennessee",
+   "ev": 11,
+   "history": "RDRRDRRRDDRRRRRRR"
+  },
+  "TX": {
+   "name": "Texas",
+   "ev": 40,
+   "history": "DDDRDRRRRRRRRRRRR"
+  },
+  "UT": {
+   "name": "Utah",
+   "ev": 6,
+   "history": "RDRRRRRRRRRRRRRRR"
+  },
+  "VT": {
+   "name": "Vermont",
+   "ev": 3,
+   "history": "RDRRRRRRDDDDDDDDD"
+  },
+  "VA": {
+   "name": "Virginia",
+   "ev": 13,
+   "history": "RDRRRRRRRRRRDDDDD"
+  },
+  "WA": {
+   "name": "Washington",
+   "ev": 12,
+   "history": "RDDRRRRDDDDDDDDDD"
+  },
+  "WV": {
+   "name": "West Virginia",
+   "ev": 4,
+   "history": "DDDRDDRDDDRRRRRRR"
+  },
+  "WI": {
+   "name": "Wisconsin",
+   "ev": 10,
+   "history": "RDRRDRRDDDDDDDRDR"
+  },
+  "WY": {
+   "name": "Wyoming",
+   "ev": 3,
+   "history": "RDRRRRRRRRRRRRRRR"
+  }
+ }
+}
