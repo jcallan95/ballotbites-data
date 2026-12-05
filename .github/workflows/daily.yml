@@ -8,16 +8,17 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - name: Install PDF text tool
         run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
-      - name: Rebuild America's Vital Signs
-        continue-on-error: true
-        run: python3 scripts/build_vitals.py vitals.json
       - name: Rebuild Congress on Wall Street (House)
         continue-on-error: true
         run: python3 scripts/build_trades.py trades.json
+      - name: Rebuild America's Vital Signs
+        continue-on-error: true
+        run: python3 scripts/build_vitals.py vitals.json
       - name: Commit if changed
         run: |
           git config user.name "ballotbites-bot"
