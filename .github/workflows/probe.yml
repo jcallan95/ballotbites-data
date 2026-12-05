@@ -1,0 +1,19 @@
+name: Probe
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get install -y -qq poppler-utils
+          mkdir -p probe
+          for u in https://www.uscis.gov/sites/default/files/document/guides/M-1778.pdf https://www.uscis.gov/sites/default/files/document/guides/2025-civics-test-128-questions-and-answers.pdf; do
+            n=$(basename $u); curl -sL -m 60 -A "Mozilla/5.0 (X11; Linux x86_64) Chrome/124 Safari/537.36" -o probe/$n -w "%{http_code} $n\n" $u | tee -a probe/log.txt
+          done
+          for f in probe/*.pdf; do pdftotext -layout $f ${f%.pdf}.txt 2>>probe/log.txt || true; done
+      - run: |
+          git config user.name bot; git config user.email a@users.noreply.github.com
+          git add -A probe; git commit -qm probe || true; git push || true
