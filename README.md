@@ -14,6 +14,7 @@ The public data behind [ballotbites.com](https://ballotbites.com). The site read
 - `receipt.json` — fiscal-year federal spending by function from the Treasury Monthly Treasury Statement (built by scripts/build_receipt.py)
 - `tax_params.json` — federal tax brackets and payroll-tax figures used to estimate taxes in Your Taxpayer Receipt (update each year)
 - `lessons.json` — the Let's Learn lessons (built by scripts/build_lessons.py)
+- `race.json` — text and numbers for the My Race campaign game (built by scripts/build_race.py)
 - `stand.json` — the 20 "Where do you stand?" questions (plain wording) and the party-platform positions behind each
 | `profiles/README.md` | The editorial rules (neutrality, sources, length) |
 

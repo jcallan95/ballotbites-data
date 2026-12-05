@@ -1,0 +1,1604 @@
+{
+ "backgrounds": [
+  {
+   "id": "gov",
+   "name": "Former governor",
+   "desc": "Ran a state. Strong organization, less known nationally.",
+   "fx": {
+    "appeal": 5,
+    "org": 12,
+    "cash": 2,
+    "base": -2,
+    "buzz": -5
+   }
+  },
+  {
+   "id": "sen",
+   "name": "Veteran senator",
+   "desc": "Well known in Washington, with donors and a media profile.",
+   "fx": {
+    "buzz": 12,
+    "cash": 6,
+    "org": 4,
+    "appeal": -2
+   }
+  },
+  {
+   "id": "biz",
+   "name": "Business leader",
+   "desc": "A big war chest and fresh-face appeal, but a thin political operation.",
+   "fx": {
+    "cash": 18,
+    "appeal": 4,
+    "org": -6,
+    "base": -6,
+    "buzz": 4
+   }
+  },
+  {
+   "id": "vet",
+   "name": "Decorated veteran",
+   "desc": "Trusted across the aisle, but short on money and party energy.",
+   "fx": {
+    "appeal": 12,
+    "base": -4,
+    "cash": -2,
+    "org": 2,
+    "buzz": 2
+   }
+  },
+  {
+   "id": "act",
+   "name": "Movement leader",
+   "desc": "Your party’s activists love you. Swing voters barely know you.",
+   "fx": {
+    "base": 14,
+    "buzz": 8,
+    "cash": -4,
+    "appeal": -8,
+    "org": 6
+   }
+  }
+ ],
+ "pre": [
+  {
+   "id": "team",
+   "title": "Build your team",
+   "text": "It is the year before the first votes. You have a little money and a lot to do. How do you staff the campaign?",
+   "choices": [
+    {
+     "t": "Hire veteran operatives",
+     "fx": {
+      "cash": -4,
+      "org": 12,
+      "buzz": 2
+     },
+     "out": "Experienced hands build your operation fast, but they are not cheap."
+    },
+    {
+     "t": "Lean on volunteers",
+     "fx": {
+      "org": 6,
+      "base": 4
+     },
+     "out": "Eager volunteers keep costs down and your supporters fired up."
+    },
+    {
+     "t": "Invest in digital and data",
+     "fx": {
+      "cash": -2,
+      "org": 7,
+      "buzz": 5
+     },
+     "out": "Your online operation gets noticed and your outreach gets sharper."
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "title": "Raise your war chest",
+   "text": "Campaigns run on money. Where do you look for it first?",
+   "choices": [
+    {
+     "t": "Courting major donors",
+     "fx": {
+      "cash": 12,
+      "appeal": -2,
+      "base": -3
+     },
+     "out": "The checks are big, but critics say you spend your days with the wealthy."
+    },
+    {
+     "t": "A small-donor online drive",
+     "fx": {
+      "cash": 6,
+      "base": 5,
+      "buzz": 3
+     },
+     "out": "Thousands of small gifts arrive and your supporters feel like owners."
+    },
+    {
+     "t": "Friends, family and a modest budget",
+     "fx": {
+      "cash": 4,
+      "appeal": 3
+     },
+     "out": "You raise less but look like someone voters can relate to."
+    }
+   ]
+  },
+  {
+   "id": "launch",
+   "title": "Announce your run",
+   "text": "Time to tell the country. How do you launch?",
+   "choices": [
+    {
+     "t": "A hometown rally",
+     "fx": {
+      "base": 4,
+      "org": 3,
+      "buzz": 2
+     },
+     "out": "The crowd is warm and the local press is generous."
+    },
+    {
+     "t": "A national TV interview",
+     "gamble": {
+      "p": 0.7,
+      "win": {
+       "fx": {
+        "buzz": 8,
+        "appeal": 2
+       },
+       "out": "You sound sharp and the clip spreads widely."
+      },
+      "lose": {
+       "fx": {
+        "buzz": 3,
+        "appeal": -4
+       },
+       "out": "A stumbled answer becomes the story."
+      }
+     }
+    },
+    {
+     "t": "A tour of the early states",
+     "fx": {
+      "org": 6,
+      "buzz": 4,
+      "cash": -2
+     },
+     "out": "Face time with early voters pays off."
+    }
+   ]
+  }
+ ],
+ "primary_events": [
+  {
+   "id": "p_attack",
+   "title": "A rival’s attack ad",
+   "text": "A rival is running an ad that questions your record.",
+   "choices": [
+    {
+     "t": "Answer with an ad of your own",
+     "fx": {
+      "cash": -4,
+      "buzz": 3,
+      "appeal": 1
+     },
+     "out": "Your reply sets the record straight."
+    },
+    {
+     "t": "Ignore it and stay on message",
+     "fx": {
+      "appeal": 2
+     },
+     "out": "You look steady, though the ad lingers."
+    },
+    {
+     "t": "Hit back hard",
+     "gamble": {
+      "p": 0.6,
+      "win": {
+       "fx": {
+        "buzz": 6,
+        "o_buzz": -2
+       },
+       "out": "Your counterpunch lands and gets covered."
+      },
+      "lose": {
+       "fx": {
+        "appeal": -4
+       },
+       "out": "Voters decide you are the one going negative."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "p_paper",
+   "title": "A newspaper endorsement",
+   "text": "A respected regional paper is choosing whom to endorse.",
+   "choices": [
+    {
+     "t": "Sit for a long interview",
+     "fx": {
+      "appeal": 4
+     },
+     "out": "The editors are impressed by your command of the details."
+    },
+    {
+     "t": "Send a surrogate",
+     "fx": {
+      "org": 2,
+      "buzz": 1
+     },
+     "out": "It is a small win and keeps your day free."
+    },
+    {
+     "t": "Skip it and campaign in person",
+     "fx": {
+      "base": 3,
+      "org": 1
+     },
+     "out": "You meet more voters, but no endorsement comes."
+    }
+   ]
+  },
+  {
+   "id": "p_group",
+   "title": "A big group offers its backing",
+   "text": "A large membership organization will endorse you if you pledge to back its top priority.",
+   "choices": [
+    {
+     "t": "Accept the pledge",
+     "fx": {
+      "org": 8,
+      "appeal": -3,
+      "base": 2
+     },
+     "out": "Their members work hard for you, and opponents say you were bought."
+    },
+    {
+     "t": "Decline politely",
+     "fx": {
+      "appeal": 2
+     },
+     "out": "You keep your independence, and the group stays neutral."
+    },
+    {
+     "t": "Negotiate a softer pledge",
+     "gamble": {
+      "p": 0.55,
+      "win": {
+       "fx": {
+        "org": 6
+       },
+       "out": "They accept your wording and put their members to work."
+      },
+      "lose": {
+       "fx": {
+        "org": 1,
+        "buzz": -2
+       },
+       "out": "Talks drag on and the story becomes your indecision."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "p_clip",
+   "title": "An old clip resurfaces",
+   "text": "A video from years ago spreads online and is not flattering.",
+   "choices": [
+    {
+     "t": "Own it and explain",
+     "gamble": {
+      "p": 0.6,
+      "win": {
+       "fx": {
+        "buzz": 7,
+        "appeal": 2
+       },
+       "out": "Your honesty is refreshing and the clip fades."
+      },
+      "lose": {
+       "fx": {
+        "buzz": -3,
+        "appeal": -4
+       },
+       "out": "The explanation sounds like an excuse."
+      }
+     }
+    },
+    {
+     "t": "Apologize and move on",
+     "fx": {
+      "appeal": 1,
+      "base": -3
+     },
+     "out": "Most people shrug, but your supporters wanted a fighter."
+    },
+    {
+     "t": "Change the subject with a new ad",
+     "fx": {
+      "cash": -3,
+      "buzz": 2
+     },
+     "out": "The new ad gets attention and the clip drops out of view."
+    }
+   ]
+  },
+  {
+   "id": "p_debate",
+   "title": "Primary debate night",
+   "text": "A televised debate is tonight, with all the rivals on stage.",
+   "choices": [
+    {
+     "t": "Go for a memorable moment",
+     "gamble": {
+      "p": 0.5,
+      "win": {
+       "fx": {
+        "buzz": 9
+       },
+       "out": "Your line is replayed for days."
+      },
+      "lose": {
+       "fx": {
+        "buzz": -4,
+        "appeal": -3
+       },
+       "out": "The big moment falls flat."
+      }
+     }
+    },
+    {
+     "t": "Stay calm and detailed",
+     "fx": {
+      "appeal": 4,
+      "buzz": 1
+     },
+     "out": "Viewers see someone ready for the job."
+    },
+    {
+     "t": "Skip heavy prep and meet voters instead",
+     "fx": {
+      "org": 4,
+      "base": 2
+     },
+     "out": "Your ground game benefits, but your performance is average."
+    }
+   ]
+  },
+  {
+   "id": "p_donor",
+   "title": "A donor makes an offer",
+   "text": "A major donor wants to give a very large check and asks for a private meeting about their business.",
+   "choices": [
+    {
+     "t": "Take the check",
+     "fx": {
+      "cash": 10,
+      "appeal": -4
+     },
+     "out": "The money helps, and the meeting leaks to the press."
+    },
+    {
+     "t": "Turn it down",
+     "fx": {
+      "appeal": 3,
+      "base": 3
+     },
+     "out": "You gain trust, and you lose the money."
+    },
+    {
+     "t": "Take it, but limit the meeting",
+     "fx": {
+      "cash": 5,
+      "appeal": -1
+     },
+     "out": "A middle path that satisfies almost no one, but it pays some bills."
+    }
+   ]
+  },
+  {
+   "id": "p_surge",
+   "title": "A volunteer surge",
+   "text": "A weekend event draws far more volunteers than you planned for.",
+   "choices": [
+    {
+     "t": "Build a permanent field program",
+     "fx": {
+      "cash": -3,
+      "org": 9
+     },
+     "out": "The surge becomes a lasting network."
+    },
+    {
+     "t": "Capture it on social media",
+     "fx": {
+      "buzz": 6
+     },
+     "out": "The photos go viral and your momentum grows."
+    },
+    {
+     "t": "Send the volunteers to a neighboring state",
+     "fx": {
+      "org": 4,
+      "buzz": 2,
+      "base": 2
+     },
+     "out": "They spread your message further."
+    }
+   ]
+  },
+  {
+   "id": "p_staff",
+   "title": "Staff in conflict",
+   "text": "Two senior staffers are fighting in public, and a reporter has noticed.",
+   "choices": [
+    {
+     "t": "Fire one of them",
+     "gamble": {
+      "p": 0.6,
+      "win": {
+       "fx": {
+        "org": 3,
+        "buzz": 1
+       },
+       "out": "The message is clear and the team settles down."
+      },
+      "lose": {
+       "fx": {
+        "org": -6,
+        "buzz": -3
+       },
+       "out": "You fired the wrong person and the leaks begin."
+      }
+     }
+    },
+    {
+     "t": "Mediate quietly",
+     "fx": {
+      "org": 2
+     },
+     "out": "It takes time, but peace returns."
+    },
+    {
+     "t": "Ignore it",
+     "gamble": {
+      "p": 0.5,
+      "win": {
+       "fx": {},
+       "out": "The squabble blows over."
+      },
+      "lose": {
+       "fx": {
+        "org": -7,
+        "buzz": -4
+       },
+       "out": "The story grows and morale sinks."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "p_dropout",
+   "title": "A rival drops out",
+   "text": "A rival suspends their campaign and hints that an endorsement might follow.",
+   "choices": [
+    {
+     "t": "Court the rival’s supporters",
+     "fx": {
+      "cash": -2,
+      "org": 4,
+      "base": 2
+     },
+     "out": "You win over some of their volunteers and voters."
+    },
+    {
+     "t": "Wait for the endorsement",
+     "gamble": {
+      "p": 0.5,
+      "win": {
+       "fx": {
+        "buzz": 6,
+        "appeal": 3
+       },
+       "out": "The endorsement comes to you."
+      },
+      "lose": {
+       "fx": {
+        "buzz": -2
+       },
+       "out": "It goes to someone else."
+      }
+     }
+    },
+    {
+     "t": "Stay out of it",
+     "fx": {
+      "appeal": 1
+     },
+     "out": "You look above the fray."
+    }
+   ]
+  },
+  {
+   "id": "p_interview",
+   "title": "A tough interview",
+   "text": "A sharp interviewer asks why you changed your position on a major issue.",
+   "choices": [
+    {
+     "t": "Defend your record firmly",
+     "gamble": {
+      "p": 0.55,
+      "win": {
+       "fx": {
+        "appeal": 4,
+        "buzz": 3
+       },
+       "out": "You come across as principled."
+      },
+      "lose": {
+       "fx": {
+        "appeal": -3,
+        "buzz": -3
+       },
+       "out": "It sounds like dodging."
+      }
+     }
+    },
+    {
+     "t": "Admit you changed your mind",
+     "fx": {
+      "appeal": 3,
+      "base": -2
+     },
+     "out": "It is disarming, though some supporters grumble."
+    },
+    {
+     "t": "Pivot to your own message",
+     "fx": {
+      "buzz": 1,
+      "appeal": -1
+     },
+     "out": "Viewers notice that you did not answer."
+    }
+   ]
+  },
+  {
+   "id": "p_slump",
+   "title": "A weak fundraising quarter",
+   "text": "The numbers are out and the press asks whether you are running out of money.",
+   "choices": [
+    {
+     "t": "Cut costs and stay lean",
+     "fx": {
+      "cash": 3,
+      "org": -3,
+      "buzz": -2
+     },
+     "out": "The budget holds, but the campaign looks smaller."
+    },
+    {
+     "t": "Launch an emergency online appeal",
+     "fx": {
+      "cash": 6,
+      "base": 3,
+      "appeal": -1
+     },
+     "out": "Your supporters come through, and the pleas get a bit repetitive."
+    },
+    {
+     "t": "Call in favors from party figures",
+     "fx": {
+      "cash": 5,
+      "appeal": -2,
+      "org": 2
+     },
+     "out": "The money arrives with a hint of insider politics."
+    }
+   ]
+  },
+  {
+   "id": "p_storm",
+   "title": "A storm threatens turnout",
+   "text": "A winter storm is forecast for the next primary day.",
+   "choices": [
+    {
+     "t": "Fund rides to the polls",
+     "fx": {
+      "cash": -3,
+      "org": 5
+     },
+     "out": "Your voters get there, and the press notices."
+    },
+    {
+     "t": "Push early and mail voting",
+     "fx": {
+      "org": 3,
+      "base": 1
+     },
+     "out": "Many supporters vote ahead of time."
+    },
+    {
+     "t": "Do nothing",
+     "gamble": {
+      "p": 0.5,
+      "win": {
+       "fx": {},
+       "out": "The storm passes with little effect."
+      },
+      "lose": {
+       "fx": {
+        "base": -3,
+        "org": -2
+       },
+       "out": "Fewer of your supporters show up."
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "general_events": [
+  {
+   "id": "g_jobs",
+   "title": "A surprising jobs report",
+   "text": "New economic numbers land and every channel is talking about them.",
+   "choices": [
+    {
+     "t": "Call for patience and unity",
+     "fx": {
+      "appeal": 4,
+      "base": -1
+     },
+     "out": "You sound like a leader above the fray."
+    },
+    {
+     "t": "Build your next ad around it",
+     "fx": {
+      "cash": -4,
+      "buzz": 4,
+      "base": 1
+     },
+     "out": "The ad runs everywhere for a week."
+    },
+    {
+     "t": "Ignore it and keep to your schedule",
+     "fx": {
+      "org": 2
+     },
+     "out": "Your plans proceed, and the news cycle moves on."
+    }
+   ]
+  },
+  {
+   "id": "g_storm",
+   "title": "A hurricane hits a battleground",
+   "text": "A major storm strikes a state you hope to win.",
+   "choices": [
+    {
+     "t": "Pause your campaign and help",
+     "fx": {
+      "appeal": 5,
+      "cash": -2
+     },
+     "out": "Voters appreciate that you put people first."
+    },
+    {
+     "t": "Visit the affected area",
+     "gamble": {
+      "p": 0.6,
+      "win": {
+       "fx": {
+        "appeal": 7
+       },
+       "out": "Your visit comforts people and the coverage is warm."
+      },
+      "lose": {
+       "fx": {
+        "appeal": -3
+       },
+       "out": "It looks like a photo op."
+      }
+     }
+    },
+    {
+     "t": "Keep campaigning elsewhere",
+     "fx": {
+      "buzz": 1,
+      "appeal": -4
+     },
+     "out": "Critics say you looked away."
+    }
+   ]
+  },
+  {
+   "id": "g_gaffe",
+   "title": "Your running mate goes off script",
+   "text": "Your running mate says something controversial at a rally.",
+   "choices": [
+    {
+     "t": "Distance yourself publicly",
+     "fx": {
+      "appeal": 2,
+      "base": -2
+     },
+     "out": "Swing voters nod, and some supporters sigh."
+    },
+    {
+     "t": "Stand behind them",
+     "fx": {
+      "base": 3,
+      "appeal": -3
+     },
+     "out": "Your supporters cheer, and critics keep it alive."
+    },
+    {
+     "t": "Say nothing and wait",
+     "gamble": {
+      "p": 0.5,
+      "win": {
+       "fx": {},
+       "out": "The story dies by the weekend."
+      },
+      "lose": {
+       "fx": {
+        "buzz": -5
+       },
+       "out": "The silence becomes its own story."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "g_celeb",
+   "title": "A celebrity offers support",
+   "text": "A popular celebrity offers to campaign with you.",
+   "choices": [
+    {
+     "t": "Embrace it with a joint event",
+     "fx": {
+      "buzz": 7,
+      "appeal": -2
+     },
+     "out": "The crowd is huge and some voters roll their eyes."
+    },
+    {
+     "t": "Accept quietly",
+     "fx": {
+      "buzz": 2
+     },
+     "out": "A small, steady boost."
+    },
+    {
+     "t": "Decline politely",
+     "fx": {
+      "appeal": 2,
+      "base": -1
+     },
+     "out": "You stay focused on the issues."
+    }
+   ]
+  },
+  {
+   "id": "g_oppo",
+   "title": "A damaging tip about your opponent",
+   "text": "Your staff has found unflattering information about your opponent.",
+   "choices": [
+    {
+     "t": "Release it right away",
+     "gamble": {
+      "p": 0.6,
+      "win": {
+       "fx": {
+        "buzz": 6,
+        "o_appeal": -4
+       },
+       "out": "It lands and the opponent is on defense."
+      },
+      "lose": {
+       "fx": {
+        "appeal": -4,
+        "buzz": -2
+       },
+       "out": "Voters see it as a cheap shot."
+      }
+     }
+    },
+    {
+     "t": "Hold it for now",
+     "fx": {
+      "org": 1
+     },
+     "out": "You keep it in your pocket and wait."
+    },
+    {
+     "t": "Share it with a trusted reporter",
+     "gamble": {
+      "p": 0.7,
+      "win": {
+       "fx": {
+        "o_appeal": -3
+       },
+       "out": "The reporter confirms and publishes it."
+      },
+      "lose": {
+       "fx": {
+        "appeal": -2
+       },
+       "out": "The leak is traced back to you."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "g_crisis",
+   "title": "A crisis overseas",
+   "text": "A foreign crisis dominates the news for a week.",
+   "choices": [
+    {
+     "t": "Speak with measured authority",
+     "fx": {
+      "appeal": 4
+     },
+     "out": "Voters see someone steady."
+    },
+    {
+     "t": "Keep to your own message",
+     "fx": {
+      "base": 2,
+      "buzz": -1
+     },
+     "out": "Some admire your focus, and others call it tone-deaf."
+    },
+    {
+     "t": "Cancel events and consult advisers",
+     "fx": {
+      "appeal": 2,
+      "org": -2,
+      "buzz": 1
+     },
+     "out": "It looks serious, but you lose a week of campaigning."
+    }
+   ]
+  },
+  {
+   "id": "g_poll",
+   "title": "An internal poll leaks",
+   "text": "A poll showing you behind has been leaked.",
+   "choices": [
+    {
+     "t": "Admit it is a tough race",
+     "fx": {
+      "base": 3,
+      "appeal": -1
+     },
+     "out": "Your supporters redouble their efforts."
+    },
+    {
+     "t": "Release a friendlier poll",
+     "gamble": {
+      "p": 0.5,
+      "win": {
+       "fx": {
+        "buzz": 4
+       },
+       "out": "The counter-poll changes the story."
+      },
+      "lose": {
+       "fx": {
+        "appeal": -4,
+        "buzz": -3
+       },
+       "out": "Reporters pick apart your numbers."
+      }
+     }
+    },
+    {
+     "t": "Buy ads to change the story",
+     "fx": {
+      "cash": -5,
+      "buzz": 3
+     },
+     "out": "It costs money, and it works for now."
+    }
+   ]
+  },
+  {
+   "id": "g_stumble",
+   "title": "Your opponent stumbles",
+   "text": "Your opponent has a rough week of bad press.",
+   "choices": [
+    {
+     "t": "Press the advantage with ads",
+     "fx": {
+      "cash": -5,
+      "o_buzz": -4,
+      "buzz": 2
+     },
+     "out": "Your ads keep the stumble in the news."
+    },
+    {
+     "t": "Stay positive",
+     "fx": {
+      "appeal": 3
+     },
+     "out": "You look like the grown-up in the race."
+    },
+    {
+     "t": "Quietly shift resources to more states",
+     "fx": {
+      "org": 3
+     },
+     "out": "You widen the map while the other side is distracted."
+    }
+   ]
+  },
+  {
+   "id": "g_grass",
+   "title": "A grassroots surge",
+   "text": "Unexpected enthusiasm is building in your coalition.",
+   "choices": [
+    {
+     "t": "Invest more in field operations",
+     "fx": {
+      "cash": -3,
+      "org": 8
+     },
+     "out": "More doors get knocked."
+    },
+    {
+     "t": "Hold a huge rally",
+     "fx": {
+      "buzz": 5,
+      "base": 3
+     },
+     "out": "The crowd shots dominate the evening news."
+    },
+    {
+     "t": "Bank the money",
+     "fx": {
+      "cash": 4
+     },
+     "out": "You save for the final stretch."
+    }
+   ]
+  },
+  {
+   "id": "g_town",
+   "title": "A personal question at a town hall",
+   "text": "A voter asks a very personal question in front of the cameras.",
+   "choices": [
+    {
+     "t": "Answer honestly",
+     "gamble": {
+      "p": 0.65,
+      "win": {
+       "fx": {
+        "appeal": 5,
+        "buzz": 2
+       },
+       "out": "Your answer is moving and the clip travels."
+      },
+      "lose": {
+       "fx": {
+        "appeal": -2
+       },
+       "out": "It comes out awkwardly."
+      }
+     }
+    },
+    {
+     "t": "Deflect",
+     "fx": {
+      "appeal": -2
+     },
+     "out": "Viewers can tell you ducked."
+    },
+    {
+     "t": "Turn it into a story about voters",
+     "fx": {
+      "appeal": 2,
+      "base": 1
+     },
+     "out": "It works, with a bit of polish."
+    }
+   ]
+  },
+  {
+   "id": "g_rumor",
+   "title": "A false rumor spreads",
+   "text": "A false claim about you is spreading online.",
+   "choices": [
+    {
+     "t": "Fight it directly",
+     "fx": {
+      "cash": -3,
+      "appeal": 1,
+      "buzz": 2
+     },
+     "out": "You put out the fire and show some steel."
+    },
+    {
+     "t": "Ignore it",
+     "gamble": {
+      "p": 0.5,
+      "win": {
+       "fx": {},
+       "out": "It fades on its own."
+      },
+      "lose": {
+       "fx": {
+        "appeal": -5
+       },
+       "out": "It becomes what people remember about you."
+      }
+     }
+    },
+    {
+     "t": "Have surrogates debunk it",
+     "fx": {
+      "org": 1,
+      "appeal": 1
+     },
+     "out": "Allies handle it, and it does not get much attention."
+    }
+   ]
+  },
+  {
+   "id": "g_union",
+   "title": "A local leader switches sides",
+   "text": "A well-liked local official from the other party offers to speak at your rally.",
+   "choices": [
+    {
+     "t": "Feature them on stage",
+     "fx": {
+      "appeal": 5,
+      "base": -2
+     },
+     "out": "It is a powerful picture, and some in your party grumble."
+    },
+    {
+     "t": "Thank them privately",
+     "fx": {
+      "appeal": 1
+     },
+     "out": "A quiet gesture with a small effect."
+    },
+    {
+     "t": "Politely say no",
+     "fx": {
+      "base": 2
+     },
+     "out": "Your party is relieved, and you miss the moment."
+    }
+   ]
+  }
+ ],
+ "debates": [
+  {
+   "title": "The first general-election debate",
+   "text": "The first debate focuses on the economy and the cost of living. Tens of millions are watching."
+  },
+  {
+   "title": "A town hall debate",
+   "text": "This debate is a town hall, with undecided voters asking the questions."
+  },
+  {
+   "title": "The final debate",
+   "text": "It is the last debate before Election Day, and a trailing candidate will take risks."
+  }
+ ],
+ "debate_choices": [
+  {
+   "t": "Play it safe",
+   "fx": {
+    "appeal": 4,
+    "buzz": -1
+   },
+   "out": "You come across as steady, with no fireworks."
+  },
+  {
+   "t": "Go on offense",
+   "gamble": {
+    "p": 0.55,
+    "win": {
+     "fx": {
+      "buzz": 8,
+      "o_appeal": -3
+     },
+     "out": "Your sharpest lines dominate the clips."
+    },
+    "lose": {
+     "fx": {
+      "appeal": -5,
+      "buzz": 2
+     },
+     "out": "The attacks come across as desperate."
+    }
+   }
+  },
+  {
+   "t": "Speak straight to voters",
+   "gamble": {
+    "p": 0.65,
+    "win": {
+     "fx": {
+      "appeal": 5,
+      "base": 1
+     },
+     "out": "You connect and the audience warms to you."
+    },
+    "lose": {
+     "fx": {
+      "appeal": -1
+     },
+     "out": "Your delivery is flat."
+    }
+   }
+  }
+ ],
+ "surprises": [
+  {
+   "id": "s_story",
+   "title": "A story about your past",
+   "text": "Two weeks out, a news story digs up an old controversy from your past.",
+   "choices": [
+    {
+     "t": "Address it head-on in a speech",
+     "gamble": {
+      "p": 0.6,
+      "win": {
+       "fx": {
+        "appeal": 3,
+        "buzz": 2
+       },
+       "out": "The speech reframes the story."
+      },
+      "lose": {
+       "fx": {
+        "appeal": -4
+       },
+       "out": "The speech makes the story bigger."
+      }
+     }
+    },
+    {
+     "t": "Attack the source",
+     "fx": {
+      "base": 3,
+      "appeal": -3
+     },
+     "out": "Your supporters rally, and others see you as defensive."
+    },
+    {
+     "t": "Say nothing",
+     "fx": {
+      "appeal": -2,
+      "buzz": -2
+     },
+     "out": "The silence is read as guilt."
+    }
+   ]
+  },
+  {
+   "id": "s_turnout",
+   "title": "Surprising early-vote numbers",
+   "text": "Early voting data show turnout unlike anything seen before.",
+   "choices": [
+    {
+     "t": "Pour money into turnout",
+     "fx": {
+      "cash": -5,
+      "org": 6
+     },
+     "out": "Your get-out-the-vote operation hums."
+    },
+    {
+     "t": "Hold a big closing rally",
+     "fx": {
+      "buzz": 5,
+      "base": 2
+     },
+     "out": "The images drive your final push."
+    },
+    {
+     "t": "Trust your plan",
+     "fx": {
+      "org": 1
+     },
+     "out": "You hold steady."
+    }
+   ]
+  },
+  {
+   "id": "s_markets",
+   "title": "Markets tumble",
+   "text": "The stock market has a bad week and voters are anxious.",
+   "choices": [
+    {
+     "t": "Present a calming plan",
+     "fx": {
+      "appeal": 4,
+      "buzz": 1
+     },
+     "out": "You sound ready for the moment."
+    },
+    {
+     "t": "Blame your opponent",
+     "gamble": {
+      "p": 0.5,
+      "win": {
+       "fx": {
+        "base": 3,
+        "o_appeal": -2
+       },
+       "out": "The message sticks with your supporters."
+      },
+      "lose": {
+       "fx": {
+        "appeal": -3
+       },
+       "out": "It sounds like politics as usual."
+      }
+     }
+    },
+    {
+     "t": "Keep your closing message",
+     "fx": {
+      "org": 2
+     },
+     "out": "You stick to the plan."
+    }
+   ]
+  },
+  {
+   "id": "s_hack",
+   "title": "Your campaign’s emails leak",
+   "text": "Internal campaign emails are posted online, and some are embarrassing.",
+   "choices": [
+    {
+     "t": "Be transparent and apologize",
+     "fx": {
+      "appeal": 2,
+      "buzz": -2
+     },
+     "out": "Honesty limits the damage."
+    },
+    {
+     "t": "Blame hostile actors",
+     "gamble": {
+      "p": 0.45,
+      "win": {
+       "fx": {
+        "base": 3,
+        "o_buzz": -3
+       },
+       "out": "Voters sympathize."
+      },
+      "lose": {
+       "fx": {
+        "appeal": -4,
+        "buzz": -2
+       },
+       "out": "It looks like deflection."
+      }
+     }
+    },
+    {
+     "t": "Move on quietly",
+     "fx": {
+      "org": -2
+     },
+     "out": "The story drags a little, then fades."
+    }
+   ]
+  },
+  {
+   "id": "s_endorse",
+   "title": "A surprise endorsement",
+   "text": "A respected figure from your opponent’s side says they will vote for you.",
+   "choices": [
+    {
+     "t": "Make it the centerpiece of your final ad",
+     "fx": {
+      "cash": -3,
+      "appeal": 5,
+      "buzz": 3
+     },
+     "out": "It breaks through, and it is hard to ignore."
+    },
+    {
+     "t": "Accept it and stay quiet",
+     "fx": {
+      "appeal": 2
+     },
+     "out": "It helps, though less than it could."
+    },
+    {
+     "t": "Praise them at a rally",
+     "fx": {
+      "buzz": 4,
+      "base": 1
+     },
+     "out": "You get a nice moment."
+    }
+   ]
+  }
+ ],
+ "convention": [
+  {
+   "id": "pivot",
+   "title": "Your convention speech",
+   "text": "You are the nominee. The speech sets the tone for the fall. Who do you talk to?",
+   "choices": [
+    {
+     "t": "Pivot to the center",
+     "fx": {
+      "appeal": 7,
+      "base": -4
+     },
+     "out": "Swing voters lean in, while some activists wince."
+    },
+    {
+     "t": "Energize your party’s voters",
+     "fx": {
+      "base": 7,
+      "appeal": -3,
+      "buzz": 2
+     },
+     "out": "The hall is electric, and the middle is cooler."
+    },
+    {
+     "t": "Unify the party",
+     "fx": {
+      "appeal": 3,
+      "base": 3,
+      "org": 2
+     },
+     "out": "Old rivals appear on stage, and the party looks ready."
+    }
+   ]
+  }
+ ],
+ "vp": [
+  {
+   "id": "swing",
+   "label": "A popular governor from a swing state",
+   "fx": {
+    "appeal": 4,
+    "org": 3
+   },
+   "state_bonus": 3.0,
+   "out": "They bring a campaign-ready operation and credibility in their home state."
+  },
+  {
+   "id": "base",
+   "label": "A fiery champion of your party’s base",
+   "fx": {
+    "base": 8,
+    "buzz": 4,
+    "appeal": -3
+   },
+   "out": "They thrill activists and worry moderates."
+  },
+  {
+   "id": "biz",
+   "label": "A well-connected business leader",
+   "fx": {
+    "cash": 8,
+    "appeal": 3,
+    "org": -2
+   },
+   "out": "They bring money and a steady image, and little organization."
+  },
+  {
+   "id": "rival",
+   "label": "Your toughest primary rival",
+   "fx": {
+    "org": 6,
+    "base": 3,
+    "buzz": 1
+   },
+   "out": "It unites the party and brings a loyal following."
+  }
+ ],
+ "issues": [
+  "economy",
+  "healthcare",
+  "immigration",
+  "foreign-policy",
+  "education",
+  "public-safety",
+  "energy-climate",
+  "democracy",
+  "social-issues",
+  "ai-technology"
+ ],
+ "primary_rounds": [
+  {
+   "name": "The opening contests",
+   "when": "Winter",
+   "scale": 0.5,
+   "states": [
+    "IA",
+    "NH",
+    "SC",
+    "NV",
+    "MI"
+   ]
+  },
+  {
+   "name": "Super Tuesday",
+   "when": "Early March",
+   "scale": 1.4,
+   "states": [
+    "CA",
+    "TX",
+    "NC",
+    "VA",
+    "MA",
+    "MN",
+    "TN",
+    "CO",
+    "AL",
+    "AR",
+    "OK",
+    "UT",
+    "VT",
+    "ME"
+   ]
+  },
+  {
+   "name": "The March contests",
+   "when": "Mid to late March",
+   "scale": 1.0,
+   "states": [
+    "IL",
+    "OH",
+    "FL",
+    "GA",
+    "AZ",
+    "MO",
+    "WA",
+    "ID",
+    "HI",
+    "MS",
+    "LA",
+    "KS",
+    "AK"
+   ]
+  },
+  {
+   "name": "The April contests",
+   "when": "April",
+   "scale": 0.8,
+   "states": [
+    "NY",
+    "PA",
+    "WI",
+    "CT",
+    "MD",
+    "RI",
+    "DE",
+    "NE",
+    "WY",
+    "ND"
+   ]
+  },
+  {
+   "name": "The final primaries",
+   "when": "May and June",
+   "scale": 0.6,
+   "states": [
+    "IN",
+    "WV",
+    "KY",
+    "OR",
+    "NJ",
+    "NM",
+    "MT",
+    "SD",
+    "DC"
+   ]
+  }
+ ],
+ "region": {
+  "CT": "Northeast",
+  "ME": "Northeast",
+  "MA": "Northeast",
+  "NH": "Northeast",
+  "NJ": "Northeast",
+  "NY": "Northeast",
+  "PA": "Northeast",
+  "RI": "Northeast",
+  "VT": "Northeast",
+  "DE": "Northeast",
+  "MD": "Northeast",
+  "DC": "Northeast",
+  "AL": "South",
+  "AR": "South",
+  "FL": "South",
+  "GA": "South",
+  "KY": "South",
+  "LA": "South",
+  "MS": "South",
+  "NC": "South",
+  "SC": "South",
+  "TN": "South",
+  "VA": "South",
+  "WV": "South",
+  "TX": "South",
+  "OK": "South",
+  "IL": "Midwest",
+  "IN": "Midwest",
+  "IA": "Midwest",
+  "KS": "Midwest",
+  "MI": "Midwest",
+  "MN": "Midwest",
+  "MO": "Midwest",
+  "NE": "Midwest",
+  "ND": "Midwest",
+  "OH": "Midwest",
+  "SD": "Midwest",
+  "WI": "Midwest",
+  "AK": "West",
+  "AZ": "West",
+  "CA": "West",
+  "CO": "West",
+  "HI": "West",
+  "ID": "West",
+  "MT": "West",
+  "NV": "West",
+  "NM": "West",
+  "OR": "West",
+  "UT": "West",
+  "WA": "West",
+  "WY": "West"
+ },
+ "first": [
+  "Alex",
+  "Jordan",
+  "Morgan",
+  "Taylor",
+  "Casey",
+  "Riley",
+  "Quinn",
+  "Avery",
+  "Rowan",
+  "Dana",
+  "Sam",
+  "Jamie",
+  "Robin",
+  "Drew",
+  "Kendall",
+  "Elliot"
+ ],
+ "last": [
+  "Hartwell",
+  "Okafor",
+  "Delgado",
+  "Lindqvist",
+  "Marsh",
+  "Nakamura",
+  "Whitfield",
+  "Castellano",
+  "Brennan",
+  "Abara",
+  "Voss",
+  "Kowalski",
+  "Reyes",
+  "Thornton",
+  "Halvorsen",
+  "Mbeki"
+ ]
+}
