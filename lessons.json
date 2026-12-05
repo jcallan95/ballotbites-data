@@ -1,0 +1,455 @@
+[
+ {
+  "id": "president",
+  "title": "What the president can and cannot do",
+  "one": "The president runs the executive branch. Congress writes the laws and controls the money, and the courts can overrule both.",
+  "steps": [
+   {
+    "h": "Can: carry out the laws.",
+    "t": "The president leads the federal agencies and the military, and picks cabinet members, judges and ambassadors. The Senate must confirm most of them."
+   },
+   {
+    "h": "Can: sign or veto bills.",
+    "t": "A veto stops a bill unless two-thirds of both the House and Senate vote to override it."
+   },
+   {
+    "h": "Can: make deals and grant pardons.",
+    "t": "The president negotiates treaties (the Senate must approve them by a two-thirds vote) and can pardon federal crimes, but not state crimes."
+   },
+   {
+    "h": "Cannot: make laws or spend money alone.",
+    "t": "Only Congress can pass laws, set taxes and decide how federal money is spent."
+   },
+   {
+    "h": "Cannot: declare war.",
+    "t": "Congress holds that power, though the president commands the military once troops are sent."
+   },
+   {
+    "h": "Cannot: serve more than two terms.",
+    "t": "The 22nd Amendment limits a president to two elected terms."
+   }
+  ],
+  "know": "Where the limits fall is often argued in court, for example over emergency powers, tariffs and firing officials. Judges settle those disputes case by case.",
+  "sources": [
+   {
+    "name": "Constitution, Article II (the presidency)",
+    "url": "https://constitution.congress.gov/browse/article-2/"
+   },
+   {
+    "name": "The Constitution (Congress.gov annotated edition)",
+    "url": "https://constitution.congress.gov/constitution/"
+   }
+  ],
+  "link": null,
+  "words": 184,
+  "popularity": {
+   "article": "President of the United States",
+   "views_60d": 513630,
+   "read": "2026-12-05"
+  }
+ },
+ {
+  "id": "congress",
+  "title": "How Congress works",
+  "one": "Congress has two chambers, and a law needs both to agree.",
+  "steps": [
+   {
+    "h": "The House of Representatives.",
+    "t": "435 voting members, spread across the states by population. Members serve two-year terms, so every seat is up for election every two years."
+   },
+   {
+    "h": "The Senate.",
+    "t": "100 members, two per state no matter its size. Senators serve six-year terms, with about a third up for election every two years."
+   },
+   {
+    "h": "Who is in charge.",
+    "t": "The party with more seats is the majority. It picks the Speaker of the House, the Senate’s majority leader and the committee chairs, and so controls what gets voted on."
+   },
+   {
+    "h": "Committees do the heavy lifting.",
+    "t": "Small groups of members study bills, hold hearings and decide which move forward."
+   },
+   {
+    "h": "What Congress can do.",
+    "t": "Make laws, set taxes, approve spending, declare war and investigate the executive branch. Only the Senate confirms judges and cabinet members and approves treaties."
+   }
+  ],
+  "know": "To serve in the House you must be at least 25. To serve in the Senate you must be at least 30.",
+  "sources": [
+   {
+    "name": "House.gov: the legislative process",
+    "url": "https://www.house.gov/the-house-explained/the-legislative-process"
+   },
+   {
+    "name": "Senate.gov: about the Senate",
+    "url": "https://www.senate.gov/about/index.htm"
+   },
+   {
+    "name": "The Constitution (Congress.gov annotated edition)",
+    "url": "https://constitution.congress.gov/constitution/"
+   }
+  ],
+  "link": null,
+  "words": 168,
+  "popularity": {
+   "article": "United States Congress",
+   "views_60d": 333323,
+   "read": "2026-12-05"
+  }
+ },
+ {
+  "id": "court",
+  "title": "How the Supreme Court works",
+  "one": "Nine justices decide what the law and the Constitution mean in the cases that reach them, and lower courts must follow.",
+  "steps": [
+   {
+    "h": "Who is on it.",
+    "t": "The president nominates each justice and the Senate confirms with a majority vote. Justices serve for life unless they retire, resign or are impeached."
+   },
+   {
+    "h": "Which cases it takes.",
+    "t": "People ask it to review thousands of cases a year. It agrees to hear only about 60 to 70. Four of the nine justices must vote to take a case."
+   },
+   {
+    "h": "How a case is decided.",
+    "t": "Each side files written arguments, then lawyers argue in person and justices ask questions. The justices vote privately."
+   },
+   {
+    "h": "The ruling.",
+    "t": "A majority decides the outcome. One justice writes the majority opinion explaining why, and others may write dissents or separate opinions."
+   },
+   {
+    "h": "The power of review.",
+    "t": "The Court can strike down laws and government actions that conflict with the Constitution. This has been the practice since an 1803 case, Marbury v. Madison."
+   }
+  ],
+  "know": "The Court’s term starts the first Monday in October. Congress sets the number of justices, which has been nine since 1869.",
+  "sources": [
+   {
+    "name": "Supreme Court: about the Court",
+    "url": "https://www.supremecourt.gov/about/about.aspx"
+   },
+   {
+    "name": "Constitution, Article III (the courts)",
+    "url": "https://constitution.congress.gov/browse/article-3/"
+   }
+  ],
+  "link": null,
+  "words": 185,
+  "popularity": {
+   "article": "Supreme Court of the United States",
+   "views_60d": 130763,
+   "read": "2026-12-05"
+  }
+ },
+ {
+  "id": "impeachment",
+  "title": "How impeachment works",
+  "one": "Impeachment is a two-step process in Congress. The House brings charges, and the Senate holds the trial.",
+  "steps": [
+   {
+    "h": "Who and why.",
+    "t": "The president, vice president and other federal officials, including judges, can be impeached for “treason, bribery, or other high crimes and misdemeanors.”"
+   },
+   {
+    "h": "Step 1: the House.",
+    "t": "It investigates and writes charges called articles of impeachment. A simple majority vote “impeaches” the official. That is like an indictment. It does not remove anyone."
+   },
+   {
+    "h": "Step 2: the Senate.",
+    "t": "Senators act as the jury, and House members present the case. For a president, the Chief Justice presides."
+   },
+   {
+    "h": "The verdict.",
+    "t": "Conviction takes a two-thirds vote of the senators present. If convicted, the official is removed, and the Senate can also vote to bar them from future office."
+   }
+  ],
+  "know": "The House has impeached three presidents: Andrew Johnson (1868), Bill Clinton (1998) and Donald Trump (2019 and 2021). The Senate has never convicted one. Richard Nixon resigned in 1974 before the House voted.",
+  "sources": [
+   {
+    "name": "Senate.gov: impeachment",
+    "url": "https://www.senate.gov/artandhistory/history/common/briefing/Impeachment.htm"
+   },
+   {
+    "name": "Constitution, Article I, Sections 2 and 3",
+    "url": "https://constitution.congress.gov/browse/article-1/"
+   }
+  ],
+  "link": null,
+  "words": 161,
+  "popularity": {
+   "article": "Impeachment in the United States",
+   "views_60d": 92011,
+   "read": "2026-12-05"
+  }
+ },
+ {
+  "id": "orders",
+  "title": "How executive orders work",
+  "one": "An executive order is a written instruction from the president to the federal government about how to carry out the law.",
+  "steps": [
+   {
+    "h": "What they are.",
+    "t": "The president signs an order directing agencies and officials. Orders are numbered and published in the Federal Register."
+   },
+   {
+    "h": "Where the power comes from.",
+    "t": "The Constitution, or a law Congress passed that gives the president room to act."
+   },
+   {
+    "h": "What they cannot do.",
+    "t": "An order cannot create a new law, raise taxes or spend money Congress has not approved."
+   },
+   {
+    "h": "How they get challenged.",
+    "t": "Courts can strike an order down. Congress can pass a law that overrides one, though the president can veto that law."
+   },
+   {
+    "h": "How long they last.",
+    "t": "The next president can cancel any order with a new one, so they are easier to change than laws."
+   }
+  ],
+  "know": "Every president since George Washington has issued them. Presidents also use similar tools, such as memoranda and proclamations.",
+  "sources": [
+   {
+    "name": "Federal Register: executive orders",
+    "url": "https://www.federalregister.gov/presidential-documents/executive-orders"
+   },
+   {
+    "name": "Congressional Research Service: executive orders",
+    "url": "https://crsreports.congress.gov/product/pdf/R/R46738"
+   }
+  ],
+  "link": null,
+  "words": 151,
+  "popularity": {
+   "article": "Executive order",
+   "views_60d": 15264,
+   "read": "2026-12-05"
+  }
+ },
+ {
+  "id": "amendments",
+  "title": "How constitutional amendments work",
+  "one": "Changing the Constitution is deliberately hard. It takes a huge majority in Congress and in the states.",
+  "steps": [
+   {
+    "h": "Step 1: propose it.",
+    "t": "Two-thirds of both the House and Senate vote to propose an amendment. The other route, a convention called by two-thirds of the states, has never been used."
+   },
+   {
+    "h": "Step 2: ratify it.",
+    "t": "Three-fourths of the states, which is 38 of 50, must approve it. Legislatures usually vote, or the states hold special conventions."
+   },
+   {
+    "h": "Who is left out.",
+    "t": "The president has no role, and neither does the Supreme Court."
+   }
+  ],
+  "know": "There are 27 amendments. The first ten, the Bill of Rights, were ratified in 1791. The most recent, the 27th, was proposed in 1789 and ratified in 1992. Thousands of amendments have been proposed over the years, and only 27 have passed.",
+  "sources": [
+   {
+    "name": "Constitution, Article V",
+    "url": "https://constitution.congress.gov/browse/article-5/"
+   },
+   {
+    "name": "National Archives: the amendments",
+    "url": "https://www.archives.gov/founding-docs/amendments"
+   }
+  ],
+  "link": null,
+  "words": 134,
+  "popularity": {
+   "article": "Article Five of the United States Constitution",
+   "views_60d": 13464,
+   "read": "2026-12-05"
+  }
+ },
+ {
+  "id": "primaries",
+  "title": "How presidential primaries work",
+  "one": "Each party holds contests in every state to choose its nominee for the general election.",
+  "steps": [
+   {
+    "h": "Voters pick delegates.",
+    "t": "In each state, voters choose a candidate, which decides how many delegates that candidate wins. A delegate is a person pledged to support them."
+   },
+   {
+    "h": "Primaries and caucuses.",
+    "t": "A primary works like a regular election with a ballot. A caucus is a local meeting where people gather and vote in person."
+   },
+   {
+    "h": "Who can vote.",
+    "t": "Rules differ by state and party. In a closed primary only registered party members vote. In an open primary, any voter can."
+   },
+   {
+    "h": "Splitting delegates.",
+    "t": "Democrats award delegates in proportion to the vote. Republicans give states more freedom, so some are winner-take-all."
+   },
+   {
+    "h": "The convention.",
+    "t": "The parties’ conventions are in the summer. Delegates formally vote to name the nominee, who needs a majority."
+   }
+  ],
+  "know": "Contests start early in the election year and run into the summer. The nominee is usually clear well before the convention.",
+  "sources": [
+   {
+    "name": "USA.gov: elections and voting",
+    "url": "https://www.usa.gov/election"
+   },
+   {
+    "name": "Federal Election Commission",
+    "url": "https://www.fec.gov/"
+   }
+  ],
+  "link": null,
+  "words": 157,
+  "popularity": {
+   "article": "United States presidential primary",
+   "views_60d": 12729,
+   "read": "2026-12-05"
+  }
+ },
+ {
+  "id": "budget",
+  "title": "How the federal budget works",
+  "one": "The president suggests a budget, and Congress decides what to spend. The government’s year starts October 1.",
+  "steps": [
+   {
+    "h": "The proposal.",
+    "t": "The president sends Congress a budget request with priorities for spending and taxes. It is only a proposal."
+   },
+   {
+    "h": "The spending bills.",
+    "t": "Congress writes spending bills for each part of the government, called appropriations. These must pass and be signed before the year starts."
+   },
+   {
+    "h": "If they do not pass.",
+    "t": "Congress can pass a stopgap bill to keep funding at current levels. If it cannot, parts of the government shut down until a deal is reached."
+   },
+   {
+    "h": "Money that runs on autopilot.",
+    "t": "Most spending, including Social Security and Medicare, is set by existing laws and does not need a new vote each year."
+   },
+   {
+    "h": "Deficit and debt.",
+    "t": "The deficit is how much more the government spends than it collects in one year. The debt is the total borrowed over time. Congress sets a limit on that borrowing and must raise it to keep paying bills it has already approved."
+   }
+  ],
+  "know": "See where your own taxes go in Your Taxpayer Receipt.",
+  "sources": [
+   {
+    "name": "Treasury: America’s Finance Guide",
+    "url": "https://fiscaldata.treasury.gov/americas-finance-guide/"
+   },
+   {
+    "name": "Congressional Budget Office",
+    "url": "https://www.cbo.gov/about/budget-process"
+   }
+  ],
+  "link": {
+   "url": "/receipt.html",
+   "label": "Open Your Taxpayer Receipt"
+  },
+  "words": 179,
+  "popularity": {
+   "article": "United States federal budget",
+   "views_60d": 12509,
+   "read": "2026-12-05"
+  }
+ },
+ {
+  "id": "funding",
+  "title": "How political campaigns are funded",
+  "one": "Campaigns raise money from several sources, and the amounts each can give follow different rules.",
+  "steps": [
+   {
+    "h": "Individuals.",
+    "t": "People can give directly to a candidate, up to a limit for each election. Candidates can spend as much of their own money as they like."
+   },
+   {
+    "h": "PACs.",
+    "t": "A political action committee collects money from members or the public. A regular PAC can give a limited amount to a candidate."
+   },
+   {
+    "h": "Super PACs.",
+    "t": "These can raise and spend unlimited amounts, including from companies and unions, to support or oppose candidates. They cannot give directly to a campaign or coordinate with one."
+   },
+   {
+    "h": "Companies and unions.",
+    "t": "They cannot give to federal candidates directly."
+   },
+   {
+    "h": "Disclosure.",
+    "t": "Campaigns, PACs and parties report their money to the Federal Election Commission, which publishes it. Some nonprofit groups that spend on politics do not have to name their donors."
+   }
+  ],
+  "know": "There is optional public funding for presidential candidates, but the major candidates have not used it in recent elections. Each candidate page on Ballot Bites shows what that campaign reported to the FEC.",
+  "sources": [
+   {
+    "name": "FEC: contribution limits",
+    "url": "https://www.fec.gov/help-candidates-and-committees/candidate-taking-receipts/contribution-limits/"
+   },
+   {
+    "name": "FEC: data and filings",
+    "url": "https://www.fec.gov/data/"
+   }
+  ],
+  "link": null,
+  "words": 173,
+  "popularity": {
+   "article": "Campaign finance in the United States",
+   "views_60d": 7932,
+   "read": "2026-12-05"
+  }
+ },
+ {
+  "id": "bill",
+  "title": "How a bill becomes law",
+  "one": "A bill has to pass both the House and the Senate in the same form, and then the president signs it. Most bills never make it.",
+  "steps": [
+   {
+    "h": "1. Introduced.",
+    "t": "Any member of Congress can introduce a bill. Bills that raise taxes must start in the House."
+   },
+   {
+    "h": "2. Committee.",
+    "t": "A small group of members studies the bill, holds hearings and can change it. Many bills stop here."
+   },
+   {
+    "h": "3. Floor vote.",
+    "t": "The full chamber debates and votes. In the House a majority passes it. In the Senate, 60 votes are usually needed to end debate and hold the final vote."
+   },
+   {
+    "h": "4. The other chamber.",
+    "t": "The other chamber must pass the same text. If the versions differ, they work out the differences and vote again."
+   },
+   {
+    "h": "5. The president.",
+    "t": "The president can sign it into law or veto it. Congress can override a veto with a two-thirds vote in both chambers."
+   },
+   {
+    "h": "If the president does nothing.",
+    "t": "The bill becomes law after ten days, not counting Sundays, unless Congress has adjourned. Then it is a “pocket veto” and dies."
+   }
+  ],
+  "know": "Congress.gov lets you follow any bill and see every vote on it.",
+  "sources": [
+   {
+    "name": "Congress.gov: the legislative process",
+    "url": "https://www.congress.gov/legislative-process"
+   },
+   {
+    "name": "Constitution, Article I, Section 7",
+    "url": "https://constitution.congress.gov/browse/article-1/section-7/"
+   }
+  ],
+  "link": null,
+  "words": 190,
+  "popularity": {
+   "article": "Bill (law)",
+   "views_60d": 4617,
+   "read": "2026-12-05"
+  }
+ }
+]
