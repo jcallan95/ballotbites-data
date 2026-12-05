@@ -14,7 +14,8 @@ The public data behind [ballotbites.com](https://ballotbites.com). The site read
 - `vitals.json` — America's Vital Signs: inflation (CPI YoY), gas, median home price, 30-year mortgage rate, wage growth, unemployment, from FRED public series (built by scripts/build_vitals.py; refreshed daily by .github/workflows/daily.yml)
 - `vitals.json` — America's Vital Signs: inflation (CPI YoY), gas, median home price, 30-year mortgage rate, wage growth, unemployment, from FRED public series (scripts/build_vitals.py)
 - `trades.json` — House Periodic Transaction Reports (STOCK Act) from the House Clerk, stock/option/crypto trades filed in the last ~400 days (scripts/build_trades.py)
-- Both are refreshed once a day by .github/workflows/daily.yml
+- `citizenship.json` — official 2025 USCIS civics test (128 questions) with multiple-choice layer (built by the site repo's scripts/build_citizenship.py; not auto-updated)
+- vitals.json and trades.json are refreshed once a day by .github/workflows/daily.yml
 - `receipt.json` — fiscal-year federal spending by function from the Treasury Monthly Treasury Statement (built by scripts/build_receipt.py)
 - `tax_params.json` — federal tax brackets and payroll-tax figures used to estimate taxes in Your Taxpayer Receipt (update each year)
 - `lessons.json` — the Let's Learn lessons (built by scripts/build_lessons.py)
