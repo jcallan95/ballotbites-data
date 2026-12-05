@@ -1,0 +1,96 @@
+{
+ "fiscal_year": 2025,
+ "period": "October 1, 2024 to September 30, 2025",
+ "total_outlays": 7009973667049,
+ "total_receipts": 5234616386315,
+ "offsets": 178845285478,
+ "items": [
+  {
+   "id": "ss",
+   "treasury_name": "Social Security",
+   "amount": 1580685783034
+  },
+  {
+   "id": "medicare",
+   "treasury_name": "Medicare",
+   "amount": 996719243005
+  },
+  {
+   "id": "health",
+   "treasury_name": "Health",
+   "amount": 978877168640
+  },
+  {
+   "id": "interest",
+   "treasury_name": "Net Interest",
+   "amount": 970358886994
+  },
+  {
+   "id": "defense",
+   "treasury_name": "National Defense",
+   "amount": 916648676662
+  },
+  {
+   "id": "income",
+   "treasury_name": "Income Security",
+   "amount": 701583598130
+  },
+  {
+   "id": "vets",
+   "treasury_name": "Veterans Benefits and Services",
+   "amount": 377161882981
+  },
+  {
+   "id": "transport",
+   "treasury_name": "Transportation",
+   "amount": 145804369617
+  },
+  {
+   "id": "natres",
+   "treasury_name": "Natural Resources and Environment",
+   "amount": 88312257166
+  },
+  {
+   "id": "justice",
+   "treasury_name": "Administration of Justice",
+   "amount": 85180458290
+  },
+  {
+   "id": "commdev",
+   "treasury_name": "Community and Regional Development",
+   "amount": 84529870131
+  },
+  {
+   "id": "educ",
+   "treasury_name": "Education, Training, Employment, and Social Services",
+   "amount": 69194134949
+  },
+  {
+   "id": "agri",
+   "treasury_name": "Agriculture",
+   "amount": 49337681356
+  },
+  {
+   "id": "intl",
+   "treasury_name": "International Affairs",
+   "amount": 45169891180
+  },
+  {
+   "id": "science",
+   "treasury_name": "General Science, Space, and Technology",
+   "amount": 42084437536
+  },
+  {
+   "id": "gengov",
+   "treasury_name": "General Government",
+   "amount": 36278602220
+  },
+  {
+   "id": "energy",
+   "treasury_name": "Energy",
+   "amount": 20892010638
+  }
+ ],
+ "source_name": "U.S. Department of the Treasury, Monthly Treasury Statement, Table 9",
+ "source_url": "https://fiscaldata.treasury.gov/datasets/monthly-treasury-statement/summary-of-receipts-and-outlays-of-the-u-s-government"
+}
