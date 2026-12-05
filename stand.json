@@ -1,0 +1,307 @@
+{
+ "dem_source": "https://www.presidency.ucsb.edu/node/373813",
+ "rep_source": "https://www.presidency.ucsb.edu/node/373351",
+ "note": "Positions are read from the 2024 Democratic and Republican national platforms (American Presidency Project text). None means the platform takes no stated position and the question is not counted for that party. inferred means the position is drawn from the platform’s criticism of the other side rather than a direct statement.",
+ "questions": [
+  {
+   "id": "abortion",
+   "topic": "Social Issues",
+   "text": "Should abortion rights be protected by federal law, instead of being left to each state to decide?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Restore the right to choose; repeal the Hyde Amendment."
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": false,
+    "basis": "Leave the issue to a vote of the people in the states."
+   }
+  },
+  {
+   "id": "tariffs",
+   "topic": "Economy",
+   "text": "Should the U.S. put a baseline tariff on most foreign-made goods?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Criticizes \"extreme import tariffs\" as raising prices."
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Supports baseline tariffs on foreign-made goods."
+   }
+  },
+  {
+   "id": "wage",
+   "topic": "Economy",
+   "text": "Should the federal minimum wage be raised to at least $15 an hour?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Raise the federal minimum wage to at least $15 an hour."
+   },
+   "rep": {
+    "stance": null,
+    "inferred": false,
+    "basis": "No stated position."
+   }
+  },
+  {
+   "id": "taxcuts",
+   "topic": "Economy",
+   "text": "Should the 2017 tax cuts be made permanent?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Criticizes them as tax cuts for the wealthy; protects only households under $400,000 from tax increases."
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Make the 2017 Trump tax cuts permanent."
+   }
+  },
+  {
+   "id": "deport",
+   "topic": "Immigration",
+   "text": "Should the government carry out a large-scale deportation of people who are in the country illegally?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Criticizes plans for \"mass deportations\"; supports a path to citizenship for Dreamers."
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Carry out the largest deportation operation in American history."
+   }
+  },
+  {
+   "id": "guns",
+   "topic": "Public Safety",
+   "text": "Should the U.S. ban assault weapons and require background checks on all gun sales?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Ban assault weapons and high-capacity magazines; require universal background checks."
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Defends the right to keep and bear arms; does not call for these limits."
+   }
+  },
+  {
+   "id": "voterid",
+   "topic": "Democracy",
+   "text": "Should voters have to show photo ID and proof of citizenship to vote?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Says Republicans are making it harder to vote; backs the Freedom to Vote Act and John Lewis Voting Rights Act."
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Voter ID, proof of citizenship, paper ballots and same-day voting."
+   }
+  },
+  {
+   "id": "climate",
+   "topic": "Energy & Climate",
+   "text": "Should the U.S. aim for net-zero greenhouse gas emissions by 2050?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Sets a goal of net-zero emissions by 2050; rejoined the Paris Agreement."
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Calls to end the \"Green New Deal\" and expand fossil fuel production."
+   }
+  },
+  {
+   "id": "drilling",
+   "topic": "Energy & Climate",
+   "text": "Should the U.S. expand oil and natural gas drilling, including on federal land?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Calls for a \"just transition away from fossil fuels.\""
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Increase energy production; end restrictions on oil, natural gas and coal."
+   }
+  },
+  {
+   "id": "educ",
+   "topic": "Education",
+   "text": "Should the federal Department of Education be closed and its work sent back to the states?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Criticizes the plan to close it."
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Close the Department of Education and send it back to the states."
+   }
+  },
+  {
+   "id": "vouchers",
+   "topic": "Education",
+   "text": "Should tax dollars help families pay for private schools (vouchers or similar)?",
+   "dem": {
+    "stance": "n",
+    "inferred": false,
+    "basis": "Opposes private-school vouchers and similar programs."
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Families should be able to choose their child’s school."
+   }
+  },
+  {
+   "id": "loans",
+   "topic": "Education",
+   "text": "Should the federal government cancel student loan debt for millions of borrowers?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Continues loan cancellation for millions of borrowers."
+   },
+   "rep": {
+    "stance": null,
+    "inferred": false,
+    "basis": "No stated position."
+   }
+  },
+  {
+   "id": "sports",
+   "topic": "Social Issues",
+   "text": "Should girls’ and women’s school sports teams be limited to people born female?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Adds explicit Title IX protections for LGBTQI+ students."
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Keep men out of women’s sports."
+   }
+  },
+  {
+   "id": "dc",
+   "topic": "Democracy",
+   "text": "Should Washington, D.C. become the 51st state?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Supports statehood for D.C."
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Calls for greater federal control over Washington, D.C."
+   }
+  },
+  {
+   "id": "ivf",
+   "topic": "Healthcare",
+   "text": "Should the government protect access to IVF (fertility treatment)?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Protect access to IVF."
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Supports access to IVF."
+   }
+  },
+  {
+   "id": "ev",
+   "topic": "Energy & Climate",
+   "text": "Should the federal government end its push toward electric vehicles?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Promotes electric vehicles through tax credits and investment."
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Cancel the electric vehicle mandate."
+   }
+  },
+  {
+   "id": "leave",
+   "topic": "Economy",
+   "text": "Should the U.S. guarantee up to 12 weeks of paid family and medical leave?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Create a national paid leave program of up to 12 weeks."
+   },
+   "rep": {
+    "stance": null,
+    "inferred": false,
+    "basis": "No stated position."
+   }
+  },
+  {
+   "id": "corp",
+   "topic": "Economy",
+   "text": "Should the corporate tax rate go back up from 21% to 28%?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Raise the corporate rate to 28%."
+   },
+   "rep": {
+    "stance": null,
+    "inferred": false,
+    "basis": "No stated position; seeks additional tax cuts."
+   }
+  },
+  {
+   "id": "college",
+   "topic": "Education",
+   "text": "Should community college and trade school be free for every American?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Make community college and trade school free."
+   },
+   "rep": {
+    "stance": null,
+    "inferred": false,
+    "basis": "No stated position."
+   }
+  },
+  {
+   "id": "ss",
+   "topic": "Economy",
+   "text": "Should Social Security benefits and the retirement age be left unchanged?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "Opposes cuts to Social Security benefits."
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "No cuts to Social Security or Medicare, no change to the retirement age."
+   }
+  }
+ ]
+}

@@ -10,7 +10,8 @@ The public data behind [ballotbites.com](https://ballotbites.com). The site read
 | `votes/<slug>.json`, `key_votes.json` | Key roll-call votes and how each person voted |
 | `money/<slug>.json` | Campaign totals and top donors from FEC filings |
 | `quiz.json` | The votes shown in the Find your Candidate tool: title, plain-language description, issues, and which roll calls count (edit the wording here) |
-| `electoral.json` | The Electoral map: each state's electoral votes and who won it in every presidential election since 1960 (one letter per election: D, R, or O for another winner) |
+| `electoral.json
+- `stand.json` — the 20 "Where do you stand?" questions and the party-platform positions behind each` | The Electoral map: each state's electoral votes and who won it in every presidential election since 1960 (one letter per election: D, R, or O for another winner) |
 | `profiles/README.md` | The editorial rules (neutrality, sources, length) |
 
 `<slug>` is the lowercase name with hyphens, for example `jon-ossoff`.
