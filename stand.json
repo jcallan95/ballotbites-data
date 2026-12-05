@@ -6,7 +6,7 @@
   {
    "id": "abortion",
    "topic": "Social Issues",
-   "text": "Should abortion rights be protected by federal law, instead of being left to each state to decide?",
+   "text": "Should abortion be legal in every state, with the same rules everywhere?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -21,7 +21,7 @@
   {
    "id": "tariffs",
    "topic": "Economy",
-   "text": "Should the U.S. put a baseline tariff on most foreign-made goods?",
+   "text": "Should the U.S. add a tax on most products that come from other countries?",
    "dem": {
     "stance": "n",
     "inferred": true,
@@ -36,7 +36,7 @@
   {
    "id": "wage",
    "topic": "Economy",
-   "text": "Should the federal minimum wage be raised to at least $15 an hour?",
+   "text": "Should the minimum wage be at least $15 an hour across the country?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -49,24 +49,24 @@
    }
   },
   {
-   "id": "taxcuts",
+   "id": "tax",
    "topic": "Economy",
-   "text": "Should the 2017 tax cuts be made permanent?",
+   "text": "Should wealthy people and big corporations pay higher taxes?",
    "dem": {
-    "stance": "n",
-    "inferred": true,
-    "basis": "Criticizes them as tax cuts for the wealthy; protects only households under $400,000 from tax increases."
-   },
-   "rep": {
     "stance": "y",
     "inferred": false,
-    "basis": "Make the 2017 Trump tax cuts permanent."
+    "basis": "Raise the corporate rate to 28%; billionaires pay a minimum 25% income tax."
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Makes the 2017 tax cuts permanent and seeks additional tax cuts."
    }
   },
   {
    "id": "deport",
    "topic": "Immigration",
-   "text": "Should the government carry out a large-scale deportation of people who are in the country illegally?",
+   "text": "Should the government try to deport everyone who is in the U.S. illegally?",
    "dem": {
     "stance": "n",
     "inferred": true,
@@ -81,7 +81,7 @@
   {
    "id": "guns",
    "topic": "Public Safety",
-   "text": "Should the U.S. ban assault weapons and require background checks on all gun sales?",
+   "text": "Should the U.S. ban assault-style rifles?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -96,7 +96,7 @@
   {
    "id": "voterid",
    "topic": "Democracy",
-   "text": "Should voters have to show photo ID and proof of citizenship to vote?",
+   "text": "Should people have to show a photo ID and proof of citizenship to vote?",
    "dem": {
     "stance": "n",
     "inferred": true,
@@ -109,39 +109,24 @@
    }
   },
   {
-   "id": "climate",
+   "id": "fossil",
    "topic": "Energy & Climate",
-   "text": "Should the U.S. aim for net-zero greenhouse gas emissions by 2050?",
+   "text": "Should the U.S. move away from using oil, gas and coal over time?",
    "dem": {
     "stance": "y",
     "inferred": false,
-    "basis": "Sets a goal of net-zero emissions by 2050; rejoined the Paris Agreement."
-   },
-   "rep": {
-    "stance": "n",
-    "inferred": true,
-    "basis": "Calls to end the \"Green New Deal\" and expand fossil fuel production."
-   }
-  },
-  {
-   "id": "drilling",
-   "topic": "Energy & Climate",
-   "text": "Should the U.S. expand oil and natural gas drilling, including on federal land?",
-   "dem": {
-    "stance": "n",
-    "inferred": true,
     "basis": "Calls for a \"just transition away from fossil fuels.\""
    },
    "rep": {
-    "stance": "y",
-    "inferred": false,
+    "stance": "n",
+    "inferred": true,
     "basis": "Increase energy production; end restrictions on oil, natural gas and coal."
    }
   },
   {
    "id": "educ",
    "topic": "Education",
-   "text": "Should the federal Department of Education be closed and its work sent back to the states?",
+   "text": "Should the federal Department of Education be shut down?",
    "dem": {
     "stance": "n",
     "inferred": true,
@@ -156,7 +141,7 @@
   {
    "id": "vouchers",
    "topic": "Education",
-   "text": "Should tax dollars help families pay for private schools (vouchers or similar)?",
+   "text": "Should parents get government money to send their kids to private schools?",
    "dem": {
     "stance": "n",
     "inferred": false,
@@ -171,7 +156,7 @@
   {
    "id": "loans",
    "topic": "Education",
-   "text": "Should the federal government cancel student loan debt for millions of borrowers?",
+   "text": "Should the government forgive some student loan debt?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -186,7 +171,7 @@
   {
    "id": "sports",
    "topic": "Social Issues",
-   "text": "Should girls’ and women’s school sports teams be limited to people born female?",
+   "text": "Should girls’ school sports teams be only for people born female?",
    "dem": {
     "stance": "n",
     "inferred": true,
@@ -201,7 +186,7 @@
   {
    "id": "dc",
    "topic": "Democracy",
-   "text": "Should Washington, D.C. become the 51st state?",
+   "text": "Should Washington, D.C. become a state?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -231,11 +216,11 @@
   {
    "id": "ev",
    "topic": "Energy & Climate",
-   "text": "Should the federal government end its push toward electric vehicles?",
+   "text": "Should the government encourage people to buy electric cars?",
    "dem": {
     "stance": "n",
     "inferred": true,
-    "basis": "Promotes electric vehicles through tax credits and investment."
+    "basis": "Supports electric vehicles through tax credits and investment."
    },
    "rep": {
     "stance": "y",
@@ -246,7 +231,7 @@
   {
    "id": "leave",
    "topic": "Economy",
-   "text": "Should the U.S. guarantee up to 12 weeks of paid family and medical leave?",
+   "text": "Should workers get paid time off to care for a new baby or a sick family member?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -259,24 +244,39 @@
    }
   },
   {
-   "id": "corp",
-   "topic": "Economy",
-   "text": "Should the corporate tax rate go back up from 21% to 28%?",
+   "id": "dreamers",
+   "topic": "Immigration",
+   "text": "Should people brought to the U.S. illegally as children be allowed to become citizens?",
    "dem": {
     "stance": "y",
     "inferred": false,
-    "basis": "Raise the corporate rate to 28%."
+    "basis": "Supports a pathway to citizenship for Dreamers."
    },
    "rep": {
     "stance": null,
     "inferred": false,
-    "basis": "No stated position; seeks additional tax cuts."
+    "basis": "No stated position."
+   }
+  },
+  {
+   "id": "israel",
+   "topic": "Foreign Policy",
+   "text": "Should the U.S. stand with Israel in its conflict with Hamas?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"The United States strongly supports Israel in the fight against Hamas.\""
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"We will stand with Israel, and seek peace in the Middle East.\""
    }
   },
   {
    "id": "college",
    "topic": "Education",
-   "text": "Should community college and trade school be free for every American?",
+   "text": "Should community college and trade school be free?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -291,7 +291,7 @@
   {
    "id": "ss",
    "topic": "Economy",
-   "text": "Should Social Security benefits and the retirement age be left unchanged?",
+   "text": "Should Social Security benefits and the retirement age stay as they are?",
    "dem": {
     "stance": "y",
     "inferred": false,
