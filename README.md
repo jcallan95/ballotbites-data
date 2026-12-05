@@ -11,6 +11,10 @@ The public data behind [ballotbites.com](https://ballotbites.com). The site read
 | `money/<slug>.json` | Campaign totals and top donors from FEC filings |
 | `quiz.json` | The votes shown in the Find your Candidate tool: title, plain-language description, issues, and which roll calls count (edit the wording here) |
 | `electoral.json
+- `vitals.json` — America's Vital Signs: inflation (CPI YoY), gas, median home price, 30-year mortgage rate, wage growth, unemployment, from FRED public series (built by scripts/build_vitals.py; refreshed daily by .github/workflows/daily.yml)
+- `vitals.json` — America's Vital Signs: inflation (CPI YoY), gas, median home price, 30-year mortgage rate, wage growth, unemployment, from FRED public series (scripts/build_vitals.py)
+- `trades.json` — House Periodic Transaction Reports (STOCK Act) from the House Clerk, stock/option/crypto trades filed in the last ~400 days (scripts/build_trades.py)
+- Both are refreshed once a day by .github/workflows/daily.yml
 - `receipt.json` — fiscal-year federal spending by function from the Treasury Monthly Treasury Statement (built by scripts/build_receipt.py)
 - `tax_params.json` — federal tax brackets and payroll-tax figures used to estimate taxes in Your Taxpayer Receipt (update each year)
 - `lessons.json` — the Let's Learn lessons (built by scripts/build_lessons.py)

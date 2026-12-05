@@ -5,9 +5,18 @@ computed here from the published index / level. Run daily."""
 import csv, io, json, sys, urllib.request, datetime, collections
 BASE = "https://fred.stlouisfed.org/graph/fredgraph.csv?id="
 def get(sid):
-    req = urllib.request.Request(BASE + sid, headers={"User-Agent": "BallotBites-data/1.0"})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        rows = list(csv.reader(io.StringIO(r.read().decode())))[1:]
+    import time
+    last = None
+    for attempt in range(6):
+        try:
+            req = urllib.request.Request(BASE + sid, headers={"User-Agent": "Mozilla/5.0 (compatible; BallotBitesData/1.0)"})
+            with urllib.request.urlopen(req, timeout=120) as r:
+                rows = list(csv.reader(io.StringIO(r.read().decode())))[1:]
+            break
+        except Exception as e:
+            last = e; time.sleep(5 * (attempt + 1))
+    else:
+        raise last
     return [(d, float(v)) for d, v in rows if v not in (".", "")]
 def monthly(pts):
     m = collections.OrderedDict()
