@@ -1,0 +1,210 @@
+{
+ "updated": "2026-12-06T14:05:37Z",
+ "source": "ESPN",
+ "sourceUrl": "https://www.espn.com/",
+ "games": [
+  {
+   "id": "604431",
+   "sport": "Rugby",
+   "league": "French Top 14",
+   "note": "",
+   "start": "2026-12-05T15:35Z",
+   "state": "post",
+   "status": "FT",
+   "teams": [
+    {
+     "name": "Clermont Auvergne",
+     "abbr": "ASM",
+     "score": "17",
+     "winner": true,
+     "usa": false
+    },
+    {
+     "name": "Perpignan",
+     "abbr": "USA",
+     "score": "16",
+     "winner": false,
+     "usa": true
+    }
+   ],
+   "venue": "Stade Aime Giral",
+   "city": "Perpignan",
+   "tv": "",
+   "url": "https://www.espn.com/rugby/match/_/gameId/604431/league/270559"
+  },
+  {
+   "id": "401934147",
+   "sport": "Lacrosse",
+   "league": "Premier Lacrosse League",
+   "note": "",
+   "start": "2026-12-08T22:30Z",
+   "state": "pre",
+   "status": "12/8 - 5:30 PM EST",
+   "teams": [
+    {
+     "name": "CAN Canada (M)",
+     "abbr": "CAN",
+     "score": "0",
+     "winner": false,
+     "usa": false
+    },
+    {
+     "name": "USA United States (M)",
+     "abbr": "UNI",
+     "score": "0",
+     "winner": false,
+     "usa": true
+    }
+   ],
+   "venue": "",
+   "city": "",
+   "tv": "",
+   "url": ""
+  },
+  {
+   "id": "401934176",
+   "sport": "Lacrosse",
+   "league": "Premier Lacrosse League",
+   "note": "",
+   "start": "2026-12-10T00:30Z",
+   "state": "pre",
+   "status": "12/9 - 7:30 PM EST",
+   "teams": [
+    {
+     "name": "AUS Australia (W)",
+     "abbr": "AUS",
+     "score": "0",
+     "winner": false,
+     "usa": false
+    },
+    {
+     "name": "USA United States (W)",
+     "abbr": "UNI",
+     "score": "0",
+     "winner": false,
+     "usa": true
+    }
+   ],
+   "venue": "",
+   "city": "",
+   "tv": "",
+   "url": ""
+  },
+  {
+   "id": "401934151",
+   "sport": "Lacrosse",
+   "league": "Premier Lacrosse League",
+   "note": "",
+   "start": "2026-12-11T00:30Z",
+   "state": "pre",
+   "status": "12/10 - 7:30 PM EST",
+   "teams": [
+    {
+     "name": "HAU Haudenosaunee (M)",
+     "abbr": "HAU",
+     "score": "0",
+     "winner": false,
+     "usa": false
+    },
+    {
+     "name": "USA United States (M)",
+     "abbr": "UNI",
+     "score": "0",
+     "winner": false,
+     "usa": true
+    }
+   ],
+   "venue": "",
+   "city": "",
+   "tv": "",
+   "url": ""
+  },
+  {
+   "id": "401934178",
+   "sport": "Lacrosse",
+   "league": "Premier Lacrosse League",
+   "note": "",
+   "start": "2026-12-12T00:30Z",
+   "state": "pre",
+   "status": "12/11 - 7:30 PM EST",
+   "teams": [
+    {
+     "name": "CAN Canada (W)",
+     "abbr": "CAN",
+     "score": "0",
+     "winner": false,
+     "usa": false
+    },
+    {
+     "name": "USA United States (W)",
+     "abbr": "UNI",
+     "score": "0",
+     "winner": false,
+     "usa": true
+    }
+   ],
+   "venue": "",
+   "city": "",
+   "tv": "",
+   "url": ""
+  },
+  {
+   "id": "604326",
+   "sport": "Rugby",
+   "league": "European Rugby Challenge Cup",
+   "note": "",
+   "start": "2026-12-13T15:15Z",
+   "state": "pre",
+   "status": "12/13 - 10:15 AM EST",
+   "teams": [
+    {
+     "name": "Zebre",
+     "abbr": "ZEB",
+     "score": "0",
+     "winner": false,
+     "usa": false
+    },
+    {
+     "name": "Perpignan",
+     "abbr": "USA",
+     "score": "0",
+     "winner": false,
+     "usa": true
+    }
+   ],
+   "venue": "Stade Aime Giral",
+   "city": "Perpignan",
+   "tv": "",
+   "url": "https://www.espn.com/rugby/match/_/gameId/604326/league/272073"
+  },
+  {
+   "id": "401930977",
+   "sport": "Soccer",
+   "league": "International Friendly",
+   "note": "Men's International Friendly",
+   "start": "2026-12-13T20:30Z",
+   "state": "pre",
+   "status": "Scheduled",
+   "teams": [
+    {
+     "name": "Jamaica",
+     "abbr": "JAM",
+     "score": "0",
+     "winner": false,
+     "usa": false
+    },
+    {
+     "name": "United States",
+     "abbr": "USA",
+     "score": "0",
+     "winner": false,
+     "usa": true
+    }
+   ],
+   "venue": "Chase Stadium",
+   "city": "Fort Lauderdale, Florida",
+   "tv": "",
+   "url": "https://www.espn.com/soccer/match/_/gameId/401930977/jamaica-united-states"
+  }
+ ]
+}
