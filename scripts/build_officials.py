@@ -63,6 +63,30 @@ def cabinet():
     vp = re.search(r"Vice President ([A-Z][A-Za-z.]+(?: [A-Z][A-Za-z.]+)*)", re.sub(r"<[^>]+>", "\n", h))
     if vp and out and not any(c["title"] == "Vice President" for c in out): out.insert(0, {"name": vp.group(1).strip(), "title": "Vice President"})
     return out
+ROLES = {
+ "Vice President": "Presides over the Senate and casts the tie-breaking vote. Takes over as president if the president can no longer serve, and advises the president.",
+ "Secretary of State": "Leads the State Department: runs U.S. diplomacy, embassies and treaties, and advises the president on foreign policy. First in the line of Cabinet succession.",
+ "Secretary of the Treasury": "Leads the Treasury Department: manages federal finances, collects taxes through the IRS, borrows money for the government, prints currency, and enforces financial sanctions.",
+ "Secretary of War": "Leads the Department of War (formerly the Department of Defense): runs the military branches, oversees national defense, and advises the president, who is commander in chief.",
+ "Attorney General": "Leads the Justice Department: enforces federal law, runs the FBI, federal prosecutors and federal prisons, and is the president's chief legal officer.",
+ "Secretary of the Interior": "Manages federal public lands, national parks, wildlife refuges and natural resources, and oversees U.S. relations with Native American tribes.",
+ "Secretary of Agriculture": "Oversees farming policy, food safety inspection, rural development, the food stamp (SNAP) program and the national forests.",
+ "Secretary of Commerce": "Promotes U.S. business and trade. The department runs the Census, weather forecasting (NOAA), patents and trademarks, and export controls.",
+ "Secretary of Labor": "Enforces workplace laws on wages, hours and safety, runs job-training and unemployment programs, and publishes jobs and wage statistics.",
+ "Secretary of Health and Human Services": "Leads the department over Medicare and Medicaid, the FDA, the CDC and the NIH, and sets national health and public health policy.",
+ "Secretary of Housing and Urban Development": "Oversees federal housing programs, public housing, fair housing enforcement and community development.",
+ "Secretary of Transportation": "Oversees highways, aviation, railroads, public transit and shipping safety, and manages federal transportation funding.",
+ "Secretary of Energy": "Oversees national energy policy, the nuclear weapons stockpile, the national laboratories and research on energy and science.",
+ "Secretary of Education": "Administers federal education programs and student aid, enforces civil rights laws in schools, and collects education data.",
+ "Secretary of Veterans Affairs": "Runs the VA: health care, disability benefits, education benefits and national cemeteries for military veterans.",
+ "Secretary of Homeland Security": "Leads border security and immigration enforcement, the Coast Guard, the Secret Service, airport security (TSA), cybersecurity and disaster response (FEMA).",
+ "Administrator of the Environmental Protection Agency": "Leads the EPA: writes and enforces federal rules on air, water and chemical pollution and cleans up contaminated sites.",
+ "Director of the Office of Management and Budget": "Helps the president prepare the federal budget, reviews agency spending and regulations, and oversees how agencies carry out policy.",
+ "Director of National Intelligence": "Leads and coordinates the U.S. intelligence agencies and gives the president a daily intelligence briefing.",
+ "Director of the Central Intelligence Agency": "Leads the CIA: collects and analyzes foreign intelligence and conducts covert operations abroad as directed by the president.",
+ "United States Trade Representative": "Negotiates trade agreements, enforces trade rules and sets U.S. trade policy, and advises the president on tariffs and trade disputes.",
+ "Administrator of the Small Business Administration": "Leads the SBA: backs small business loans, runs counseling programs and helps small firms win federal contracts and disaster aid.",
+}
 res = {"updated": datetime.date.today().isoformat()}
 for k, f in (("congress", congress), ("governors", governors), ("cabinet", cabinet)):
     try: res[k] = f()
@@ -70,6 +94,7 @@ for k, f in (("congress", congress), ("governors", governors), ("cabinet", cabin
         print(k, "failed:", e)
         try: res[k] = json.load(open(OUT)).get(k, [])
         except Exception: res[k] = []
+for c in res.get("cabinet", []): c["role"] = ROLES.get(c["title"], "")
 res["sources"] = {"congress": "https://github.com/unitedstates/congress-legislators", "governors": "https://www.nga.org/governors/", "cabinet": "https://www.whitehouse.gov/administration/cabinet/"}
 json.dump(res, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
 print({k: len(v) for k, v in res.items() if isinstance(v, list)})
