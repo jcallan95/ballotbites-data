@@ -7,7 +7,9 @@ import json, os, re, sys, datetime, urllib.request, urllib.parse, xml.etree.Elem
 from zoneinfo import ZoneInfo
 UA = {"User-Agent": "Mozilla/5.0 (compatible; BallotBitesData/1.0)"}
 MODEL = os.environ.get("BITE_MODEL", "claude-sonnet-5-5")
-QUERIES = ["2028 presidential election", "2028 presidential campaign announcement", "2028 election poll OR primary calendar OR filing"]
+QUERIES = ["2028 Democratic presidential candidates", "2028 Republican presidential candidates", "2028 presidential run announcement OR campaign OR exploratory committee"]
+CATS = {"economy": "the economy", "healthcare": "health care", "immigration": "immigration", "foreign-policy": "foreign policy", "education": "education",
+        "public-safety": "public safety", "energy-climate": "energy and climate", "social-issues": "social issues", "ai-technology": "AI and technology", "democracy": "democracy and elections"}
 def http(u, data=None, headers=None, timeout=40):
     req = urllib.request.Request(u, data=data, headers=headers or UA)
     with urllib.request.urlopen(req, timeout=timeout) as r: return r.read()
@@ -31,37 +33,58 @@ def claude(system, user, max_tokens=1500):
     return "".join(b.get("text", "") for b in r["content"] if b["type"] == "text")
 def jparse(s):
     m = re.search(r"\{.*\}", s, re.S); return json.loads(m.group(0)) if m else None
-WRITE = """You write "Today's Bite", a 60-second daily news item about the 2028 U.S. presidential election for Ballot Bites, a strictly neutral, nonpartisan site.
+WRITE = """You write "Today's Bite", a 60-second daily news item about the people who may run for president in 2028, for Ballot Bites, a strictly neutral, nonpartisan site.
+Focus on candidates and possible candidates: what they did, announced or said, as reported. Do not write about how elections work.
 Rules:
 - Use ONLY facts stated in the numbered headlines provided. Add no outside facts, numbers, dates, quotes or background. If a headline only says something happened, say only that.
 - Attribute news to its outlet ("according to X", "X reported").
 - Neutral wording: no adjectives that praise or criticize, no framing that favors a party or candidate, no predictions, no horse-race spin. Give equal, plain treatment to every party and candidate.
 - 150 to 210 words total, 3 or 4 short paragraphs, plain 8th-grade English.
-- Pick the most significant, concrete 2028-election developments. If fewer than 2 headlines are about the 2028 election itself, or they are only opinion or speculation, return {"skip": true}.
+- Pick the most significant, concrete developments about named candidates. Give candidates of different parties equal, plain treatment. If fewer than 2 headlines are about named 2028 candidates, or they are only opinion or speculation, return {"skip": true}.
 Return JSON only: {"title": "...", "body": ["paragraph", ...], "used": [numbers of the headlines you relied on]}"""
 CHECK = """You are a strict neutrality and accuracy checker. Given numbered headlines and a draft article, answer whether EVERY factual claim in the draft is stated in the headlines, and whether the wording is free of partisan slant, loaded words, speculation or predictions.
 Return JSON only: {"ok": true|false, "issues": "short reason"}"""
+def spotlight(today):
+    """Daily candidate profile built only from the site's own sourced data. Rotates through every profiled candidate."""
+    base = "." if os.path.exists("people.json") else "data"
+    people = json.load(open(base + "/people.json"))
+    slugs = sorted(f[:-5] for f in os.listdir(base + "/profiles") if f.endswith(".json") and not f.startswith("_") and f[:-5] in people)
+    day = datetime.date.fromisoformat(today).toordinal()
+    slug = slugs[day % len(slugs)]; pr = json.load(open("%s/profiles/%s.json" % (base, slug)))["categories"]; who = people[slug]
+    cats = sorted(c for c, v in pr.items() if v.get("summary") and c in CATS)
+    pick = [cats[(day // len(slugs) * 2 + i) % len(cats)] for i in range(2)] if len(cats) > 1 else cats[:1]
+    body = [who["bite"]]; sources = []
+    for c in dict.fromkeys(pick):
+        body.append("On %s: %s" % (CATS[c], pr[c]["summary"]))
+        for k in ("votes", "policy", "statements", "position"):
+            if pr[c].get(k) and pr[c][k][0].get("source", {}).get("url"):
+                sr = pr[c][k][0]["source"]; sources.append({"name": "%s: %s" % (sr.get("publisher", ""), sr.get("title", "")[:80]), "url": sr["url"]}); break
+    return {"date": today, "title": "Candidate spotlight: " + who["name"], "body": body, "sources": sources}
+def publish(fn, cur, art):
+    arch = [a for a in cur.get("archive", []) if a["date"] != art["date"]]
+    out = {"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "latest": art, "archive": ([art] + arch)[:30]}
+    json.dump(out, open(fn, "w"), indent=1); print("published", art["title"])
 def main(fn):
     et = datetime.datetime.now(ZoneInfo("America/New_York")); today = et.strftime("%Y-%m-%d")
     cur = json.load(open(fn)) if os.path.exists(fn) else {"archive": []}
     if not os.environ.get("FORCE"):
         if et.hour < 3: print("before 3 AM ET, waiting"); return
         if (cur.get("latest") or {}).get("date") == today: print("already published"); return
-    if not os.environ.get("ANTHROPIC_API_KEY"): print("no ANTHROPIC_API_KEY set; keeping the previous Bite"); return
+    news = news_bite(today) if os.environ.get("ANTHROPIC_API_KEY") else None
+    if not news: print("no news Bite today; using the candidate spotlight")
+    publish(fn, cur, news or spotlight(today))
+def news_bite(today):
     hl = headlines(); print("headlines", len(hl))
-    if len(hl) < 3: print("not enough headlines"); return
+    if len(hl) < 3: print("not enough headlines"); return None
     block = "\n".join("%d. %s (%s)" % (i + 1, h["title"], h["outlet"]) for i, h in enumerate(hl))
     d = jparse(claude(WRITE, "Today is %s.\nHeadlines:\n%s" % (today, block)))
-    if not d or d.get("skip"): print("model skipped:", d); return
+    if not d or d.get("skip"): print("model skipped:", d); return None
     words = sum(len(p.split()) for p in d["body"])
-    if not (120 <= words <= 240) or not d.get("title"): print("bad length", words); return
+    if not (120 <= words <= 240) or not d.get("title"): print("bad length", words); return None
     chk = jparse(claude(CHECK, "Headlines:\n%s\n\nDraft title: %s\nDraft:\n%s" % (block, d["title"], "\n".join(d["body"])), 400))
-    if not chk or not chk.get("ok"): print("check failed:", chk); return
+    if not chk or not chk.get("ok"): print("check failed:", chk); return None
     used = [i for i in d.get("used", []) if isinstance(i, int) and 1 <= i <= len(hl)] or []
-    if not used: print("no sources cited"); return
-    art = {"date": today, "title": d["title"].strip(), "body": [p.strip() for p in d["body"]],
-           "sources": [{"name": "%s: %s" % (hl[i - 1]["outlet"], hl[i - 1]["title"][:90]), "url": hl[i - 1]["url"]} for i in used[:6]]}
-    arch = [a for a in cur.get("archive", []) if a["date"] != today]
-    out = {"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "latest": art, "archive": ([art] + arch)[:30]}
-    json.dump(out, open(fn, "w"), indent=1); print("published", art["title"], words, "words")
+    if not used: print("no sources cited"); return None
+    return {"date": today, "title": d["title"].strip(), "body": [p.strip() for p in d["body"]],
+            "sources": [{"name": "%s: %s" % (hl[i - 1]["outlet"], hl[i - 1]["title"][:90]), "url": hl[i - 1]["url"]} for i in used[:6]]}
 if __name__ == "__main__": main(sys.argv[1] if len(sys.argv) > 1 else "data/bites.json")

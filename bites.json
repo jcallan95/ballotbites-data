@@ -1,51 +1,41 @@
 {
- "updated": "2026-12-06T00:00:00Z",
+ "updated": "2026-12-06T14:36:38Z",
  "latest": {
   "date": "2026-12-06",
-  "title": "How the 2028 presidential election will work",
+  "title": "Candidate spotlight: J.D. Vance",
   "body": [
-   "The next presidential election is on Tuesday, Nov. 7, 2028. Voters in each state do not vote directly for the president. They choose a group of electors who cast the votes that decide the winner.",
-   "There are 538 electors in all, and a candidate needs at least 270 to win. Each state gets as many electors as it has members of Congress, and Washington, D.C. gets three.",
-   "After Election Day, electors meet in their states to cast their votes. For 2028 that meeting falls on Monday, Dec. 18, the first Monday after the second Wednesday of December. Congress then counts the votes, and the new president takes office on Jan. 20, 2029.",
-   "The 22nd Amendment says no one can be elected president more than twice, so the 2028 race will have no incumbent president on the ballot."
+   "J.D. Vance is the 50th Vice President of the United States and a Republican from Ohio. He grew up in Middletown, Ohio, served in the Marine Corps from 2003 to 2007, and earned degrees from Ohio State University and Yale Law School. He became widely known for his 2016 memoir Hillbilly Elegy, worked in venture capital, and served as a U.S. senator from Ohio from 2023 to 2025.",
+   "On the economy: Introduced bills on university endowment taxes, bank deposit insurance and electric vehicle tax credits. Voted Nay on the 2023 debt ceiling bill. As Vice President, broke the Senate tie on H.R. 1 in 2025.",
+   "On education: Introduced five higher-education bills, including a special inspector general for admissions discrimination, foreign gift disclosure, and ending federal funds over campus disorder. None became law."
   ],
   "sources": [
    {
-    "name": "National Archives: About the Electoral College",
-    "url": "https://www.archives.gov/electoral-college/about"
+    "name": "U.S. Senate: Roll Call Vote 146, H.R. 3746",
+    "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00146.htm"
    },
    {
-    "name": "National Archives: Key dates",
-    "url": "https://www.archives.gov/electoral-college/key-dates"
-   },
-   {
-    "name": "Constitution Annotated: 22nd Amendment",
-    "url": "https://constitution.congress.gov/constitution/amendment-22/"
+    "name": "Congress.gov (Library of Congress): S. 4333: Domenic and Ed\u2019s Law",
+    "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4333"
    }
   ]
  },
  "archive": [
   {
    "date": "2026-12-06",
-   "title": "How the 2028 presidential election will work",
+   "title": "Candidate spotlight: J.D. Vance",
    "body": [
-    "The next presidential election is on Tuesday, Nov. 7, 2028. Voters in each state do not vote directly for the president. They choose a group of electors who cast the votes that decide the winner.",
-    "There are 538 electors in all, and a candidate needs at least 270 to win. Each state gets as many electors as it has members of Congress, and Washington, D.C. gets three.",
-    "After Election Day, electors meet in their states to cast their votes. For 2028 that meeting falls on Monday, Dec. 18, the first Monday after the second Wednesday of December. Congress then counts the votes, and the new president takes office on Jan. 20, 2029.",
-    "The 22nd Amendment says no one can be elected president more than twice, so the 2028 race will have no incumbent president on the ballot."
+    "J.D. Vance is the 50th Vice President of the United States and a Republican from Ohio. He grew up in Middletown, Ohio, served in the Marine Corps from 2003 to 2007, and earned degrees from Ohio State University and Yale Law School. He became widely known for his 2016 memoir Hillbilly Elegy, worked in venture capital, and served as a U.S. senator from Ohio from 2023 to 2025.",
+    "On the economy: Introduced bills on university endowment taxes, bank deposit insurance and electric vehicle tax credits. Voted Nay on the 2023 debt ceiling bill. As Vice President, broke the Senate tie on H.R. 1 in 2025.",
+    "On education: Introduced five higher-education bills, including a special inspector general for admissions discrimination, foreign gift disclosure, and ending federal funds over campus disorder. None became law."
    ],
    "sources": [
     {
-     "name": "National Archives: About the Electoral College",
-     "url": "https://www.archives.gov/electoral-college/about"
+     "name": "U.S. Senate: Roll Call Vote 146, H.R. 3746",
+     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1181/vote_118_1_00146.htm"
     },
     {
-     "name": "National Archives: Key dates",
-     "url": "https://www.archives.gov/electoral-college/key-dates"
-    },
-    {
-     "name": "Constitution Annotated: 22nd Amendment",
-     "url": "https://constitution.congress.gov/constitution/amendment-22/"
+     "name": "Congress.gov (Library of Congress): S. 4333: Domenic and Ed\u2019s Law",
+     "url": "https://www.congress.gov/bill/118th-congress/senate-bill/4333"
     }
    ]
   }
