@@ -3,7 +3,11 @@ on:
   schedule:
     - cron: "5 7 * * *"   # 3:05 AM Eastern during daylight time
     - cron: "5 8 * * *"   # 3:05 AM Eastern during standard time (the script skips if too early or already done)
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Write a new Bite even if today's is already published"
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -18,6 +22,7 @@ jobs:
       - name: Write today's Bite
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FORCE: ${{ github.event.inputs.force }}
         run: python3 scripts/build_bite.py bites.json
       - name: Commit if changed
         run: |
