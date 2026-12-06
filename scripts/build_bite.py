@@ -32,7 +32,15 @@ def claude(system, user, max_tokens=1500):
     r = json.loads(http("https://api.anthropic.com/v1/messages", body, {"content-type": "application/json", "x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01"}, 120))
     return "".join(b.get("text", "") for b in r["content"] if b["type"] == "text")
 def jparse(s):
-    m = re.search(r"\{.*\}", s, re.S); return json.loads(m.group(0)) if m else None
+    m = re.search(r"\{.*\}", s, re.S)
+    try: return json.loads(m.group(0)) if m else None
+    except Exception: return None
+def ask(system, user, max_tokens=1500):
+    for _ in range(2):
+        raw = claude(system, user, max_tokens); d = jparse(raw)
+        if d is not None: return d
+        print("unparseable reply:", raw[:400].replace("\n", " "))
+    return None
 WRITE = """You write "Today's Bite", a 60-second daily news item about the people who may run for president in 2028, for Ballot Bites, a strictly neutral, nonpartisan site.
 Focus on candidates and possible candidates: what they did, announced or said, as reported. Do not write about how elections work.
 Rules:
@@ -79,11 +87,11 @@ def news_bite(today):
     hl = headlines(); print("headlines", len(hl))
     if len(hl) < 3: print("not enough headlines"); return None
     block = "\n".join("%d. %s (%s)" % (i + 1, h["title"], h["outlet"]) for i, h in enumerate(hl))
-    d = jparse(claude(WRITE, "Today is %s.\nHeadlines:\n%s" % (today, block)))
+    d = ask(WRITE, "Today is %s.\nHeadlines:\n%s" % (today, block))
     if not d or d.get("skip"): print("model skipped:", d); return None
     words = sum(len(p.split()) for p in d["body"])
     if not (120 <= words <= 240) or not d.get("title"): print("bad length", words); return None
-    chk = jparse(claude(CHECK, "Headlines:\n%s\n\nDraft title: %s\nDraft:\n%s" % (block, d["title"], "\n".join(d["body"])), 400))
+    chk = ask(CHECK, "Headlines:\n%s\n\nDraft title: %s\nDraft:\n%s" % (block, d["title"], "\n".join(d["body"])), 400)
     if not chk or not chk.get("ok"): print("check failed:", chk); return None
     used = [i for i in d.get("used", []) if isinstance(i, int) and 1 <= i <= len(hl)] or []
     if not used: print("no sources cited"); return None
