@@ -39,3 +39,5 @@ If the JSON is malformed, the site falls back to the copy bundled with the last 
 
 ## What is not here
 Photos live in the website repository (`images/people`), so changing a photo needs a site deployment.
+
+- `careers.json`: Explore Careers content (jobs, military, service academies, ROTC, run for office).
