@@ -16,6 +16,9 @@ jobs:
       - name: Rebuild Congress on Wall Street (House)
         continue-on-error: true
         run: python3 scripts/build_trades.py trades.json
+      - name: Rebuild current officials (Congress, governors, Cabinet)
+        continue-on-error: true
+        run: pip install -q pyyaml && python3 scripts/build_officials.py officials.json
       - name: Rebuild America's Vital Signs
         continue-on-error: true
         run: python3 scripts/build_vitals.py vitals.json
