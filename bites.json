@@ -1,0 +1,53 @@
+{
+ "updated": "2026-12-06T00:00:00Z",
+ "latest": {
+  "date": "2026-12-06",
+  "title": "How the 2028 presidential election will work",
+  "body": [
+   "The next presidential election is on Tuesday, Nov. 7, 2028. Voters in each state do not vote directly for the president. They choose a group of electors who cast the votes that decide the winner.",
+   "There are 538 electors in all, and a candidate needs at least 270 to win. Each state gets as many electors as it has members of Congress, and Washington, D.C. gets three.",
+   "After Election Day, electors meet in their states to cast their votes. For 2028 that meeting falls on Monday, Dec. 18, the first Monday after the second Wednesday of December. Congress then counts the votes, and the new president takes office on Jan. 20, 2029.",
+   "The 22nd Amendment says no one can be elected president more than twice, so the 2028 race will have no incumbent president on the ballot."
+  ],
+  "sources": [
+   {
+    "name": "National Archives: About the Electoral College",
+    "url": "https://www.archives.gov/electoral-college/about"
+   },
+   {
+    "name": "National Archives: Key dates",
+    "url": "https://www.archives.gov/electoral-college/key-dates"
+   },
+   {
+    "name": "Constitution Annotated: 22nd Amendment",
+    "url": "https://constitution.congress.gov/constitution/amendment-22/"
+   }
+  ]
+ },
+ "archive": [
+  {
+   "date": "2026-12-06",
+   "title": "How the 2028 presidential election will work",
+   "body": [
+    "The next presidential election is on Tuesday, Nov. 7, 2028. Voters in each state do not vote directly for the president. They choose a group of electors who cast the votes that decide the winner.",
+    "There are 538 electors in all, and a candidate needs at least 270 to win. Each state gets as many electors as it has members of Congress, and Washington, D.C. gets three.",
+    "After Election Day, electors meet in their states to cast their votes. For 2028 that meeting falls on Monday, Dec. 18, the first Monday after the second Wednesday of December. Congress then counts the votes, and the new president takes office on Jan. 20, 2029.",
+    "The 22nd Amendment says no one can be elected president more than twice, so the 2028 race will have no incumbent president on the ballot."
+   ],
+   "sources": [
+    {
+     "name": "National Archives: About the Electoral College",
+     "url": "https://www.archives.gov/electoral-college/about"
+    },
+    {
+     "name": "National Archives: Key dates",
+     "url": "https://www.archives.gov/electoral-college/key-dates"
+    },
+    {
+     "name": "Constitution Annotated: 22nd Amendment",
+     "url": "https://constitution.congress.gov/constitution/amendment-22/"
+    }
+   ]
+  }
+ ]
+}

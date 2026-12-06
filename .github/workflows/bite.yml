@@ -1,0 +1,27 @@
+name: Today's Bite
+on:
+  schedule:
+    - cron: "5 7 * * *"   # 3:05 AM Eastern during daylight time
+    - cron: "5 8 * * *"   # 3:05 AM Eastern during standard time (the script skips if too early or already done)
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: bite
+  cancel-in-progress: false
+jobs:
+  bite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write today's Bite
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 scripts/build_bite.py bites.json
+      - name: Commit if changed
+        run: |
+          git config user.name "ballotbites-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Today's Bite" && git pull --rebase -q && git push)
