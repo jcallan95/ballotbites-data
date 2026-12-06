@@ -36,7 +36,7 @@ def leagues():
     return out
 def usa_team(c):
     t = c.get("team") or {}
-    return bool(USA.match(t.get("displayName", "") or "")) or (t.get("abbreviation") == "USA")
+    return bool(USA.match(t.get("displayName", "") or ""))
 def main(outfn):
     today = datetime.datetime.now(datetime.timezone.utc).date()
     days = [(today + datetime.timedelta(days=n)).strftime("%Y%m%d") for n in range(-2, 10)]
