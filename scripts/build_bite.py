@@ -39,6 +39,8 @@ Rules:
 - Use ONLY facts stated in the numbered headlines provided. Add no outside facts, numbers, dates, quotes or background. If a headline only says something happened, say only that.
 - Attribute news to its outlet ("according to X", "X reported").
 - Neutral wording: no adjectives that praise or criticize, no framing that favors a party or candidate, no predictions, no horse-race spin. Give equal, plain treatment to every party and candidate.
+- Do not repeat loaded or emotional verbs from headlines (dodges, slams, sidesteps, blasts, rips). Use plain verbs (said, declined to say, announced, visited). Put any quoted phrase in quotation marks and attribute it.
+- Title: a plain description of the news, 12 words or fewer, without the words "Today's Bite". Do not end with a sentence about the sources or about this item.
 - 150 to 210 words total, 3 or 4 short paragraphs, plain 8th-grade English.
 - Pick the most significant, concrete developments about named candidates. Give candidates of different parties equal, plain treatment. If fewer than 2 headlines are about named 2028 candidates, or they are only opinion or speculation, return {"skip": true}.
 Return JSON only: {"title": "...", "body": ["paragraph", ...], "used": [numbers of the headlines you relied on]}"""
@@ -85,6 +87,6 @@ def news_bite(today):
     if not chk or not chk.get("ok"): print("check failed:", chk); return None
     used = [i for i in d.get("used", []) if isinstance(i, int) and 1 <= i <= len(hl)] or []
     if not used: print("no sources cited"); return None
-    return {"date": today, "title": d["title"].strip(), "body": [p.strip() for p in d["body"]],
+    return {"date": today, "title": re.sub(r"^\s*today.s bite\s*[:\-\u2013]\s*", "", d["title"], flags=re.I).strip(), "body": [p.strip() for p in d["body"]],
             "sources": [{"name": "%s: %s" % (hl[i - 1]["outlet"], hl[i - 1]["title"][:90]), "url": hl[i - 1]["url"]} for i in used[:6]]}
 if __name__ == "__main__": main(sys.argv[1] if len(sys.argv) > 1 else "data/bites.json")
