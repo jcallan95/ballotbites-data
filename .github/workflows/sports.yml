@@ -1,0 +1,24 @@
+name: USA sports refresh
+on:
+  schedule:
+    - cron: "7 */3 * * *"   # every 3 hours
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: sports
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build USA sports games
+        run: python3 scripts/build_sports.py sports.json
+      - name: Commit if changed
+        run: |
+          git config user.name "ballotbites-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Sports refresh" && git pull --rebase -q && git push)
