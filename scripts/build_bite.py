@@ -27,15 +27,17 @@ def headlines():
             if not title or k in seen: continue
             seen.add(k); out.append({"title": title, "outlet": src or "News", "url": link})
     return out[:30]
-def claude(system, user, max_tokens=1500):
+def claude(system, user, max_tokens=4000):
     body = json.dumps({"model": MODEL, "max_tokens": max_tokens, "system": system, "messages": [{"role": "user", "content": user}]}).encode()
     r = json.loads(http("https://api.anthropic.com/v1/messages", body, {"content-type": "application/json", "x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01"}, 120))
-    return "".join(b.get("text", "") for b in r["content"] if b["type"] == "text")
+    txt = "".join(b.get("text", "") for b in r["content"] if b["type"] == "text")
+    if not txt: print("empty reply: stop_reason=%s types=%s usage=%s" % (r.get("stop_reason"), [b["type"] for b in r["content"]], r.get("usage")))
+    return txt
 def jparse(s):
     m = re.search(r"\{.*\}", s, re.S)
     try: return json.loads(m.group(0)) if m else None
     except Exception: return None
-def ask(system, user, max_tokens=1500):
+def ask(system, user, max_tokens=4000):
     for _ in range(2):
         raw = claude(system, user, max_tokens); d = jparse(raw)
         if d is not None: return d
@@ -91,7 +93,7 @@ def news_bite(today):
     if not d or d.get("skip"): print("model skipped:", d); return None
     words = sum(len(p.split()) for p in d["body"])
     if not (120 <= words <= 240) or not d.get("title"): print("bad length", words); return None
-    chk = ask(CHECK, "Headlines:\n%s\n\nDraft title: %s\nDraft:\n%s" % (block, d["title"], "\n".join(d["body"])), 400)
+    chk = ask(CHECK, "Headlines:\n%s\n\nDraft title: %s\nDraft:\n%s" % (block, d["title"], "\n".join(d["body"])), 2000)
     if not chk or not chk.get("ok"): print("check failed:", chk); return None
     used = [i for i in d.get("used", []) if isinstance(i, int) and 1 <= i <= len(hl)] or []
     if not used: print("no sources cited"); return None
