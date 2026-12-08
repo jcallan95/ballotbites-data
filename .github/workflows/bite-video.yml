@@ -2,7 +2,7 @@ name: Bite video (pilot)
 on:
   workflow_dispatch: {}
 permissions:
-  contents: read
+  contents: write
 jobs:
   video:
     runs-on: ubuntu-latest
@@ -19,8 +19,9 @@ jobs:
         env:
           PIPER_DIR: voice
         run: python3 scripts/make_bite_video.py bites.json bite.mp4
-      - uses: actions/upload-artifact@v4
-        with:
-          name: today-bite-video
-          path: bite.mp4
-          retention-days: 7
+      - name: Publish preview to the video-preview branch (overwritten each run)
+        run: |
+          mkdir /tmp/pv && cp bite.mp4 /tmp/pv/ && cd /tmp/pv
+          git init -q -b video-preview && git config user.name ballotbites-bot && git config user.email actions@users.noreply.github.com
+          git add bite.mp4 && git commit -qm "Bite video preview"
+          git push -f -q "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" video-preview
