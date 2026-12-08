@@ -1,75 +1,41 @@
 {
- "updated": "2026-12-08T08:27:30Z",
+ "updated": "2026-12-08T21:12:33Z",
  "latest": {
   "date": "2026-12-08",
-  "title": "Beshear and Pritzker Disagree Publicly as 2028 Democratic Field Takes Shape",
+  "title": "Candidate spotlight: Josh Shapiro",
   "body": [
-   "The New York Times reported that Andy Beshear and JB Pritzker are in a feud as 2028 presidential fights begin. The Washington Examiner reported that Beshear said \"it's fairly easy\" to combat President Trump from a blue state, in a remark about Pritzker. The New York Times also reported on Beshear's comments about the 2028 presidential race. Beshear is the governor of Kentucky.",
-   "NBC News reported that Democratic governors at what it called a \"2028 dress rehearsal\" agreed that one of them should be president. NBC News also reported that Democratic presidential contenders are studying artificial intelligence as the issue takes center stage.",
-   "The American Bazaar reported that some Democrats called Ro Khanna \"thirsty\" as his 2028 presidential ambitions draw scrutiny. Axios also reported on Khanna's 2028 ambitions. The Washington Post reported that Jon Ossoff, whether or not he runs in 2028, has advice for Democrats.",
-   "Separately, PBS and Bloomberg reported that Senate Democratic leader Chuck Schumer said he will not seek reelection in 2028."
+   "Josh Shapiro is a Democrat and has been the 48th governor of Pennsylvania since 2023. Born in Kansas City, Missouri, and raised in Montgomery County, Pennsylvania, he studied at the University of Rochester and Georgetown Law. He served in the Pennsylvania House from 2005 to 2012, on the Montgomery County Board of Commissioners from 2012 to 2017, and as the state\u2019s attorney general from 2017 to 2023.",
+   "On public safety: Highlights investments in community-based violence prevention and has given a major address on political violence.",
+   "On social issues: Opposed Pennsylvania\u2019s ban on Medicaid coverage for abortion and joined a multistate brief defending access to mifepristone."
   ],
   "sources": [
    {
-    "name": "The New York Times: Beshear and Pritzker Ignite a Feud, as 2028 Presidential Fights Begin",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSmc0ZVJ3UXNPVDZIdEFtRTJyemdwSU53TEIyZjdjQkpxYVNDOU1ZaDNPX0xJZXRldXUzSlFHQnk3OXB3eF8wT2NwSlU5RnVSUWp2YVpKaEVXMGUtRFlDQm45blRKaUk3T3pmaTBpdHVkVGdYSG5hdG9aLWNVN1BieXdXX2FYRE45Ykp6ZlZwU1UyZ0hMQjdHSlE1SVZFdlFaQUZrTHBETWJIMlE?oc=5"
+    "name": "Office of Gov. Josh Shapiro: In Philadelphia, Gov Shapiro Highlights Investments in Violence Intervention",
+    "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/in-philadelphia--gov-shapiro-highlights-investments-in-violence-"
    },
    {
-    "name": "Washington Examiner: Beshear says \u2018it\u2019s fairly easy\u2019 to combat Trump from a blue state in shot at Pritzker",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaFR2dmVhYUZIOHY3M2FIcHZrUWFpajlpc1ZhVk5wTnhGRnlkS2wteExyR3oxeGtiOUZvdFNscUdLQXVoWFk4MmZ5WkMyMFZ5Uk4tUDlYSzVHdHhxZHZwRFpja3NJRDdfMG9lcTNPc0thMUpEZ0dEc1FYT2NDbDUweFozMksxSXAzRmFjUTVMZzNENmJqZWxiSnZucGo0MFoxa2JYSnJWZV84UGFLMEczSU9xa2hFZWNiLWNzbFBNQ1JDQkNraWhiYkpZSGI4cEU?oc=5"
-   },
-   {
-    "name": "The New York Times: Gov. Andy Beshear of Kentucky Sounds Off on 2028 Presidential Race",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTmZleUZOT2RETm5Uc1FqVW9sUm5GQkg3aGZ6MnV4aUZpN0o2TjJ3UnZJeDdmbW5aLWsycWZUQ3dORFJDS0Y1WFphQnRHZHY5bzh0eThYcFBLbXBNWWM5Q3JjaUI2NlZFd0p1Z0NDcEEyVkhqX3VIb2JzSjBlSjhUS0VId09LM3JYbVE4?oc=5"
-   },
-   {
-    "name": "NBC News: At 2028 dress rehearsal, Democratic governors unite on this point: One of them should be p",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVUtSaWtHTl92dlh1eVFfTndaQmc3aXRoQTZ2Um5aWTFONkk1R1M2NThtemozTHZyS0ZqVlFiYUozNnFiQkdDTjg2aUNET0Q1TW9HTEgxcVpKc1hSS19iblRwLVdlaHRiVVp2NFNKRk1meXRiZWt0dW5pbzJMLXFaVGJrOWhYSVRHRDNDZ1Fya1RJc1I5TnBKS3JoWmp4VlMxM0VYb1ZJSjdQeDJ4MDNFQXNzOVFfa0IwVGJiV2FIbWRmVXc?oc=5"
-   },
-   {
-    "name": "NBC News: Democratic presidential contenders study up on AI as the issue takes center stage ahead of",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdjlzVmk2dDFKOGNYOHZrV0tZR0ZYTzBobHBZSmprSENaTy13d19uLXIzSWo2X2pmekdjU2tCd2JxSzlndmJucXY1eWRvMGlNSi1ZTzBiT0xOR3pRNkNhaFNxb19BQUJ2OGR5V3Myd1VId1lTQzh4SWdqd3hiYVp3V3ozYzg3eHFyRXg5U3I0OERBNXJsbTJrclVSZXVRdFVya2c?oc=5"
-   },
-   {
-    "name": "The American Bazaar: Ro Khanna branded \u2018thirsty\u2019 by Democrats as 2028 presidential ambitions draw scrutiny",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjhwV0ZKamR4R0MyX1Vvb1JJaU9Ga0RkTFNIQlNoZDVHeHJIUUpUa0IwRHROY1RnYjdQNWRiVGVRTUVFWmF2cktzWklfQlNnTHBlQ3BhQVlFbGd2dHFGTElKSkd5NktMcVRMOS1UYTNIR0FKNFBIbkZPOTgwaGJYR3NhVzNVQVV0UVU2ZG1LNmtxWFJDcjhMTW9mbkI5aWJ2RlJrdGZnUnZWcGJ6RmJYeGx6OW1HaEM5UHZKS0pLQ015cjNJV3BB?oc=5"
+    "name": "Office of Gov. Josh Shapiro: Gov Shapiro Statement on Court Ruling Striking Medicaid Abortion Ban",
+    "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov-shapiro-statement-on-court-ruling-striking-medicaid-abortion"
    }
   ]
  },
  "archive": [
   {
    "date": "2026-12-08",
-   "title": "Beshear and Pritzker Disagree Publicly as 2028 Democratic Field Takes Shape",
+   "title": "Candidate spotlight: Josh Shapiro",
    "body": [
-    "The New York Times reported that Andy Beshear and JB Pritzker are in a feud as 2028 presidential fights begin. The Washington Examiner reported that Beshear said \"it's fairly easy\" to combat President Trump from a blue state, in a remark about Pritzker. The New York Times also reported on Beshear's comments about the 2028 presidential race. Beshear is the governor of Kentucky.",
-    "NBC News reported that Democratic governors at what it called a \"2028 dress rehearsal\" agreed that one of them should be president. NBC News also reported that Democratic presidential contenders are studying artificial intelligence as the issue takes center stage.",
-    "The American Bazaar reported that some Democrats called Ro Khanna \"thirsty\" as his 2028 presidential ambitions draw scrutiny. Axios also reported on Khanna's 2028 ambitions. The Washington Post reported that Jon Ossoff, whether or not he runs in 2028, has advice for Democrats.",
-    "Separately, PBS and Bloomberg reported that Senate Democratic leader Chuck Schumer said he will not seek reelection in 2028."
+    "Josh Shapiro is a Democrat and has been the 48th governor of Pennsylvania since 2023. Born in Kansas City, Missouri, and raised in Montgomery County, Pennsylvania, he studied at the University of Rochester and Georgetown Law. He served in the Pennsylvania House from 2005 to 2012, on the Montgomery County Board of Commissioners from 2012 to 2017, and as the state\u2019s attorney general from 2017 to 2023.",
+    "On public safety: Highlights investments in community-based violence prevention and has given a major address on political violence.",
+    "On social issues: Opposed Pennsylvania\u2019s ban on Medicaid coverage for abortion and joined a multistate brief defending access to mifepristone."
    ],
    "sources": [
     {
-     "name": "The New York Times: Beshear and Pritzker Ignite a Feud, as 2028 Presidential Fights Begin",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSmc0ZVJ3UXNPVDZIdEFtRTJyemdwSU53TEIyZjdjQkpxYVNDOU1ZaDNPX0xJZXRldXUzSlFHQnk3OXB3eF8wT2NwSlU5RnVSUWp2YVpKaEVXMGUtRFlDQm45blRKaUk3T3pmaTBpdHVkVGdYSG5hdG9aLWNVN1BieXdXX2FYRE45Ykp6ZlZwU1UyZ0hMQjdHSlE1SVZFdlFaQUZrTHBETWJIMlE?oc=5"
+     "name": "Office of Gov. Josh Shapiro: In Philadelphia, Gov Shapiro Highlights Investments in Violence Intervention",
+     "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/in-philadelphia--gov-shapiro-highlights-investments-in-violence-"
     },
     {
-     "name": "Washington Examiner: Beshear says \u2018it\u2019s fairly easy\u2019 to combat Trump from a blue state in shot at Pritzker",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaFR2dmVhYUZIOHY3M2FIcHZrUWFpajlpc1ZhVk5wTnhGRnlkS2wteExyR3oxeGtiOUZvdFNscUdLQXVoWFk4MmZ5WkMyMFZ5Uk4tUDlYSzVHdHhxZHZwRFpja3NJRDdfMG9lcTNPc0thMUpEZ0dEc1FYT2NDbDUweFozMksxSXAzRmFjUTVMZzNENmJqZWxiSnZucGo0MFoxa2JYSnJWZV84UGFLMEczSU9xa2hFZWNiLWNzbFBNQ1JDQkNraWhiYkpZSGI4cEU?oc=5"
-    },
-    {
-     "name": "The New York Times: Gov. Andy Beshear of Kentucky Sounds Off on 2028 Presidential Race",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTmZleUZOT2RETm5Uc1FqVW9sUm5GQkg3aGZ6MnV4aUZpN0o2TjJ3UnZJeDdmbW5aLWsycWZUQ3dORFJDS0Y1WFphQnRHZHY5bzh0eThYcFBLbXBNWWM5Q3JjaUI2NlZFd0p1Z0NDcEEyVkhqX3VIb2JzSjBlSjhUS0VId09LM3JYbVE4?oc=5"
-    },
-    {
-     "name": "NBC News: At 2028 dress rehearsal, Democratic governors unite on this point: One of them should be p",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVUtSaWtHTl92dlh1eVFfTndaQmc3aXRoQTZ2Um5aWTFONkk1R1M2NThtemozTHZyS0ZqVlFiYUozNnFiQkdDTjg2aUNET0Q1TW9HTEgxcVpKc1hSS19iblRwLVdlaHRiVVp2NFNKRk1meXRiZWt0dW5pbzJMLXFaVGJrOWhYSVRHRDNDZ1Fya1RJc1I5TnBKS3JoWmp4VlMxM0VYb1ZJSjdQeDJ4MDNFQXNzOVFfa0IwVGJiV2FIbWRmVXc?oc=5"
-    },
-    {
-     "name": "NBC News: Democratic presidential contenders study up on AI as the issue takes center stage ahead of",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdjlzVmk2dDFKOGNYOHZrV0tZR0ZYTzBobHBZSmprSENaTy13d19uLXIzSWo2X2pmekdjU2tCd2JxSzlndmJucXY1eWRvMGlNSi1ZTzBiT0xOR3pRNkNhaFNxb19BQUJ2OGR5V3Myd1VId1lTQzh4SWdqd3hiYVp3V3ozYzg3eHFyRXg5U3I0OERBNXJsbTJrclVSZXVRdFVya2c?oc=5"
-    },
-    {
-     "name": "The American Bazaar: Ro Khanna branded \u2018thirsty\u2019 by Democrats as 2028 presidential ambitions draw scrutiny",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbjhwV0ZKamR4R0MyX1Vvb1JJaU9Ga0RkTFNIQlNoZDVHeHJIUUpUa0IwRHROY1RnYjdQNWRiVGVRTUVFWmF2cktzWklfQlNnTHBlQ3BhQVlFbGd2dHFGTElKSkd5NktMcVRMOS1UYTNIR0FKNFBIbkZPOTgwaGJYR3NhVzNVQVV0UVU2ZG1LNmtxWFJDcjhMTW9mbkI5aWJ2RlJrdGZnUnZWcGJ6RmJYeGx6OW1HaEM5UHZKS0pLQ015cjNJV3BB?oc=5"
+     "name": "Office of Gov. Josh Shapiro: Gov Shapiro Statement on Court Ruling Striking Medicaid Abortion Ban",
+     "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov-shapiro-statement-on-court-ruling-striking-medicaid-abortion"
     }
    ]
   },
