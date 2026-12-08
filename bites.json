@@ -1,41 +1,75 @@
 {
- "updated": "2026-12-08T21:12:33Z",
+ "updated": "2026-12-08T21:13:53Z",
  "latest": {
   "date": "2026-12-08",
-  "title": "Candidate spotlight: Josh Shapiro",
+  "title": "AOC says she'll run for Senate, not president. Here's what's been reported.",
   "body": [
-   "Josh Shapiro is a Democrat and has been the 48th governor of Pennsylvania since 2023. Born in Kansas City, Missouri, and raised in Montgomery County, Pennsylvania, he studied at the University of Rochester and Georgetown Law. He served in the Pennsylvania House from 2005 to 2012, on the Montgomery County Board of Commissioners from 2012 to 2017, and as the state\u2019s attorney general from 2017 to 2023.",
-   "On public safety: Highlights investments in community-based violence prevention and has given a major address on political violence.",
-   "On social issues: Opposed Pennsylvania\u2019s ban on Medicaid coverage for abortion and joined a multistate brief defending access to mifepristone."
+   "Alexandria Ocasio-Cortez has picked a lane. PBS reported that she announced a 2028 Senate campaign to replace Schumer. The New York Times reported that she won't run for president in 2028. The 19th News described her as opting for the Senate run and passing on a presidential bid.",
+   "The news set off a wave of coverage about who else might run. CNN reported that her Senate bid has \"major implications\" for presidential hopefuls. The Hill reported that Democrats are bracing for a huge presidential field, with 30 people who could run. Newsweek published a list of six progressives who could run in 2028.",
+   "There was other 2028 news too. The New York Times reported on a \"feud\" between Beshear and Pritzker, as 2028 presidential fights begin, in its words. The headline we have doesn't say what the feud is about, so we won't guess.",
+   "What to watch: the Council on Foreign Relations says the first 2028 Democratic presidential primary debate is six months away."
   ],
   "sources": [
    {
-    "name": "Office of Gov. Josh Shapiro: In Philadelphia, Gov Shapiro Highlights Investments in Violence Intervention",
-    "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/in-philadelphia--gov-shapiro-highlights-investments-in-violence-"
+    "name": "Council on Foreign Relations: The First 2028 Democratic Presidential Primary Debate Is Six Months Away",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXVEVzZaN1dNaDBqMGU0bnVZR1RpczFMYTdxMkJHNkNCdnQwdlZmN3g5VGVIT2RVY2d1dDdGZU9tYklWaHAxMUlqRmdYV3VxR1BSbmJORzlnZTF5cDJxbU9BNlRzdklGTEd5OFJyc3ZLa1pmbl9fOFhwT2lud0dNaVRvQ1pEYmdORGZYb3JhaWRfajJCNWMzS1Q1MWZtRVFjbzY0?oc=5"
    },
    {
-    "name": "Office of Gov. Josh Shapiro: Gov Shapiro Statement on Court Ruling Striking Medicaid Abortion Ban",
-    "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov-shapiro-statement-on-court-ruling-striking-medicaid-abortion"
+    "name": "CNN: AOC\u2019s Senate bid has major implications for presidential hopefuls",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTFuWV9hbFRleTFrNFAtUS00UGQ0MlVia3ZYZTVXMlFvQzdnVkYtZFp5NjhETENGMVAyVjdGWGNpa1BvNUtxeWg0aS1PQUo3U01laktYLWR0MkVpaHRoSDJNaG9wXy15ZjNMTWtFLU5WQUhNeXV2aUNmck5UNTdIMVJNVQ?oc=5"
+   },
+   {
+    "name": "The Hill: Democrats brace for huge presidential field. Here\u2019s 30 who could run",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0dMbDRmbks3QW1mM2I5RnU5TVFtZk42eUVwTFlwQWxSOW16clpkSWhuc0RVdkFzdWVaWURtMDRFV1dQRWl6djQzX2ctaFE4QzJ5T05ENVpUQ1BOQS1GbkhDeU1JQTNCU2h4OHl5VzZYRXZLWDBMc0RvcENUdVdxMmJHYUxyWmNNZmZLNGpoNGg?oc=5"
+   },
+   {
+    "name": "PBS: Ocasio-Cortez announces 2028 Senate campaign to replace Schumer",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeUZjcWdHYU1nbFhmOXJEaTVaN2N5eU1VNVZkajNkb3lCMjV3Vm5yVkRDWXNCWFRvc19zSl9hSEI5eFItZEEyYkNRUXVtc0lsNmZaZmNOeUdwLXg5MklhOWdVUGNEME14ZXZKSVdlUWprb2ZRS1IweWl0dHBBSHJjSUZ2UGthUUpQakFUYVdSNzFFMVZuQm1XVk1FMG9NdzZ6ZzFkLWxnakbSAagBQVVfeXFMUHlGY3FnR2FNZ2xYZjlyRGk1WjdjeXlNVTVWZGozZG95QjI1d1ZuclZEQ1lzQlhUb3Nfc0pfYUhCOXhSLWRBMmJDUVF1bXNJbDZmWmZjTnlHcC14OTJJYTlnVVBjRDBNeGV2SklXZVFqa29mUUtSMHlpdHRwQUhyY0lGdlBrYVFKUGpBVGFXUjcxRTFWbkJtV1ZNRTBvTXc2emcxZC1sZ2pG?oc=5"
+   },
+   {
+    "name": "Newsweek: The AOC Alternatives: 6 Progressives Who Could Run in 2028",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXRmU29MeDFJNzJZMGdfRVFScHgyclVzaUJRQm1uVnVrNWhFUUVfMFFSOEVtZVV0ai1YQWFYNG43MUc3SXVFbERjYnUwRTc3ZjFFaTNuUTNFYUptaHRJR0U5ZTZkYjVXOVlRU3pDaXdWQ29EQVQzejVaRlRud2VyV3JhczVwMVROcW1jcjdvWkFUU1BFcVE?oc=5"
+   },
+   {
+    "name": "The New York Times: Ocasio-Cortez Won\u2019t Run for President in 2028. Where Will Progressives Turn?",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ0dqbVozMU1lT0MwcjNnWXJWWk05ODRUcHlpUGZXN2J2YlNhZUJ0N2NjWnhwM0NuV2RDSVUyUGFEekxvTFlnNjExZF9LWDRCQnBOSWNka2tRR0w5czd4NUp5dlVSUC1wZmxoanVCNnBiSDRBaGlhajc2eENXZHFPQlUxRzFma2RBUUUzQTZadzRLWFk?oc=5"
    }
   ]
  },
  "archive": [
   {
    "date": "2026-12-08",
-   "title": "Candidate spotlight: Josh Shapiro",
+   "title": "AOC says she'll run for Senate, not president. Here's what's been reported.",
    "body": [
-    "Josh Shapiro is a Democrat and has been the 48th governor of Pennsylvania since 2023. Born in Kansas City, Missouri, and raised in Montgomery County, Pennsylvania, he studied at the University of Rochester and Georgetown Law. He served in the Pennsylvania House from 2005 to 2012, on the Montgomery County Board of Commissioners from 2012 to 2017, and as the state\u2019s attorney general from 2017 to 2023.",
-    "On public safety: Highlights investments in community-based violence prevention and has given a major address on political violence.",
-    "On social issues: Opposed Pennsylvania\u2019s ban on Medicaid coverage for abortion and joined a multistate brief defending access to mifepristone."
+    "Alexandria Ocasio-Cortez has picked a lane. PBS reported that she announced a 2028 Senate campaign to replace Schumer. The New York Times reported that she won't run for president in 2028. The 19th News described her as opting for the Senate run and passing on a presidential bid.",
+    "The news set off a wave of coverage about who else might run. CNN reported that her Senate bid has \"major implications\" for presidential hopefuls. The Hill reported that Democrats are bracing for a huge presidential field, with 30 people who could run. Newsweek published a list of six progressives who could run in 2028.",
+    "There was other 2028 news too. The New York Times reported on a \"feud\" between Beshear and Pritzker, as 2028 presidential fights begin, in its words. The headline we have doesn't say what the feud is about, so we won't guess.",
+    "What to watch: the Council on Foreign Relations says the first 2028 Democratic presidential primary debate is six months away."
    ],
    "sources": [
     {
-     "name": "Office of Gov. Josh Shapiro: In Philadelphia, Gov Shapiro Highlights Investments in Violence Intervention",
-     "url": "https://www.pa.gov/governor/newsroom/2025-press-releases/in-philadelphia--gov-shapiro-highlights-investments-in-violence-"
+     "name": "Council on Foreign Relations: The First 2028 Democratic Presidential Primary Debate Is Six Months Away",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXVEVzZaN1dNaDBqMGU0bnVZR1RpczFMYTdxMkJHNkNCdnQwdlZmN3g5VGVIT2RVY2d1dDdGZU9tYklWaHAxMUlqRmdYV3VxR1BSbmJORzlnZTF5cDJxbU9BNlRzdklGTEd5OFJyc3ZLa1pmbl9fOFhwT2lud0dNaVRvQ1pEYmdORGZYb3JhaWRfajJCNWMzS1Q1MWZtRVFjbzY0?oc=5"
     },
     {
-     "name": "Office of Gov. Josh Shapiro: Gov Shapiro Statement on Court Ruling Striking Medicaid Abortion Ban",
-     "url": "https://www.pa.gov/governor/newsroom/2026-press-releases/gov-shapiro-statement-on-court-ruling-striking-medicaid-abortion"
+     "name": "CNN: AOC\u2019s Senate bid has major implications for presidential hopefuls",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTFuWV9hbFRleTFrNFAtUS00UGQ0MlVia3ZYZTVXMlFvQzdnVkYtZFp5NjhETENGMVAyVjdGWGNpa1BvNUtxeWg0aS1PQUo3U01laktYLWR0MkVpaHRoSDJNaG9wXy15ZjNMTWtFLU5WQUhNeXV2aUNmck5UNTdIMVJNVQ?oc=5"
+    },
+    {
+     "name": "The Hill: Democrats brace for huge presidential field. Here\u2019s 30 who could run",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0dMbDRmbks3QW1mM2I5RnU5TVFtZk42eUVwTFlwQWxSOW16clpkSWhuc0RVdkFzdWVaWURtMDRFV1dQRWl6djQzX2ctaFE4QzJ5T05ENVpUQ1BOQS1GbkhDeU1JQTNCU2h4OHl5VzZYRXZLWDBMc0RvcENUdVdxMmJHYUxyWmNNZmZLNGpoNGg?oc=5"
+    },
+    {
+     "name": "PBS: Ocasio-Cortez announces 2028 Senate campaign to replace Schumer",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeUZjcWdHYU1nbFhmOXJEaTVaN2N5eU1VNVZkajNkb3lCMjV3Vm5yVkRDWXNCWFRvc19zSl9hSEI5eFItZEEyYkNRUXVtc0lsNmZaZmNOeUdwLXg5MklhOWdVUGNEME14ZXZKSVdlUWprb2ZRS1IweWl0dHBBSHJjSUZ2UGthUUpQakFUYVdSNzFFMVZuQm1XVk1FMG9NdzZ6ZzFkLWxnakbSAagBQVVfeXFMUHlGY3FnR2FNZ2xYZjlyRGk1WjdjeXlNVTVWZGozZG95QjI1d1ZuclZEQ1lzQlhUb3Nfc0pfYUhCOXhSLWRBMmJDUVF1bXNJbDZmWmZjTnlHcC14OTJJYTlnVVBjRDBNeGV2SklXZVFqa29mUUtSMHlpdHRwQUhyY0lGdlBrYVFKUGpBVGFXUjcxRTFWbkJtV1ZNRTBvTXc2emcxZC1sZ2pG?oc=5"
+    },
+    {
+     "name": "Newsweek: The AOC Alternatives: 6 Progressives Who Could Run in 2028",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTXRmU29MeDFJNzJZMGdfRVFScHgyclVzaUJRQm1uVnVrNWhFUUVfMFFSOEVtZVV0ai1YQWFYNG43MUc3SXVFbERjYnUwRTc3ZjFFaTNuUTNFYUptaHRJR0U5ZTZkYjVXOVlRU3pDaXdWQ29EQVQzejVaRlRud2VyV3JhczVwMVROcW1jcjdvWkFUU1BFcVE?oc=5"
+    },
+    {
+     "name": "The New York Times: Ocasio-Cortez Won\u2019t Run for President in 2028. Where Will Progressives Turn?",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ0dqbVozMU1lT0MwcjNnWXJWWk05ODRUcHlpUGZXN2J2YlNhZUJ0N2NjWnhwM0NuV2RDSVUyUGFEekxvTFlnNjExZF9LWDRCQnBOSWNka2tRR0w5czd4NUp5dlVSUC1wZmxoanVCNnBiSDRBaGlhajc2eENXZHFPQlUxRzFma2RBUUUzQTZadzRLWFk?oc=5"
     }
    ]
   },
