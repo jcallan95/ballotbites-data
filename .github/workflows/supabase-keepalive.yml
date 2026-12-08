@@ -1,0 +1,21 @@
+name: Supabase keep-alive
+on:
+  schedule:
+    - cron: "41 9 * * *"   # once a day
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ping the Supabase project so the free tier is not paused for inactivity
+        run: |
+          URL="https://wduihvesgxcuooctebln.supabase.co"
+          KEY="sb_publishable_WWP2H5oZAaFTAv2ydMEQEQ_k6nrR0Bh"   # publishable key, already public in the site
+          for path in /rest/v1/ /auth/v1/settings; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" -m 30 -H "apikey: $KEY" "$URL$path")
+            echo "$path -> $code"
+            case "$code" in 5*|000) echo "Supabase not answering (paused?)"; exit 1;; esac
+          done
