@@ -12,12 +12,13 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-          pip install -q piper-tts pillow numpy
+          pip install -q edge-tts piper-tts pillow numpy
           mkdir -p voice && cd voice
           python3 -m piper.download_voices en_US-lessac-medium
       - name: Render the video
         env:
           PIPER_DIR: voice
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 scripts/make_bite_video.py bites.json bite.mp4
       - name: Publish preview to the video-preview branch (overwritten each run)
         run: |

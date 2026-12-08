@@ -60,6 +60,23 @@ Body:
 Return JSON only: {"title": "...", "body": ["paragraph", ...], "used": [numbers of the headlines you relied on]}"""
 CHECK = """You are a strict neutrality and accuracy checker. Given numbered headlines and a draft (title and body), decide whether to approve it. Reject if ANY of these is true: a factual claim in the title or body is not stated in the headlines; the title or body implies a motive, bluff, secret plan, weakness or strength; it makes a prediction; the wording is loaded or favors or mocks a party or candidate; the title would read as unfair if applied to a candidate of the opposite party; a question in the title is not answered by the article.
 Return JSON only: {"ok": true|false, "issues": "short reason"}"""
+SCRIPT = """You write the spoken script for a 60-second vertical video of "Today's Bite" for Ballot Bites, a strictly neutral, nonpartisan site. A friendly news host reads it aloud.
+Tell the STORY of the article, do not recite its sources. Open with a hook line that states what happened (a plain statement or a question the article answers). Then say what happened, who is involved, and what it means for the 2028 race, using only facts in the article. Close with one short "what to watch" line only if the article has one.
+Rules:
+- Use ONLY facts stated in the article. Add nothing. No predictions, no guesses about motives, no praise or criticism, no loaded verbs. Same plain tone for every party and candidate.
+- Mention an outlet by name at most twice, only where it matters ("PBS reported"). Never read headlines word for word.
+- Written to be heard: short sentences, contractions, no lists, no URLs, no parentheses. Write 2028 as digits. Use each candidate's full name on first mention and last name after. Do not use abbreviations or nicknames like AOC.
+- 120 to 150 words total, in 3 to 5 short paragraphs.
+Return JSON only: {"script": ["paragraph", ...]}"""
+def make_script(art):
+    text = art["title"] + "\n\n" + "\n\n".join(art["body"])
+    d = ask(SCRIPT, "Article:\n" + text)
+    if not d or not d.get("script"): return None
+    words = sum(len(p.split()) for p in d["script"])
+    if not (90 <= words <= 190): print("script length", words); return None
+    chk = ask(CHECK, "Source article (treat as the only headlines):\n%s\n\nDraft title: %s\nDraft:\n%s" % (text, art["title"], "\n".join(d["script"])), 2000)
+    if not chk or not chk.get("ok"): print("script check failed:", chk); return None
+    return [p.strip() for p in d["script"]]
 def spotlight(today):
     """Daily candidate profile built only from the site's own sourced data. Rotates through every profiled candidate."""
     base = "." if os.path.exists("people.json") else "data"
@@ -88,7 +105,9 @@ def main(fn):
         if (cur.get("latest") or {}).get("date") == today: print("already published"); return
     news = news_bite(today) if os.environ.get("ANTHROPIC_API_KEY") else None
     if not news: print("no news Bite today; using the candidate spotlight")
-    publish(fn, cur, news or spotlight(today))
+    art = news or spotlight(today)
+    if news and os.environ.get('ANTHROPIC_API_KEY'): art['script'] = make_script(art)
+    publish(fn, cur, art)
 def news_bite(today):
     hl = headlines(); print("headlines", len(hl))
     if len(hl) < 3: print("not enough headlines"); return None
