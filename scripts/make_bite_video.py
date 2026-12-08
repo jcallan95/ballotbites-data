@@ -31,11 +31,12 @@ def speak(text, path, fake):
 def read_wav(path):
     w = wave.open(path, "rb"); sr = w.getframerate(); a = np.frombuffer(w.readframes(w.getnframes()), dtype="<i2").astype(np.float32) / 32768; w.close(); return sr, a
 
+WEAK = {'a','an','the','of','for','to','and','or','in','on','at','by','with','that','as','is','are','was','were','from','about','his','her','their','its'}
 def chunks(sentence, t0, dur):
     words = sentence.split(); groups, cur = [], []
     for w in words:
         cur.append(w)
-        if len(cur) >= 5 or (w.endswith((",", ";", ":")) and len(cur) >= 3): groups.append(cur); cur = []
+        if (len(cur) >= 5 and w.lower().strip('.,;:') not in WEAK) or len(cur) >= 7 or (w.endswith((",", ";", ":")) and len(cur) >= 3): groups.append(cur); cur = []
     if cur:
         if groups and len(cur) < 2: groups[-1] += cur
         else: groups.append(cur)
@@ -93,11 +94,11 @@ def main():
         md.ellipse((mx - mw, my - mh / 2, mx + mw, my + mh / 2), fill=NAVY if mh < 9 else (120, 20, 30), outline=NAVY, width=4)
         m = m.rotate(tilt, resample=Image.BICUBIC, center=(190, 190))
         shadow_w = 220 - int(bob * -2)
-        d.ellipse((W // 2 - shadow_w // 2, 470, W // 2 + shadow_w // 2, 492), fill=(5, 10, 40))
-        d.ellipse((W // 2 - 205, int(95 + bob) - 5, W // 2 + 205, int(95 + bob) + 405), fill=(30, 44, 110))
-        img.paste(m, (W // 2 - 190, int(100 + bob)), m)
+        d.ellipse((W // 2 - shadow_w // 2, 520, W // 2 + shadow_w // 2, 540), fill=(5, 10, 40))
+        d.ellipse((W // 2 - 205, int(115 + bob) - 5, W // 2 + 205, int(115 + bob) + 405), fill=(30, 44, 110))
+        img.paste(m, (W // 2 - 190, int(120 + bob)), m)
         # headline
-        y = 520
+        y = 560
         for ln in tl: d.text((45, y), ln, font=f_title, fill=CREAM); y += 46
         # caption card
         cur = next((c for c in caps if c[0] <= tt < c[1]), None)
