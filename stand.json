@@ -6,7 +6,7 @@
   {
    "id": "abortion",
    "topic": "Social Issues",
-   "text": "Should abortion be legal in every state, with the same rules everywhere?",
+   "text": "Should abortion be legal everywhere in the U.S.?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -16,12 +16,13 @@
     "stance": "n",
     "inferred": false,
     "basis": "Leave the issue to a vote of the people in the states."
-   }
+   },
+   "hint": "This would mean one national rule, instead of each state setting its own."
   },
   {
    "id": "tariffs",
    "topic": "Economy",
-   "text": "Should the U.S. add a tax on most products that come from other countries?",
+   "text": "Should the U.S. charge extra taxes on goods imported from other countries?",
    "dem": {
     "stance": "n",
     "inferred": true,
@@ -31,12 +32,13 @@
     "stance": "y",
     "inferred": false,
     "basis": "Supports baseline tariffs on foreign-made goods."
-   }
+   },
+   "hint": "These taxes (called tariffs) make imports cost more. Supporters say they protect U.S. jobs; critics say shoppers pay higher prices."
   },
   {
    "id": "wage",
    "topic": "Economy",
-   "text": "Should the minimum wage be at least $15 an hour across the country?",
+   "text": "Should the lowest legal hourly pay be at least $15 everywhere in the U.S.?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -46,12 +48,13 @@
     "stance": null,
     "inferred": false,
     "basis": "No stated position."
-   }
+   },
+   "hint": "The federal minimum is $7.25 an hour today. Some states already set a higher one."
   },
   {
    "id": "tax",
    "topic": "Economy",
-   "text": "Should wealthy people and big corporations pay higher taxes?",
+   "text": "Should rich people and large companies pay a higher share in taxes?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -61,12 +64,13 @@
     "stance": "n",
     "inferred": true,
     "basis": "Makes the 2017 tax cuts permanent and seeks additional tax cuts."
-   }
+   },
+   "hint": "This would mean raising tax rates on high earners and big businesses."
   },
   {
    "id": "deport",
    "topic": "Immigration",
-   "text": "Should the government try to deport everyone who is in the U.S. illegally?",
+   "text": "Should the government try to send back everyone living in the U.S. without legal permission?",
    "dem": {
     "stance": "n",
     "inferred": true,
@@ -76,12 +80,13 @@
     "stance": "y",
     "inferred": false,
     "basis": "Carry out the largest deportation operation in American history."
-   }
+   },
+   "hint": "This would mean removing every person here illegally, not just those who committed crimes."
   },
   {
    "id": "guns",
    "topic": "Public Safety",
-   "text": "Should the U.S. ban assault-style rifles?",
+   "text": "Should the U.S. ban rifles like the AR-15?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -91,12 +96,13 @@
     "stance": "n",
     "inferred": true,
     "basis": "Defends the right to keep and bear arms; does not call for these limits."
-   }
+   },
+   "hint": "These are semi-automatic rifles that look like military guns. A ban would stop new sales."
   },
   {
    "id": "voterid",
    "topic": "Democracy",
-   "text": "Should people have to show a photo ID and proof of citizenship to vote?",
+   "text": "Should voters have to show a photo ID and proof of citizenship to vote?",
    "dem": {
     "stance": "n",
     "inferred": true,
@@ -106,12 +112,13 @@
     "stance": "y",
     "inferred": false,
     "basis": "Voter ID, proof of citizenship, paper ballots and same-day voting."
-   }
+   },
+   "hint": "Today, rules differ by state. This would set one requirement for everyone."
   },
   {
    "id": "fossil",
    "topic": "Energy & Climate",
-   "text": "Should the U.S. move away from using oil, gas and coal over time?",
+   "text": "Should the U.S. slowly stop using oil, gas and coal for energy?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -121,12 +128,13 @@
     "stance": "n",
     "inferred": true,
     "basis": "Increase energy production; end restrictions on oil, natural gas and coal."
-   }
+   },
+   "hint": "This would mean shifting toward sources like solar, wind and nuclear over many years."
   },
   {
    "id": "educ",
    "topic": "Education",
-   "text": "Should the federal Department of Education be shut down?",
+   "text": "Should the federal government close its Department of Education?",
    "dem": {
     "stance": "n",
     "inferred": true,
@@ -136,12 +144,13 @@
     "stance": "y",
     "inferred": false,
     "basis": "Close the Department of Education and send it back to the states."
-   }
+   },
+   "hint": "The department runs federal student loans and sends money to schools. Closing it would move those jobs to states or other agencies."
   },
   {
    "id": "vouchers",
    "topic": "Education",
-   "text": "Should parents get government money to send their kids to private schools?",
+   "text": "Should the government give families money to use at private schools?",
    "dem": {
     "stance": "n",
     "inferred": false,
@@ -151,12 +160,13 @@
     "stance": "y",
     "inferred": false,
     "basis": "Families should be able to choose their child’s school."
-   }
+   },
+   "hint": "Parents could use public money to pay for private school instead of public school."
   },
   {
    "id": "loans",
    "topic": "Education",
-   "text": "Should the government forgive some student loan debt?",
+   "text": "Should the government cancel some of what people owe on student loans?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -166,12 +176,13 @@
     "stance": null,
     "inferred": false,
     "basis": "No stated position."
-   }
+   },
+   "hint": "Taxpayers would cover part of the debt that borrowers took on for college."
   },
   {
    "id": "sports",
    "topic": "Social Issues",
-   "text": "Should girls’ school sports teams be only for people born female?",
+   "text": "Should girls’ school sports teams be only for girls who were born female?",
    "dem": {
     "stance": "n",
     "inferred": true,
@@ -181,12 +192,13 @@
     "stance": "y",
     "inferred": false,
     "basis": "Keep men out of women’s sports."
-   }
+   },
+   "hint": "This would decide whether transgender girls can play on girls’ teams."
   },
   {
    "id": "dc",
    "topic": "Democracy",
-   "text": "Should Washington, D.C. become a state?",
+   "text": "Should Washington, D.C. become the 51st state?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -196,12 +208,13 @@
     "stance": "n",
     "inferred": true,
     "basis": "Calls for greater federal control over Washington, D.C."
-   }
+   },
+   "hint": "D.C. has no voting members in Congress today. Statehood would give it senators and a full voting representative."
   },
   {
    "id": "ivf",
    "topic": "Healthcare",
-   "text": "Should the government protect access to IVF (fertility treatment)?",
+   "text": "Should the government protect people’s access to IVF (fertility treatment)?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -211,12 +224,13 @@
     "stance": "y",
     "inferred": false,
     "basis": "Supports access to IVF."
-   }
+   },
+   "hint": "IVF is a medical treatment that helps people have a baby. This would mean laws guaranteeing it stays available."
   },
   {
    "id": "ev",
    "topic": "Energy & Climate",
-   "text": "Should the government encourage people to buy electric cars?",
+   "text": "Should the government help people pay for electric cars?",
    "dem": {
     "stance": "n",
     "inferred": true,
@@ -226,7 +240,8 @@
     "stance": "y",
     "inferred": false,
     "basis": "Cancel the electric vehicle mandate."
-   }
+   },
+   "hint": "This usually means tax credits that lower the price of buying an electric vehicle."
   },
   {
    "id": "leave",
@@ -241,12 +256,13 @@
     "stance": null,
     "inferred": false,
     "basis": "No stated position."
-   }
+   },
+   "hint": "Today, the U.S. has no national paid leave. This would require it."
   },
   {
    "id": "dreamers",
    "topic": "Immigration",
-   "text": "Should people brought to the U.S. illegally as children be allowed to become citizens?",
+   "text": "Should people brought to the U.S. illegally as kids get a path to citizenship?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -256,12 +272,13 @@
     "stance": null,
     "inferred": false,
     "basis": "No stated position."
-   }
+   },
+   "hint": "These “Dreamers” grew up here. This would let them apply to become citizens."
   },
   {
    "id": "israel",
    "topic": "Foreign Policy",
-   "text": "Should the U.S. stand with Israel in its conflict with Hamas?",
+   "text": "Should the U.S. keep backing Israel in its war with Hamas?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -271,7 +288,8 @@
     "stance": "y",
     "inferred": false,
     "basis": "\"We will stand with Israel, and seek peace in the Middle East.\""
-   }
+   },
+   "hint": "Backing means things like sending weapons and money, and supporting Israel at the United Nations."
   },
   {
    "id": "college",
@@ -286,12 +304,13 @@
     "stance": null,
     "inferred": false,
     "basis": "No stated position."
-   }
+   },
+   "hint": "Taxpayers would pay the tuition for these schools."
   },
   {
    "id": "ss",
    "topic": "Economy",
-   "text": "Should Social Security benefits and the retirement age stay as they are?",
+   "text": "Should Social Security stay as it is, with no change to benefits or the retirement age?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -301,7 +320,8 @@
     "stance": "y",
     "inferred": false,
     "basis": "No cuts to Social Security or Medicare, no change to the retirement age."
-   }
+   },
+   "hint": "Social Security pays monthly checks to retirees. Some want changes to keep it funded; others want it left alone."
   }
  ]
 }
