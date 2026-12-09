@@ -27,6 +27,49 @@ def headlines():
             if not title or k in seen: continue
             seen.add(k); out.append({"title": title, "outlet": src or "News", "url": link})
     return out[:30]
+
+def resolve(u):
+    """Google News links are wrappers; decode to the real article address when possible."""
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        r = gnewsdecoder(u, interval=1)
+        if r.get("status") and r.get("decoded_url"): return r["decoded_url"]
+    except Exception as e: print("resolve fail", str(e)[:80], file=sys.stderr)
+    return u
+def page_text(u, limit=1600):
+    try:
+        import trafilatura
+        html = trafilatura.fetch_url(u)
+        txt = trafilatura.extract(html, include_comments=False, include_tables=False) if html else None
+    except Exception as e: print("fetch fail", str(e)[:80], file=sys.stderr); return ""
+    return re.sub(r"\s+", " ", txt or "").strip()[:limit]
+def candidate_index():
+    base = "." if os.path.exists("people.json") else "data"
+    people = json.load(open(base + "/people.json")); idx = []
+    for slug, p in people.items():
+        nm = p["name"]; idx.append((nm, nm.split()[-1], p.get("party", "")))
+    return idx
+def enrich(hl, want=9):
+    """Pick stories that name a 2028 candidate, alternate parties, and pull the article text for each."""
+    idx = candidate_index(); picked = {"Democratic": [], "Republican": [], "Other": []}
+    for h in hl:
+        for nm, last, party in idx:
+            if nm in h["title"] or (len(last) > 4 and re.search(r"\b%s\b" % re.escape(last), h["title"])):
+                picked.get(party, picked["Other"]).append(h); break
+    order, i = [], 0
+    pools = [picked["Democratic"], picked["Republican"], picked["Other"]]
+    while len(order) < want * 2 and any(pools):
+        for p in pools:
+            if p: order.append(p.pop(0))
+        i += 1
+    out = []
+    for h in order:
+        if len(out) >= want: break
+        real = resolve(h["url"]); txt = page_text(real)
+        if len(txt) < 350: continue
+        out.append(dict(h, url=real, text=txt))
+    print("stories with article text:", len(out), "of", len(order))
+    return out
 def claude(system, user, max_tokens=4000):
     body = json.dumps({"model": MODEL, "max_tokens": max_tokens, "system": system, "messages": [{"role": "user", "content": user}]}).encode()
     r = json.loads(http("https://api.anthropic.com/v1/messages", body, {"content-type": "application/json", "x-api-key": os.environ["ANTHROPIC_API_KEY"], "anthropic-version": "2023-06-01"}, 120))
@@ -43,23 +86,22 @@ def ask(system, user, max_tokens=4000):
         if d is not None: return d
         print("unparseable reply:", raw[:400].replace("\n", " "))
     return None
-WRITE = """You write "Today's Bite", a 60-second daily item about the people who may run for president in 2028, for Ballot Bites, a strictly neutral, nonpartisan site. It has a light, conversational voice: short sentences, a hook in the first line, a little wit. The spice is in the voice, never in the facts.
-Focus on candidates and possible candidates: what they did, announced or said, as reported. Do not write about how elections work.
-Facts:
-- Use ONLY facts stated in the numbered headlines provided. Add no outside facts, numbers, dates, quotes or background. If a headline only says something happened, say only that.
-- Attribute news to its outlet ("according to X", "X reported").
-Fairness:
-- No praise, criticism, predictions, or guesses about motives or what someone "really" wants. Never suggest anyone is bluffing, hiding, dodging, struggling or winning. Give candidates of different parties the same plain treatment; a headline you would not write about a candidate of the other party is not allowed.
-- Do not repeat loaded or emotional verbs from headlines (dodges, slams, sidesteps, blasts, rips). Use plain verbs (said, declined to say, announced, visited). Put any quoted phrase in quotation marks and attribute it.
-Headline (title):
-- 14 words or fewer, punchy and curious, built on something that actually happened. Do not include the words "Today's Bite". Examples of the style: "AOC says she is weighing a Senate run. Here's what's been reported." / "DeSantis was asked about 2028. His answer was about Congress."
-- A headline may ask a question only if the article answers it from the headlines. If the honest answer is "not known yet", the article says so plainly.
-Body:
-- 150 to 210 words total, 3 or 4 short paragraphs, plain 8th-grade English. End with one short "What to watch" sentence that names only something already reported as upcoming (otherwise leave it out). Do not end with a sentence about the sources.
-- Pick the most significant, concrete developments about named candidates. If fewer than 2 headlines are about named 2028 candidates, or they are only opinion or speculation, return {"skip": true}.
-Return JSON only: {"title": "...", "body": ["paragraph", ...], "used": [numbers of the headlines you relied on]}"""
-CHECK = """You are a strict neutrality and accuracy checker. Given numbered headlines and a draft (title and body), decide whether to approve it. Reject if ANY of these is true: a factual claim in the title or body is not stated in the headlines; the title or body implies a motive, bluff, secret plan, weakness or strength; it makes a prediction; the wording is loaded or favors or mocks a party or candidate; the title would read as unfair if applied to a candidate of the opposite party; a question in the title is not answered by the article.
-Return JSON only: {"ok": true|false, "issues": "short reason"}"""
+WRITE = """You are the lead writer of "Today's Bite", the daily 60-second read on the 2028 presidential field for Ballot Bites, a strictly nonpartisan site. Voice: a sharp, witty news-brief writer (think a great morning newsletter): vivid, fast, specific, and the kind of item people forward. All the energy must come from the FACTS, never from spin.
+Material: numbered stories, each with outlet, headline and an excerpt of the article. Use ONLY facts in them. Never add outside facts, numbers, dates or quotes.
+Make it exciting and informative:
+- Open with a hook sentence built on the single most concrete, surprising or consequential fact (a number, a quote, a reversal, a place, a date). No throat-clearing. Do not open with a question unless the article answers it.
+- Give real detail: who did what, where, when, how much, what exactly was said (short direct quotes, always attributed to the speaker and the outlet). Show the stakes using what the reporting itself says is at stake.
+- Use contrast and momentum between the facts (before and after, what changed), not adjectives. Vary sentence length. Short paragraphs. Plain English.
+- If candidates of both parties have substantive stories, cover both with the same weight, depth and tone. If only one party has real news, cover that and do not pad.
+- End with one "What to watch" line only if a story reports something upcoming (a date, vote, event, deadline).
+Never do any of these:
+- No commentary about the sources or what is unknown: never write that a headline "gives no details", "we will leave it there", "we won't guess", "details were not reported" or similar. If a story lacks detail, drop it completely.
+- No praise, criticism, predictions, odds-talk, or guesses about motives. Never imply someone is bluffing, hiding, dodging, struggling, surging or winning. No loaded verbs (slams, blasts, rips, dodges, sidesteps); use said, announced, argued, voted, visited.
+- Do not use nicknames or abbreviations for people (write the full name first, then the last name).
+Length: 170 to 230 words, 4 or 5 short paragraphs. Title: 14 words or fewer, specific and intriguing, rooted in the facts (a vivid detail beats a generic label); never include "Today's Bite"; no clickbait that the article does not pay off. If fewer than 2 stories have real substance about named candidates, return {"skip": true}.
+Return JSON only: {"title": "...", "body": ["paragraph", ...], "used": [numbers of the stories you relied on]}"""
+CHECK = """You are a strict editor checking a draft against its numbered source stories (headline plus article excerpt). Approve ONLY if all are true: every factual claim, number, date and quote in the title and body is supported by the sources; quotes are attributed to the right speaker; the text is neutral (no praise, criticism, prediction, motive-guessing, loaded verbs, or implied winners and losers) and treats candidates of different parties the same way; there is NO commentary about the sources or missing information (for example "the headline gives no details", "we will leave it there", "we won't guess"); the title is specific and honest to the body. Also reject if the piece is vague or generic (fewer than four concrete specifics such as names, numbers, places, dates or quotes) or reads like a list of links.
+Return JSON only: {"ok": true|false, "issues": "short, specific reasons the writer can fix"}"""
 SCRIPT = """You write the spoken script for a 60-second vertical video of "Today's Bite" for Ballot Bites, a strictly neutral, nonpartisan site. A friendly news host reads it aloud.
 Tell the STORY of the article, do not recite its sources. Open with a hook line that states what happened (a plain statement or a question the article answers). Then say what happened, who is involved, and what it means for the 2028 race, using only facts in the article. Close with one short "what to watch" line only if the article has one.
 Rules:
@@ -111,15 +153,23 @@ def main(fn):
 def news_bite(today):
     hl = headlines(); print("headlines", len(hl))
     if len(hl) < 3: print("not enough headlines"); return None
-    block = "\n".join("%d. %s (%s)" % (i + 1, h["title"], h["outlet"]) for i, h in enumerate(hl))
-    d = ask(WRITE, "Today is %s.\nHeadlines:\n%s" % (today, block))
-    if not d or d.get("skip"): print("model skipped:", d); return None
-    words = sum(len(p.split()) for p in d["body"])
-    if not (120 <= words <= 240) or not d.get("title"): print("bad length", words); return None
-    chk = ask(CHECK, "Headlines:\n%s\n\nDraft title: %s\nDraft:\n%s" % (block, d["title"], "\n".join(d["body"])), 2000)
-    if not chk or not chk.get("ok"): print("check failed:", chk); return None
-    used = [i for i in d.get("used", []) if isinstance(i, int) and 1 <= i <= len(hl)] or []
+    st = enrich(hl)
+    if len(st) < 2: print("not enough readable stories"); return None
+    block = "\n\n".join("%d. [%s] %s\nExcerpt: %s" % (i + 1, h["outlet"], h["title"], h["text"]) for i, h in enumerate(st))
+    issues, d = "", None
+    for attempt in range(3):
+        msg = "Today is %s.\nStories:\n%s" % (today, block)
+        if issues and d: msg += "\n\nYour previous draft was rejected by the editor: %s\nPrevious draft:\n%s\n%s\nWrite a better version that fixes every issue." % (issues, d.get("title"), "\n".join(d.get("body", [])))
+        d = ask(WRITE, msg, 5000)
+        if not d or d.get("skip"): print("model skipped:", d); return None
+        words = sum(len(p.split()) for p in d.get("body", []))
+        if not (150 <= words <= 280) or not d.get("title"): issues = "length was %d words; need 170 to 230" % words; print(issues); continue
+        chk = ask(CHECK, "Stories:\n%s\n\nDraft title: %s\nDraft:\n%s" % (block, d["title"], "\n".join(d["body"])), 2000)
+        if chk and chk.get("ok"): break
+        issues = (chk or {}).get("issues") or "check failed"; print("check failed (attempt %d):" % (attempt + 1), issues); d = d
+    else: return None
+    used = [i for i in d.get("used", []) if isinstance(i, int) and 1 <= i <= len(st)] or []
     if not used: print("no sources cited"); return None
     return {"date": today, "title": re.sub(r"^\s*today.s bite\s*[:\-\u2013]\s*", "", d["title"], flags=re.I).strip(), "body": [p.strip() for p in d["body"]],
-            "sources": [{"name": "%s: %s" % (hl[i - 1]["outlet"], hl[i - 1]["title"][:90]), "url": hl[i - 1]["url"]} for i in used[:6]]}
+            "sources": [{"name": "%s: %s" % (st[i - 1]["outlet"], st[i - 1]["title"][:90]), "url": st[i - 1]["url"]} for i in used[:6]]}
 if __name__ == "__main__": main(sys.argv[1] if len(sys.argv) > 1 else "data/bites.json")
