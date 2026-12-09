@@ -34,12 +34,14 @@ def resolve(u):
         from googlenewsdecoder import gnewsdecoder
         r = gnewsdecoder(u, interval=1)
         if r.get("status") and r.get("decoded_url"): return r["decoded_url"]
+        print("decode status false:", str(r)[:160])
     except Exception as e: print("resolve fail", str(e)[:80], file=sys.stderr)
     return u
 def page_text(u, limit=1600):
     try:
         import trafilatura
         html = trafilatura.fetch_url(u)
+        if not html: print("no html for", u[:80])
         txt = trafilatura.extract(html, include_comments=False, include_tables=False) if html else None
     except Exception as e: print("fetch fail", str(e)[:80], file=sys.stderr); return ""
     return re.sub(r"\s+", " ", txt or "").strip()[:limit]
@@ -66,6 +68,7 @@ def enrich(hl, want=9):
     for h in order:
         if len(out) >= want: break
         real = resolve(h["url"]); txt = page_text(real)
+        print("story:", h["outlet"], "|", urllib.parse.urlparse(real).netloc, "| chars", len(txt))
         if len(txt) < 350: continue
         out.append(dict(h, url=real, text=txt))
     print("stories with article text:", len(out), "of", len(order))
