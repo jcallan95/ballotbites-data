@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:57:04Z",
+ "updated": "2026-12-09T01:19:10Z",
  "source": "ESPN",
  "sourceUrl": "https://www.espn.com/",
  "games": [
@@ -9,20 +9,20 @@
    "league": "Premier Lacrosse League",
    "note": "",
    "start": "2026-12-08T22:30Z",
-   "state": "pre",
-   "status": "12/8 - 5:30 PM EST",
+   "state": "post",
+   "status": "Final",
    "teams": [
     {
      "name": "CAN Canada (M)",
      "abbr": "CAN",
-     "score": "0",
-     "winner": false,
+     "score": "15",
+     "winner": true,
      "usa": false
     },
     {
      "name": "USA United States (M)",
      "abbr": "UNI",
-     "score": "0",
+     "score": "14",
      "winner": false,
      "usa": true
     }
