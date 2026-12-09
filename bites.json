@@ -1,61 +1,63 @@
 {
- "updated": "2026-12-09T21:33:53Z",
+ "updated": "2026-12-09T21:35:51Z",
  "latest": {
   "date": "2026-12-09",
-  "title": "Alexandria Ocasio-Cortez Chooses Senate Run Over a 2028 White House Bid",
+  "title": "Ocasio-Cortez Chose the Senate, Days After Chuck Schumer Said He's Retiring",
   "body": [
-   "New York Rep. Alexandria Ocasio-Cortez has decided to forgo a presidential campaign and run for Senate instead, the Chicago Tribune reported. The paper said the move leaves the Democratic nominating contest with a wide-open progressive lane.",
-   "The New York City Democratic Socialists of America issued a statement expressing disappointment while pledging support, the Baltimore Sun reported. \"While we were hoping she'd run for president, we are confident she will fight alongside us to defeat fascism in the White House,\" the group said.",
-   "The Tribune noted that her decision means one less woman in a 2028 field that was already overwhelmingly male. That comes as a record number of women serve as governors and in Congress. \"It is striking to me how few women are mentioned. And the mentioning is important. It's powerful,\" said Debbie Walsh, director of the Center for American Women and Politics at Rutgers University.",
-   "On the Republican side, Nikki Haley, President Donald Trump's strongest 2024 rival, has also ruled out another run. Haley said it's \"not going to be me,\" according to the Tribune.",
-   "The paper said the Republican field could include Vice President JD Vance, Secretary of State Marco Rubio, Texas Sen. Ted Cruz, Florida Gov. Ron DeSantis, Georgia's Brian Kemp and former Virginia Gov. Glenn Youngkin. On the Democratic side, it said, a slew of male governors have been jockeying for attention."
+   "Alexandria Ocasio-Cortez announced Tuesday that she will run for U.S. Senate in 2028. She did it in a short social media video filmed at a restaurant in her Jackson Heights, Queens, district, just days after Sen. Chuck Schumer announced his plans to retire.",
+   "\"I want every New Yorker, from the Bronx to Buffalo and beyond, to know that I do not take a single measure of support for granted,\" the New York Democrat said. She recalled her start eight years ago: a 28-year-old first-time candidate and Democratic socialist who unseated a senior incumbent Democrat. Politico reported that more than a dozen Democrats told it she has the right of first refusal for the now-open seat.",
+   "Journalist Rebecca Traister, who has covered Ocasio-Cortez, told NPR that the very fact it was big news that a 37-year-old unmarried Latina leftist was not running for president was \"gobsmacking.\" That would not have been true 20 years ago, she said, when she first began covering women running for the presidency.",
+   "Meanwhile, another Democrat is weighing a 2028 presidential run. Rep. Ro Khanna of California told CBS News' Robert Costa on Wednesday at the National Press Club: \"I will make a personal decision over the Christmas holiday, and I will announce what I decided sometime next year.\" Asked about announcing by the end of January 2027, he said, \"Yes, I think that's good.\" Fox News also reported that Khanna signaled he is open to altering certain constitutional requirements in favor of immigrants."
   ],
   "sources": [
    {
-    "name": "Chicago Tribune: As women like Alexandria Ocasio-Cortez pass on running for president, the 2028 field may b",
-    "url": "https://www.chicagotribune.com/2026/12/09/2028-presidential-field-male/"
+    "name": "NPR: How AOC 'exploded the possibility' of who can be in politics",
+    "url": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics"
    },
    {
-    "name": "Baltimore Sun: How does Ocasio-Cortez\u2019s Senate decision reshape 2028 presidential race?",
-    "url": "https://www.baltimoresun.com/2026/12/09/how-does-ocasio-cortezs-senate-decision-reshape-2028-presidential-race/"
+    "name": "NPR: Alexandria Ocasio-Cortez announces plans for 2028 Senate bid",
+    "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid"
+   },
+   {
+    "name": "Politico: \u2018Senator AOC\u2019: Chuck Schumer's retirement avoids a brewing 2028 challenge",
+    "url": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068"
+   },
+   {
+    "name": "Fox News: Khanna teases presidential run, \u2018open\u2019 to amending presidential birth requirement",
+    "url": "https://www.foxnews.com/politics/khanna-teases-presidential-run-open-amending-presidential-birth-requirement"
    }
   ],
-  "script": [
-   "Alexandria Ocasio-Cortez won't run for president in 2028. The New York congresswoman has decided to run for Senate instead, the Chicago Tribune reported.",
-   "The paper said her move leaves the Democratic contest with a wide-open progressive lane. The New York City Democratic Socialists of America said it was disappointed, but pledged its support.",
-   "The Tribune also noted that her decision means one less woman in a 2028 field that was already overwhelmingly male. Debbie Walsh, director of the Center for American Women and Politics at Rutgers University, said it's striking how few women are mentioned.",
-   "On the Republican side, Nikki Haley, who was Donald Trump's strongest 2024 rival, has also ruled out another run. Haley said it's \"not going to be me.\"",
-   "The Tribune said the Republican field could include JD Vance, Marco Rubio, Ted Cruz, Ron DeSantis, Brian Kemp and Glenn Youngkin. On the Democratic side, it said a slew of male governors have been jockeying for attention."
-  ]
+  "script": null
  },
  "archive": [
   {
    "date": "2026-12-09",
-   "title": "Alexandria Ocasio-Cortez Chooses Senate Run Over a 2028 White House Bid",
+   "title": "Ocasio-Cortez Chose the Senate, Days After Chuck Schumer Said He's Retiring",
    "body": [
-    "New York Rep. Alexandria Ocasio-Cortez has decided to forgo a presidential campaign and run for Senate instead, the Chicago Tribune reported. The paper said the move leaves the Democratic nominating contest with a wide-open progressive lane.",
-    "The New York City Democratic Socialists of America issued a statement expressing disappointment while pledging support, the Baltimore Sun reported. \"While we were hoping she'd run for president, we are confident she will fight alongside us to defeat fascism in the White House,\" the group said.",
-    "The Tribune noted that her decision means one less woman in a 2028 field that was already overwhelmingly male. That comes as a record number of women serve as governors and in Congress. \"It is striking to me how few women are mentioned. And the mentioning is important. It's powerful,\" said Debbie Walsh, director of the Center for American Women and Politics at Rutgers University.",
-    "On the Republican side, Nikki Haley, President Donald Trump's strongest 2024 rival, has also ruled out another run. Haley said it's \"not going to be me,\" according to the Tribune.",
-    "The paper said the Republican field could include Vice President JD Vance, Secretary of State Marco Rubio, Texas Sen. Ted Cruz, Florida Gov. Ron DeSantis, Georgia's Brian Kemp and former Virginia Gov. Glenn Youngkin. On the Democratic side, it said, a slew of male governors have been jockeying for attention."
+    "Alexandria Ocasio-Cortez announced Tuesday that she will run for U.S. Senate in 2028. She did it in a short social media video filmed at a restaurant in her Jackson Heights, Queens, district, just days after Sen. Chuck Schumer announced his plans to retire.",
+    "\"I want every New Yorker, from the Bronx to Buffalo and beyond, to know that I do not take a single measure of support for granted,\" the New York Democrat said. She recalled her start eight years ago: a 28-year-old first-time candidate and Democratic socialist who unseated a senior incumbent Democrat. Politico reported that more than a dozen Democrats told it she has the right of first refusal for the now-open seat.",
+    "Journalist Rebecca Traister, who has covered Ocasio-Cortez, told NPR that the very fact it was big news that a 37-year-old unmarried Latina leftist was not running for president was \"gobsmacking.\" That would not have been true 20 years ago, she said, when she first began covering women running for the presidency.",
+    "Meanwhile, another Democrat is weighing a 2028 presidential run. Rep. Ro Khanna of California told CBS News' Robert Costa on Wednesday at the National Press Club: \"I will make a personal decision over the Christmas holiday, and I will announce what I decided sometime next year.\" Asked about announcing by the end of January 2027, he said, \"Yes, I think that's good.\" Fox News also reported that Khanna signaled he is open to altering certain constitutional requirements in favor of immigrants."
    ],
    "sources": [
     {
-     "name": "Chicago Tribune: As women like Alexandria Ocasio-Cortez pass on running for president, the 2028 field may b",
-     "url": "https://www.chicagotribune.com/2026/12/09/2028-presidential-field-male/"
+     "name": "NPR: How AOC 'exploded the possibility' of who can be in politics",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6069485/how-aoc-exploded-the-possibility-of-who-can-be-in-politics"
     },
     {
-     "name": "Baltimore Sun: How does Ocasio-Cortez\u2019s Senate decision reshape 2028 presidential race?",
-     "url": "https://www.baltimoresun.com/2026/12/09/how-does-ocasio-cortezs-senate-decision-reshape-2028-presidential-race/"
+     "name": "NPR: Alexandria Ocasio-Cortez announces plans for 2028 Senate bid",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6069461/alexandria-ocasio-cortez-announces-plans-for-2028-senate-bid"
+    },
+    {
+     "name": "Politico: \u2018Senator AOC\u2019: Chuck Schumer's retirement avoids a brewing 2028 challenge",
+     "url": "https://www.politico.com/news/2026/12/06/aoc-senate-2028-01195068"
+    },
+    {
+     "name": "Fox News: Khanna teases presidential run, \u2018open\u2019 to amending presidential birth requirement",
+     "url": "https://www.foxnews.com/politics/khanna-teases-presidential-run-open-amending-presidential-birth-requirement"
     }
    ],
-   "script": [
-    "Alexandria Ocasio-Cortez won't run for president in 2028. The New York congresswoman has decided to run for Senate instead, the Chicago Tribune reported.",
-    "The paper said her move leaves the Democratic contest with a wide-open progressive lane. The New York City Democratic Socialists of America said it was disappointed, but pledged its support.",
-    "The Tribune also noted that her decision means one less woman in a 2028 field that was already overwhelmingly male. Debbie Walsh, director of the Center for American Women and Politics at Rutgers University, said it's striking how few women are mentioned.",
-    "On the Republican side, Nikki Haley, who was Donald Trump's strongest 2024 rival, has also ruled out another run. Haley said it's \"not going to be me.\"",
-    "The Tribune said the Republican field could include JD Vance, Marco Rubio, Ted Cruz, Ron DeSantis, Brian Kemp and Glenn Youngkin. On the Democratic side, it said a slew of male governors have been jockeying for attention."
-   ]
+   "script": null
   },
   {
    "date": "2026-12-08",
