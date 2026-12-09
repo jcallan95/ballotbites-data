@@ -33,8 +33,8 @@ def resolve(u):
     try:
         from googlenewsdecoder import gnewsdecoder
         r = gnewsdecoder(u, interval=1)
-        if r.get("status") and r.get("decoded_url"): return r["decoded_url"]
-        print("decode status false:", str(r)[:160])
+        if r.get("decoded_url") and (r.get("success") or r.get("status")): return r["decoded_url"]
+        print("decode failed:", str(r)[:120])
     except Exception as e: print("resolve fail", str(e)[:80], file=sys.stderr)
     return u
 def page_text(u, limit=1600):
