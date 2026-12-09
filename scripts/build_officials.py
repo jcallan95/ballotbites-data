@@ -24,7 +24,7 @@ def congress():
         n = p["name"]
         out.append({"id": p["id"]["bioguide"], "name": n.get("official_full") or (n["first"] + " " + n["last"]), "last": n["last"], "party": PARTY.get(cur.get("party"), cur.get("party")),
                     "chamber": "senate" if cur["type"] == "sen" else "house", "state": cur["state"], "district": cur.get("district") if cur["type"] == "rep" else None,
-                    "class": cur.get("class"), "termStart": str(cur["start"]), "termEnd": str(cur["end"]), "sinceChamber": str(first_chamber), "sinceCongress": str(first_any), "url": cur.get("url", "")})
+                    "class": cur.get("class"), "termStart": str(cur["start"]), "termEnd": str(cur["end"]), "sinceChamber": str(first_chamber), "sinceCongress": str(first_any), "born": str((p.get("bio") or {}).get("birthday") or ""), "url": cur.get("url", "")})
     return out
 STATES = {"Alabama":"AL","Alaska":"AK","Arizona":"AZ","Arkansas":"AR","California":"CA","Colorado":"CO","Connecticut":"CT","Delaware":"DE","Florida":"FL","Georgia":"GA","Hawaii":"HI","Idaho":"ID","Illinois":"IL","Indiana":"IN","Iowa":"IA","Kansas":"KS","Kentucky":"KY","Louisiana":"LA","Maine":"ME","Maryland":"MD","Massachusetts":"MA","Michigan":"MI","Minnesota":"MN","Mississippi":"MS","Missouri":"MO","Montana":"MT","Nebraska":"NE","Nevada":"NV","New Hampshire":"NH","New Jersey":"NJ","New Mexico":"NM","New York":"NY","North Carolina":"NC","North Dakota":"ND","Ohio":"OH","Oklahoma":"OK","Oregon":"OR","Pennsylvania":"PA","Rhode Island":"RI","South Carolina":"SC","South Dakota":"SD","Tennessee":"TN","Texas":"TX","Utah":"UT","Vermont":"VT","Virginia":"VA","Washington":"WA","West Virginia":"WV","Wisconsin":"WI","Wyoming":"WY"}
 def clean(s):
