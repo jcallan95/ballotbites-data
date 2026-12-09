@@ -1,12 +1,21 @@
 {
- "note": "Add newest first. YouTube: {id}. X post: {type:'x', url}. candidate = slug from people.json (leave empty for a site-wide video). Whole videos only, embedded from the original source.",
+ "note": "Newest first, maximum five. X post: {type:'x', url}. YouTube: {id}. candidate = slug from people.json (empty for site-wide). 'added' = ISO time added; the list is sorted by it and trimmed to the 5 most recent.",
  "videos": [
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130799394832412929",
+   "candidate": "j-d-vance",
+   "title": "",
+   "date": "2026-12-09",
+   "added": "2026-12-09T23:04:26Z"
+  },
   {
    "type": "x",
    "url": "https://x.com/BallotBites/status/2130784280821297520",
    "candidate": "jon-ossoff",
    "title": "",
-   "date": "2026-12-09"
+   "date": "2026-12-09",
+   "added": "2026-12-09T21:00:00Z"
   }
  ]
 }
