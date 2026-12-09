@@ -1,42 +1,94 @@
 {
- "updated": "2026-12-08T21:15:35Z",
+ "updated": "2026-12-09T09:01:01Z",
  "latest": {
-  "date": "2026-12-08",
-  "title": "AOC says Senate, not president, in 2028. Here's what was reported.",
+  "date": "2026-12-09",
+  "title": "AOC picks a Senate run over 2028. Here's who else is in the news.",
   "body": [
-   "A big name just picked a different path. Rep. Alexandria Ocasio-Cortez, a New York Democrat, announced a 2028 Senate campaign to replace Schumer, PBS reported. The 19th News reported she is passing on a presidential run. Reuters reported the move is reshaping the Democrats' 2028 presidential field.",
-   "The Hill reported that Democrats are bracing for a huge presidential field, and it listed 30 people who could run. Yahoo reported on who is lining up and how they rank in the polls. Reuters also published a factbox on Democrats emerging as potential candidates.",
-   "The New York Times reported on a feud between Beshear and Pritzker, as 2028 presidential fights begin. The headline did not say what the feud is about. The Washington Post published an analysis noting that Democrats last had a nominee who was a governor in 1996. It asked what might happen in 2028.",
-   "What to watch: according to the Council on Foreign Relations, the first 2028 Democratic presidential primary debate is six months away."
+   "One big name just picked a different race. Rep. Alexandria Ocasio-Cortez announced a Senate campaign to replace Schumer, PBS reported. The 19th News reported she is passing on a presidential run.",
+   "Reuters reported that her decision is reshaping the Democratic field for 2028. Several outlets, including NBC News and CNN, have run stories on what her choice means. So other names are in the conversation now.",
+   "The Hill reported that Fetterman said Ossoff would be \"crazy not to run\" for president. That came after Ocasio-Cortez opted for the Senate bid, according to The Hill. The Hill also reported that El-Sayed, responding to 2028 White House chatter, said: \"I don't want that.\"",
+   "The New York Times reported a feud between Beshear and Pritzker as 2028 presidential fights begin. The headline gives no details on what it is about, so we will leave it there.",
+   "What to watch: the Council on Foreign Relations says the first 2028 Democratic primary debate is six months away."
   ],
   "sources": [
    {
-    "name": "Yahoo: 2028 election: As AOC exits, who's lining up to run for president \u2014 and how do they rank i",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOczI3OGRIZnVmMnRzdXVtMFljTjgzN1NMSno5V1R6OTY1WFFVd0pHM292RlBGVElkMlpxZzdaWklWeTgyZkJpdEkwc05fNEs0d2VOamtKQkF1RTcydk5qeDVFMU9hR0ZuaUtuQ0ltSlhxT2xhNnc0ZUZoMEJpXzF1aHpnNUN4dDZPU211R2xJN2NhTXQ2OTZqM3hGT3RRRURMYVlCVEgwLUhHXy1vVG0xOEJJRjA3UndoOU43VWpZM3NHV0NyeFYtSFdkUzc2cjctM3g3X1hxdmVfejQ?oc=5"
-   },
-   {
-    "name": "The Hill: Democrats brace for huge presidential field. Here\u2019s 30 who could run",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0dMbDRmbks3QW1mM2I5RnU5TVFtZk42eUVwTFlwQWxSOW16clpkSWhuc0RVdkFzdWVaWURtMDRFV1dQRWl6djQzX2ctaFE4QzJ5T05ENVpUQ1BOQS1GbkhDeU1JQTNCU2h4OHl5VzZYRXZLWDBMc0RvcENUdVdxMmJHYUxyWmNNZmZLNGpoNGg?oc=5"
-   },
-   {
     "name": "Council on Foreign Relations: The First 2028 Democratic Presidential Primary Debate Is Six Months Away",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXVEVzZaN1dNaDBqMGU0bnVZR1RpczFMYTdxMkJHNkNCdnQwdlZmN3g5VGVIT2RVY2d1dDdGZU9tYklWaHAxMUlqRmdYV3VxR1BSbmJORzlnZTF5cDJxbU9BNlRzdklGTEd5OFJyc3ZLa1pmbl9fOFhwT2lud0dNaVRvQ1pEYmdORGZYb3JhaWRfajJCNWMzS1Q1MWZtRVFjbzY0?oc=5"
+   },
+   {
+    "name": "The New York Times: Beshear and Pritzker Ignite a Feud, as 2028 Presidential Fights Begin",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSmc0ZVJ3UXNPVDZIdEFtRTJyemdwSU53TEIyZjdjQkpxYVNDOU1ZaDNPX0xJZXRldXUzSlFHQnk3OXB3eF8wT2NwSlU5RnVSUWp2YVpKaEVXMGUtRFlDQm45blRKaUk3T3pmaTBpdHVkVGdYSG5hdG9aLWNVN1BieXdXX2FYRE45Ykp6ZlZwU1UyZ0hMQjdHSlE1SVZFdlFaQUZrTHBETWJIMlE?oc=5"
+   },
+   {
+    "name": "The Hill: Fetterman: Ossoff \u2018crazy not to run\u2019 for president after Ocasio-Cortez opts for 2028 Senat",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOG4xQURIdnFvRkh4djVIaDdwUlZEYV9jcTd5UWpXVXlsY2ZiUVcxdjlDUnZqVXJYRVdMbXhBRzdEZHhrYW94TFczUWhXVWFJU3VRVE80ekFTRUdfVnV0WkE5UzlRd0t5eDUxSmhzbTZhYXVreHhuVy11b01iclBnRy1zM3BDMDhrZnctalljZ9IBlAFBVV95cUxNbm5xVGF6UWJlRnh3bTNERkdxUzg0UzZ3OXZLaERzUzl4S284Q2VpWnFWN0NJTU5qdlZ1RmdFUVdZVFpmeC1jM2NES2dRaWthUVFCOUhUSHdOOEE0N3pjZWFvRm9XTm82bUo4TURZOGFqMjdFcGVhY1dZX1RNVE9EcWpwRWZKbGFBVzNmNl9uT21CQnhv?oc=5"
    },
    {
     "name": "Reuters: Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTBycWQxcmw4cmdRZXdqM2pNSUlGbzcxVE0wSnFBSE5ZOWRFRFQ3Qi1RbkRHei04VXF3NnROSExEMUxVTk15VWtoY1A3ZVMxX1RVM19zNkppMWptbXAwb0U4Umh0U3JPWlVQcFhYUHJTaHZWOVFBdVNKMGN3cWVmUE9FVHZRVnZjNUpKcnZXR2E5UFU3eFE?oc=5"
    },
    {
-    "name": "PBS: Ocasio-Cortez announces 2028 Senate campaign to replace Schumer",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeUZjcWdHYU1nbFhmOXJEaTVaN2N5eU1VNVZkajNkb3lCMjV3Vm5yVkRDWXNCWFRvc19zSl9hSEI5eFItZEEyYkNRUXVtc0lsNmZaZmNOeUdwLXg5MklhOWdVUGNEME14ZXZKSVdlUWprb2ZRS1IweWl0dHBBSHJjSUZ2UGthUUpQakFUYVdSNzFFMVZuQm1XVk1FMG9NdzZ6ZzFkLWxnakbSAagBQVVfeXFMUHlGY3FnR2FNZ2xYZjlyRGk1WjdjeXlNVTVWZGozZG95QjI1d1ZuclZEQ1lzQlhUb3Nfc0pfYUhCOXhSLWRBMmJDUVF1bXNJbDZmWmZjTnlHcC14OTJJYTlnVVBjRDBNeGV2SklXZVFqa29mUUtSMHlpdHRwQUhyY0lGdlBrYVFKUGpBVGFXUjcxRTFWbkJtV1ZNRTBvTXc2emcxZC1sZ2pG?oc=5"
+    "name": "The Hill: El-Sayed shuts down 2028 White House chatter: \u2018I don\u2019t want that\u2019",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1BuaVNEUDdmb0FMQ3FfOE1NYjhTX0VhNGc2dG51bUgwcGYwUzlYMzJuc3ViZDVQSGUtS1hUQ1hFMzFaYUdic1owaHNfRHlNZG9BZ3hZWGprdW5mNEtBUUlpZHZzbFFwTVJTUm5oODJLc0psMDB0MFBobVQ0dVRZb3Y4c1VJTWhkSHc4UFdjaGUxYmt6RmR4TUcxbUlyb0RGY1FfRTIxM3lIN05H0gGyAUFVX3lxTFBzQlVVam9RWk1FY050dkhIdGRYbTJfQmVtelA0Y2Vvb2w0bmI5eDkwci1fVkk1RkF5MEpTVFh5d3NOOWxPenNReU5VRVNoVTgzdWo3eDhaQ2p1VjNQUV9HNHNpVWI3em9fWlp0ZE1yd1RHbklSZmFPOXBxWGt6LU1JNFVGU24xaXlpQnpCYk1aNjItVDU4T3M4U3REblowc2xTdWQ2azhuUWgtVTJxdnowY0E?oc=5"
    },
    {
-    "name": "The Washington Post: Analysis | Democrats last had a nominee who was a governor in 1996. What about 2028?",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc1l4aWZmcG52YVVyUWl5a1U1RzZzV1hnTlRzWS1WSnBYMy1SanFtbTJvakNrV3RDbV96YXJGSjlXWWhSekE4TjRPZF9EUkdXd0U3TF9jel9QZGktTS1RRzNVaDh5U0ZWWVVfd3NVcmJXblE2UkZVMUJtejAwMzB4Rk43Wk5lVnZzTXppY3VBZ0RWblZIdEN6c2FxelJsSmxDeUNEUmtvT0ZsNDB5UjZQRHFHZTVDT0E?oc=5"
+    "name": "CNN: AOC\u2019s Senate bid has major implications for presidential hopefuls",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTFuWV9hbFRleTFrNFAtUS00UGQ0MlVia3ZYZTVXMlFvQzdnVkYtZFp5NjhETENGMVAyVjdGWGNpa1BvNUtxeWg0aS1PQUo3U01laktYLWR0MkVpaHRoSDJNaG9wXy15ZjNMTWtFLU5WQUhNeXV2aUNmck5UNTdIMVJNVQ?oc=5"
    }
+  ],
+  "script": [
+   "Is Alexandria Ocasio-Cortez skipping the 2028 presidential race? She's announced a Senate campaign instead.",
+   "Representative Ocasio-Cortez is running to replace Schumer, PBS reported. She's passing on a presidential run. Her decision is reshaping the Democratic field for 2028. Several outlets have run stories on what her choice means.",
+   "So other names are now in the conversation. The Hill reported that Fetterman said Ossoff would be \"crazy not to run\" for president. That came after Ocasio-Cortez chose the Senate bid. El-Sayed, responding to White House chatter, said, \"I don't want that.\"",
+   "There's also a reported feud between Beshear and Pritzker as 2028 presidential fights begin. The details haven't been made clear.",
+   "What to watch: the first 2028 Democratic primary debate is six months away."
   ]
  },
  "archive": [
+  {
+   "date": "2026-12-09",
+   "title": "AOC picks a Senate run over 2028. Here's who else is in the news.",
+   "body": [
+    "One big name just picked a different race. Rep. Alexandria Ocasio-Cortez announced a Senate campaign to replace Schumer, PBS reported. The 19th News reported she is passing on a presidential run.",
+    "Reuters reported that her decision is reshaping the Democratic field for 2028. Several outlets, including NBC News and CNN, have run stories on what her choice means. So other names are in the conversation now.",
+    "The Hill reported that Fetterman said Ossoff would be \"crazy not to run\" for president. That came after Ocasio-Cortez opted for the Senate bid, according to The Hill. The Hill also reported that El-Sayed, responding to 2028 White House chatter, said: \"I don't want that.\"",
+    "The New York Times reported a feud between Beshear and Pritzker as 2028 presidential fights begin. The headline gives no details on what it is about, so we will leave it there.",
+    "What to watch: the Council on Foreign Relations says the first 2028 Democratic primary debate is six months away."
+   ],
+   "sources": [
+    {
+     "name": "Council on Foreign Relations: The First 2028 Democratic Presidential Primary Debate Is Six Months Away",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWXVEVzZaN1dNaDBqMGU0bnVZR1RpczFMYTdxMkJHNkNCdnQwdlZmN3g5VGVIT2RVY2d1dDdGZU9tYklWaHAxMUlqRmdYV3VxR1BSbmJORzlnZTF5cDJxbU9BNlRzdklGTEd5OFJyc3ZLa1pmbl9fOFhwT2lud0dNaVRvQ1pEYmdORGZYb3JhaWRfajJCNWMzS1Q1MWZtRVFjbzY0?oc=5"
+    },
+    {
+     "name": "The New York Times: Beshear and Pritzker Ignite a Feud, as 2028 Presidential Fights Begin",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSmc0ZVJ3UXNPVDZIdEFtRTJyemdwSU53TEIyZjdjQkpxYVNDOU1ZaDNPX0xJZXRldXUzSlFHQnk3OXB3eF8wT2NwSlU5RnVSUWp2YVpKaEVXMGUtRFlDQm45blRKaUk3T3pmaTBpdHVkVGdYSG5hdG9aLWNVN1BieXdXX2FYRE45Ykp6ZlZwU1UyZ0hMQjdHSlE1SVZFdlFaQUZrTHBETWJIMlE?oc=5"
+    },
+    {
+     "name": "The Hill: Fetterman: Ossoff \u2018crazy not to run\u2019 for president after Ocasio-Cortez opts for 2028 Senat",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOG4xQURIdnFvRkh4djVIaDdwUlZEYV9jcTd5UWpXVXlsY2ZiUVcxdjlDUnZqVXJYRVdMbXhBRzdEZHhrYW94TFczUWhXVWFJU3VRVE80ekFTRUdfVnV0WkE5UzlRd0t5eDUxSmhzbTZhYXVreHhuVy11b01iclBnRy1zM3BDMDhrZnctalljZ9IBlAFBVV95cUxNbm5xVGF6UWJlRnh3bTNERkdxUzg0UzZ3OXZLaERzUzl4S284Q2VpWnFWN0NJTU5qdlZ1RmdFUVdZVFpmeC1jM2NES2dRaWthUVFCOUhUSHdOOEE0N3pjZWFvRm9XTm82bUo4TURZOGFqMjdFcGVhY1dZX1RNVE9EcWpwRWZKbGFBVzNmNl9uT21CQnhv?oc=5"
+    },
+    {
+     "name": "Reuters: Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTBycWQxcmw4cmdRZXdqM2pNSUlGbzcxVE0wSnFBSE5ZOWRFRFQ3Qi1RbkRHei04VXF3NnROSExEMUxVTk15VWtoY1A3ZVMxX1RVM19zNkppMWptbXAwb0U4Umh0U3JPWlVQcFhYUHJTaHZWOVFBdVNKMGN3cWVmUE9FVHZRVnZjNUpKcnZXR2E5UFU3eFE?oc=5"
+    },
+    {
+     "name": "The Hill: El-Sayed shuts down 2028 White House chatter: \u2018I don\u2019t want that\u2019",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU1BuaVNEUDdmb0FMQ3FfOE1NYjhTX0VhNGc2dG51bUgwcGYwUzlYMzJuc3ViZDVQSGUtS1hUQ1hFMzFaYUdic1owaHNfRHlNZG9BZ3hZWGprdW5mNEtBUUlpZHZzbFFwTVJTUm5oODJLc0psMDB0MFBobVQ0dVRZb3Y4c1VJTWhkSHc4UFdjaGUxYmt6RmR4TUcxbUlyb0RGY1FfRTIxM3lIN05H0gGyAUFVX3lxTFBzQlVVam9RWk1FY050dkhIdGRYbTJfQmVtelA0Y2Vvb2w0bmI5eDkwci1fVkk1RkF5MEpTVFh5d3NOOWxPenNReU5VRVNoVTgzdWo3eDhaQ2p1VjNQUV9HNHNpVWI3em9fWlp0ZE1yd1RHbklSZmFPOXBxWGt6LU1JNFVGU24xaXlpQnpCYk1aNjItVDU4T3M4U3REblowc2xTdWQ2azhuUWgtVTJxdnowY0E?oc=5"
+    },
+    {
+     "name": "CNN: AOC\u2019s Senate bid has major implications for presidential hopefuls",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWTFuWV9hbFRleTFrNFAtUS00UGQ0MlVia3ZYZTVXMlFvQzdnVkYtZFp5NjhETENGMVAyVjdGWGNpa1BvNUtxeWg0aS1PQUo3U01laktYLWR0MkVpaHRoSDJNaG9wXy15ZjNMTWtFLU5WQUhNeXV2aUNmck5UNTdIMVJNVQ?oc=5"
+    }
+   ],
+   "script": [
+    "Is Alexandria Ocasio-Cortez skipping the 2028 presidential race? She's announced a Senate campaign instead.",
+    "Representative Ocasio-Cortez is running to replace Schumer, PBS reported. She's passing on a presidential run. Her decision is reshaping the Democratic field for 2028. Several outlets have run stories on what her choice means.",
+    "So other names are now in the conversation. The Hill reported that Fetterman said Ossoff would be \"crazy not to run\" for president. That came after Ocasio-Cortez chose the Senate bid. El-Sayed, responding to White House chatter, said, \"I don't want that.\"",
+    "There's also a reported feud between Beshear and Pritzker as 2028 presidential fights begin. The details haven't been made clear.",
+    "What to watch: the first 2028 Democratic primary debate is six months away."
+   ]
+  },
   {
    "date": "2026-12-08",
    "title": "AOC says Senate, not president, in 2028. Here's what was reported.",
