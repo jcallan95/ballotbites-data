@@ -1,42 +1,60 @@
 {
- "updated": "2026-12-09T21:32:22Z",
+ "updated": "2026-12-09T21:33:53Z",
  "latest": {
   "date": "2026-12-09",
-  "title": "Candidate spotlight: Kamala Harris",
+  "title": "Alexandria Ocasio-Cortez Chooses Senate Run Over a 2028 White House Bid",
   "body": [
-   "Kamala Harris is a Democrat who served as the 49th Vice President of the United States from 2021 to 2025. Born in Oakland, California, she graduated from Howard University and UC Hastings College of the Law and began her career as a prosecutor. She was San Francisco\u2019s district attorney, California\u2019s attorney general from 2011 to 2017, and a U.S. senator from 2017 to 2021, and she was the Democratic nominee for president in 2024.",
-   "On energy and climate: Introduced 10 bills on this issue in the 115th-116th Congresses, including the Climate Equity Act of 2020 and the Environmental Justice For All Act.",
-   "On foreign policy: Voted Yea in 2018 on a resolution to remove U.S. forces from unauthorized hostilities in Yemen."
+   "New York Rep. Alexandria Ocasio-Cortez has decided to forgo a presidential campaign and run for Senate instead, the Chicago Tribune reported. The paper said the move leaves the Democratic nominating contest with a wide-open progressive lane.",
+   "The New York City Democratic Socialists of America issued a statement expressing disappointment while pledging support, the Baltimore Sun reported. \"While we were hoping she'd run for president, we are confident she will fight alongside us to defeat fascism in the White House,\" the group said.",
+   "The Tribune noted that her decision means one less woman in a 2028 field that was already overwhelmingly male. That comes as a record number of women serve as governors and in Congress. \"It is striking to me how few women are mentioned. And the mentioning is important. It's powerful,\" said Debbie Walsh, director of the Center for American Women and Politics at Rutgers University.",
+   "On the Republican side, Nikki Haley, President Donald Trump's strongest 2024 rival, has also ruled out another run. Haley said it's \"not going to be me,\" according to the Tribune.",
+   "The paper said the Republican field could include Vice President JD Vance, Secretary of State Marco Rubio, Texas Sen. Ted Cruz, Florida Gov. Ron DeSantis, Georgia's Brian Kemp and former Virginia Gov. Glenn Youngkin. On the Democratic side, it said, a slew of male governors have been jockeying for attention."
   ],
   "sources": [
    {
-    "name": "Congress.gov (Library of Congress): S. 4513: Climate Equity Act of 2020",
-    "url": "https://www.congress.gov/bill/116th-congress/senate-bill/4513"
+    "name": "Chicago Tribune: As women like Alexandria Ocasio-Cortez pass on running for president, the 2028 field may b",
+    "url": "https://www.chicagotribune.com/2026/12/09/2028-presidential-field-male/"
    },
    {
-    "name": "U.S. Senate: Roll Call Vote 266, S.J.Res. 54",
-    "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00266.htm"
+    "name": "Baltimore Sun: How does Ocasio-Cortez\u2019s Senate decision reshape 2028 presidential race?",
+    "url": "https://www.baltimoresun.com/2026/12/09/how-does-ocasio-cortezs-senate-decision-reshape-2028-presidential-race/"
    }
+  ],
+  "script": [
+   "Alexandria Ocasio-Cortez won't run for president in 2028. The New York congresswoman has decided to run for Senate instead, the Chicago Tribune reported.",
+   "The paper said her move leaves the Democratic contest with a wide-open progressive lane. The New York City Democratic Socialists of America said it was disappointed, but pledged its support.",
+   "The Tribune also noted that her decision means one less woman in a 2028 field that was already overwhelmingly male. Debbie Walsh, director of the Center for American Women and Politics at Rutgers University, said it's striking how few women are mentioned.",
+   "On the Republican side, Nikki Haley, who was Donald Trump's strongest 2024 rival, has also ruled out another run. Haley said it's \"not going to be me.\"",
+   "The Tribune said the Republican field could include JD Vance, Marco Rubio, Ted Cruz, Ron DeSantis, Brian Kemp and Glenn Youngkin. On the Democratic side, it said a slew of male governors have been jockeying for attention."
   ]
  },
  "archive": [
   {
    "date": "2026-12-09",
-   "title": "Candidate spotlight: Kamala Harris",
+   "title": "Alexandria Ocasio-Cortez Chooses Senate Run Over a 2028 White House Bid",
    "body": [
-    "Kamala Harris is a Democrat who served as the 49th Vice President of the United States from 2021 to 2025. Born in Oakland, California, she graduated from Howard University and UC Hastings College of the Law and began her career as a prosecutor. She was San Francisco\u2019s district attorney, California\u2019s attorney general from 2011 to 2017, and a U.S. senator from 2017 to 2021, and she was the Democratic nominee for president in 2024.",
-    "On energy and climate: Introduced 10 bills on this issue in the 115th-116th Congresses, including the Climate Equity Act of 2020 and the Environmental Justice For All Act.",
-    "On foreign policy: Voted Yea in 2018 on a resolution to remove U.S. forces from unauthorized hostilities in Yemen."
+    "New York Rep. Alexandria Ocasio-Cortez has decided to forgo a presidential campaign and run for Senate instead, the Chicago Tribune reported. The paper said the move leaves the Democratic nominating contest with a wide-open progressive lane.",
+    "The New York City Democratic Socialists of America issued a statement expressing disappointment while pledging support, the Baltimore Sun reported. \"While we were hoping she'd run for president, we are confident she will fight alongside us to defeat fascism in the White House,\" the group said.",
+    "The Tribune noted that her decision means one less woman in a 2028 field that was already overwhelmingly male. That comes as a record number of women serve as governors and in Congress. \"It is striking to me how few women are mentioned. And the mentioning is important. It's powerful,\" said Debbie Walsh, director of the Center for American Women and Politics at Rutgers University.",
+    "On the Republican side, Nikki Haley, President Donald Trump's strongest 2024 rival, has also ruled out another run. Haley said it's \"not going to be me,\" according to the Tribune.",
+    "The paper said the Republican field could include Vice President JD Vance, Secretary of State Marco Rubio, Texas Sen. Ted Cruz, Florida Gov. Ron DeSantis, Georgia's Brian Kemp and former Virginia Gov. Glenn Youngkin. On the Democratic side, it said, a slew of male governors have been jockeying for attention."
    ],
    "sources": [
     {
-     "name": "Congress.gov (Library of Congress): S. 4513: Climate Equity Act of 2020",
-     "url": "https://www.congress.gov/bill/116th-congress/senate-bill/4513"
+     "name": "Chicago Tribune: As women like Alexandria Ocasio-Cortez pass on running for president, the 2028 field may b",
+     "url": "https://www.chicagotribune.com/2026/12/09/2028-presidential-field-male/"
     },
     {
-     "name": "U.S. Senate: Roll Call Vote 266, S.J.Res. 54",
-     "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1152/vote_115_2_00266.htm"
+     "name": "Baltimore Sun: How does Ocasio-Cortez\u2019s Senate decision reshape 2028 presidential race?",
+     "url": "https://www.baltimoresun.com/2026/12/09/how-does-ocasio-cortezs-senate-decision-reshape-2028-presidential-race/"
     }
+   ],
+   "script": [
+    "Alexandria Ocasio-Cortez won't run for president in 2028. The New York congresswoman has decided to run for Senate instead, the Chicago Tribune reported.",
+    "The paper said her move leaves the Democratic contest with a wide-open progressive lane. The New York City Democratic Socialists of America said it was disappointed, but pledged its support.",
+    "The Tribune also noted that her decision means one less woman in a 2028 field that was already overwhelmingly male. Debbie Walsh, director of the Center for American Women and Politics at Rutgers University, said it's striking how few women are mentioned.",
+    "On the Republican side, Nikki Haley, who was Donald Trump's strongest 2024 rival, has also ruled out another run. Haley said it's \"not going to be me.\"",
+    "The Tribune said the Republican field could include JD Vance, Marco Rubio, Ted Cruz, Ron DeSantis, Brian Kemp and Glenn Youngkin. On the Democratic side, it said a slew of male governors have been jockeying for attention."
    ]
   },
   {
