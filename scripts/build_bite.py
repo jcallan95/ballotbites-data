@@ -51,26 +51,50 @@ def candidate_index():
     for slug, p in people.items():
         nm = p["name"]; idx.append((nm, nm.split()[-1], p.get("party", "")))
     return idx
+
+FEEDS = [("NPR", "https://feeds.npr.org/1014/rss.xml"), ("PBS NewsHour", "https://www.pbs.org/newshour/feeds/rss/politics"), ("Politico", "https://rss.politico.com/politics-news.xml"),
+         ("Fox News", "https://moxie.foxnews.com/google-publisher/politics.xml"), ("CBS News", "https://www.cbsnews.com/latest/rss/politics"), ("ABC News", "https://abcnews.go.com/abcnews/politicsheadlines"),
+         ("The Guardian", "https://www.theguardian.com/us-news/us-politics/rss"), ("New York Post", "https://nypost.com/politics/feed/"), ("Washington Examiner", "https://www.washingtonexaminer.com/feed"),
+         ("The Hill", "https://thehill.com/homenews/feed/"), ("Newsweek", "https://www.newsweek.com/rss"), ("Deseret News", "https://www.deseret.com/feeds/politics.xml")]
+def strip_html(x): return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<!\[CDATA\[|\]\]>", "", x or ""))).strip()
+def direct_items():
+    """Items from outlets' own political feeds that name a 2028 candidate (title + their summary)."""
+    idx = candidate_index(); out = []
+    for outlet, u in FEEDS:
+        try: root = ET.fromstring(http(u, timeout=25))
+        except Exception as e: print("feed fail", outlet, str(e)[:60]); continue
+        n = 0
+        for it in root.iter("item"):
+            title = strip_html(it.findtext("title")); desc = strip_html(it.findtext("description"))
+            link = (it.findtext("link") or "").strip(); blob = title + " " + desc
+            hit = next(((nm, party) for nm, last, party in idx if nm in blob or (len(last) > 4 and re.search(r"\b%s\b" % re.escape(last), blob))), None)
+            if not hit or "2028" not in blob and not re.search(r"president|campaign|senate|governor|run for", blob, re.I): continue
+            out.append({"title": title, "outlet": outlet, "url": link, "desc": desc, "party": hit[1]}); n += 1
+            if n >= 4: break
+    print("direct feed items:", len(out)); return out
 def enrich(hl, want=9):
     """Pick stories that name a 2028 candidate, alternate parties, and pull the article text for each."""
     idx = candidate_index(); picked = {"Democratic": [], "Republican": [], "Other": []}
+    for h in direct_items():
+        picked.get(h["party"], picked["Other"]).append(h)
     for h in hl:
         for nm, last, party in idx:
             if nm in h["title"] or (len(last) > 4 and re.search(r"\b%s\b" % re.escape(last), h["title"])):
                 picked.get(party, picked["Other"]).append(h); break
     order, i = [], 0
     pools = [picked["Democratic"], picked["Republican"], picked["Other"]]
-    while len(order) < want * 2 and any(pools):
+    while len(order) < want * 3 and any(pools):
         for p in pools:
             if p: order.append(p.pop(0))
         i += 1
     out = []
     for h in order:
         if len(out) >= want: break
-        real = resolve(h["url"]); txt = page_text(real)
+        real = h["url"] if h.get("desc") is not None else resolve(h["url"]); txt = page_text(real)
+        if len(txt) < 350 and h.get("desc") and len(h["desc"]) >= 120: txt = h["desc"]
         print("story:", h["outlet"], "|", urllib.parse.urlparse(real).netloc, "| chars", len(txt))
-        if len(txt) < 350: continue
-        out.append(dict(h, url=real, text=txt))
+        if len(txt) < 120: continue
+        out.append({"title": h["title"], "outlet": h["outlet"], "url": real, "text": txt})
     print("stories with article text:", len(out), "of", len(order))
     return out
 def claude(system, user, max_tokens=4000):
