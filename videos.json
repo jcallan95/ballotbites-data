@@ -1,0 +1,11 @@
+{
+ "note": "Add newest first. id = YouTube video id. candidate = slug from people.json. Whole videos only, embedded from the original channel.",
+ "videos": [
+  {
+   "id": "uN1AGpwMs1E",
+   "candidate": "jon-ossoff",
+   "title": "",
+   "date": "2026-12-09"
+  }
+ ]
+}
