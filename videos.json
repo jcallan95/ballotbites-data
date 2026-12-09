@@ -1,8 +1,9 @@
 {
- "note": "Add newest first. id = YouTube video id. candidate = slug from people.json. Whole videos only, embedded from the original channel.",
+ "note": "Add newest first. YouTube: {id}. X post: {type:'x', url}. candidate = slug from people.json. Whole videos only, embedded from the original source.",
  "videos": [
   {
-   "id": "uN1AGpwMs1E",
+   "type": "x",
+   "url": "https://x.com/TMZ/status/2130722751572799769",
    "candidate": "jon-ossoff",
    "title": "",
    "date": "2026-12-09"
