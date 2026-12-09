@@ -1,17 +1,10 @@
 {
- "note": "Add newest first. YouTube: {id}. X post: {type:'x', url}. candidate = slug from people.json. Whole videos only, embedded from the original source.",
+ "note": "Add newest first. YouTube: {id}. X post: {type:'x', url}. candidate = slug from people.json (leave empty for a site-wide video). Whole videos only, embedded from the original source.",
  "videos": [
   {
    "type": "x",
-   "url": "https://x.com/AOC/status/2130287574820487242",
-   "candidate": "alexandria-ocasio-cortez",
-   "title": "",
-   "date": "2026-12-09"
-  },
-  {
-   "type": "x",
-   "url": "https://x.com/TMZ/status/2130722751572799769",
-   "candidate": "jon-ossoff",
+   "url": "https://x.com/BallotBites/status/2130784280821297520",
+   "candidate": "",
    "title": "",
    "date": "2026-12-09"
   }
