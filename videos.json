@@ -3,6 +3,13 @@
  "videos": [
   {
    "type": "x",
+   "url": "https://x.com/AOC/status/2130287574820487242",
+   "candidate": "alexandria-ocasio-cortez",
+   "title": "",
+   "date": "2026-12-09"
+  },
+  {
+   "type": "x",
    "url": "https://x.com/TMZ/status/2130722751572799769",
    "candidate": "jon-ossoff",
    "title": "",
