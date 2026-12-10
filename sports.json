@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:12:29Z",
+ "updated": "2026-12-10T01:37:04Z",
  "source": "ESPN",
  "sourceUrl": "https://www.espn.com/",
  "games": [
@@ -38,20 +38,20 @@
    "league": "Premier Lacrosse League",
    "note": "",
    "start": "2026-12-10T00:30Z",
-   "state": "pre",
-   "status": "12/9 - 7:30 PM EST",
+   "state": "in",
+   "status": "5:53 - 4th",
    "teams": [
     {
      "name": "AUS Australia (W)",
      "abbr": "AUS",
-     "score": "0",
+     "score": "9",
      "winner": false,
      "usa": false
     },
     {
      "name": "USA United States (W)",
      "abbr": "UNI",
-     "score": "0",
+     "score": "16",
      "winner": false,
      "usa": true
     }
