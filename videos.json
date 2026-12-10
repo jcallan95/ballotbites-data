@@ -3,6 +3,22 @@
   "videos": [
     {
       "type": "x",
+      "url": "https://x.com/BallotBites/status/2130818237549924769",
+      "candidate": "pete-buttigieg",
+      "title": "",
+      "date": "2026-12-10",
+      "added": "2026-12-10T00:18:00Z"
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/BallotBites/status/2130817878274535747",
+      "candidate": "ron-desantis",
+      "title": "",
+      "date": "2026-12-10",
+      "added": "2026-12-10T00:17:59Z"
+    },
+    {
+      "type": "x",
       "url": "https://x.com/BallotBites/status/2130817282213593547",
       "candidate": "gavin-newsom",
       "title": "",
