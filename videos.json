@@ -1,29 +1,37 @@
 {
- "note": "Newest first, maximum five. X post: {type:'x', url}. YouTube: {id}. candidate = slug from people.json (empty for site-wide). 'added' = ISO time added; the list is sorted by it and trimmed to the 5 most recent.",
- "videos": [
-  {
-   "type": "x",
-   "url": "https://x.com/BallotBites/status/2130806650944868361",
-   "candidate": "marco-rubio",
-   "title": "",
-   "date": "2026-12-09",
-   "added": "2026-12-09T23:28:26Z"
-  },
-  {
-   "type": "x",
-   "url": "https://x.com/BallotBites/status/2130799394832412929",
-   "candidate": "j-d-vance",
-   "title": "",
-   "date": "2026-12-09",
-   "added": "2026-12-09T23:04:26Z"
-  },
-  {
-   "type": "x",
-   "url": "https://x.com/BallotBites/status/2130784280821297520",
-   "candidate": "jon-ossoff",
-   "title": "",
-   "date": "2026-12-09",
-   "added": "2026-12-09T21:00:00Z"
-  }
- ]
+  "note": "Newest first, maximum five. X post: {type:'x', url}. YouTube: {id}. candidate = slug from people.json (empty for site-wide). 'added' = ISO time added; the list is sorted by it and trimmed to the 5 most recent.",
+  "videos": [
+    {
+      "type": "x",
+      "url": "https://x.com/BallotBites/status/2130817282213593547",
+      "candidate": "gavin-newsom",
+      "title": "",
+      "date": "2026-12-10",
+      "added": "2026-12-10T00:10:45Z"
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/BallotBites/status/2130806650944868361",
+      "candidate": "marco-rubio",
+      "title": "",
+      "date": "2026-12-09",
+      "added": "2026-12-09T23:28:26Z"
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/BallotBites/status/2130799394832412929",
+      "candidate": "j-d-vance",
+      "title": "",
+      "date": "2026-12-09",
+      "added": "2026-12-09T23:04:26Z"
+    },
+    {
+      "type": "x",
+      "url": "https://x.com/BallotBites/status/2130784280821297520",
+      "candidate": "jon-ossoff",
+      "title": "",
+      "date": "2026-12-09",
+      "added": "2026-12-09T21:00:00Z"
+    }
+  ]
 }
