@@ -1,0 +1,137 @@
+{
+ "note": "Plain-language wording for the Find your Candidate cards, keyed by quiz id. Short = plain title, plain = one sentence anyone can follow.",
+ "items": {
+  "115-PN55": {
+   "short": "Put Neil Gorsuch on the Supreme Court",
+   "plain": "Decide whether Neil Gorsuch, picked by President Trump, becomes a Supreme Court justice."
+  },
+  "115-HR1": {
+   "short": "Lower taxes for most people and businesses (2017)",
+   "plain": "Lowered income tax rates for most people and for businesses, and allowed oil and gas drilling in part of Alaska."
+  },
+  "115-PN2259": {
+   "short": "Put Brett Kavanaugh on the Supreme Court",
+   "plain": "Decide whether Brett Kavanaugh, picked by President Trump, becomes a Supreme Court justice."
+  },
+  "115-S756": {
+   "short": "Shorter prison time for some federal crimes",
+   "plain": "Cut some federal prison sentences and added programs that let prisoners earn an earlier release."
+  },
+  "116-HR3877": {
+   "short": "Raise the borrowing limit and spending caps (2019)",
+   "plain": "Let the government keep borrowing money and set higher spending limits for two years."
+  },
+  "116-HR5430": {
+   "short": "New trade deal with Canada and Mexico",
+   "plain": "Approved a trade deal with Canada and Mexico that replaced NAFTA."
+  },
+  "116-HRES755": {
+   "short": "Impeach President Trump (2019)",
+   "plain": "Whether President Trump should be impeached (formally charged) and removed from office, over charges of abuse of power and blocking Congress."
+  },
+  "116-HR748": {
+   "short": "COVID-19 relief: checks, jobs aid and business loans",
+   "plain": "Sent money to most Americans, boosted unemployment pay, and gave loans and aid to businesses and hospitals."
+  },
+  "116-HR1957": {
+   "short": "Pay for national park repairs",
+   "plain": "Set aside money from energy drilling to repair national parks and protect public lands."
+  },
+  "116-PN2252": {
+   "short": "Put Amy Coney Barrett on the Supreme Court",
+   "plain": "Decide whether Amy Coney Barrett, picked by President Trump, becomes a Supreme Court justice."
+  },
+  "117-HRES24": {
+   "short": "Impeach former President Trump (2021)",
+   "plain": "Whether former President Trump should be impeached (formally charged) over charges of inciting the January 6 attack on the Capitol."
+  },
+  "117-HR1319": {
+   "short": "COVID-19 relief: $1,400 checks and a bigger child tax credit",
+   "plain": "Sent $1,400 checks to most Americans, expanded the child tax credit and unemployment pay, and gave money to schools, states and vaccines."
+  },
+  "117-HR3684": {
+   "short": "Fix roads, bridges and internet",
+   "plain": "Spent money to repair roads, bridges, rail and water systems and to expand high-speed internet."
+  },
+  "117-SJRES33": {
+   "short": "Let the government borrow $2.5 trillion more",
+   "plain": "Raised how much money the government is allowed to borrow by $2.5 trillion."
+  },
+  "117-PN1783": {
+   "short": "Put Ketanji Brown Jackson on the Supreme Court",
+   "plain": "Decide whether Ketanji Brown Jackson, picked by President Biden, becomes a Supreme Court justice."
+  },
+  "117-S2938": {
+   "short": "Gun background checks for young buyers, plus mental health funding",
+   "plain": "Added background checks for gun buyers under 21, created new gun crimes, and paid for mental health and school safety programs."
+  },
+  "117-HR4346": {
+   "short": "Money to make computer chips in the U.S.",
+   "plain": "Gave billions of dollars to companies and researchers to make computer chips and do science in the United States."
+  },
+  "117-HR5376": {
+   "short": "Clean energy credits, lower drug prices, and a corporate minimum tax",
+   "plain": "Gave tax credits for clean energy, let Medicare negotiate some drug prices, set a minimum tax on large corporations, and cut the deficit."
+  },
+  "117-HR8404": {
+   "short": "Protect same-sex and interracial marriage in federal law",
+   "plain": "Required the federal government to recognize same-sex and interracial marriages that are legal where they took place."
+  },
+  "118-HR3746": {
+   "short": "Raise the borrowing limit, cap spending, add work rules (2023)",
+   "plain": "Raised the borrowing limit, capped federal spending for two years, and added work requirements for some benefits."
+  },
+  "118-HRES863": {
+   "short": "Impeach the Homeland Security Secretary",
+   "plain": "Whether to impeach (formally charge) Homeland Security Secretary Alejandro Mayorkas, over claims he refused to enforce immigration law."
+  },
+  "119-S5": {
+   "short": "Detain immigrants arrested for theft (Laken Riley Act)",
+   "plain": "Required detaining certain non-citizens who are arrested for theft and some other crimes, and let states sue over immigration enforcement."
+  },
+  "119-S1582": {
+   "short": "Set rules for stablecoin digital money",
+   "plain": "Created national rules for stablecoins, a kind of digital money tied to the dollar, including who may issue them."
+  },
+  "119-HR1": {
+   "short": "The big tax and spending law (2025)",
+   "plain": "A huge law that changed taxes, increased some spending and cut other spending, including on health programs and benefits."
+  },
+  "119-S2": {
+   "short": "$70 billion for border security and immigration enforcement",
+   "plain": "Gave about $70 billion to border security and immigration enforcement, including ICE."
+  },
+  "social-wh": {
+   "short": "Protect abortion access nationwide",
+   "plain": "Would have blocked many state limits on abortion and protected the ability of providers to offer it."
+  },
+  "social-contra": {
+   "short": "Protect the right to use birth control",
+   "plain": "Would have protected the right to get and use birth control, and for doctors to offer it."
+  },
+  "social-ivf": {
+   "short": "Protect access to IVF and fertility treatment",
+   "plain": "Would have protected and expanded access to fertility treatments such as IVF."
+  },
+  "social-equality": {
+   "short": "Add LGBT protections to civil rights law",
+   "plain": "Would have banned discrimination based on sexual orientation or gender identity in jobs, housing, schools and public places."
+  },
+  "social-pain": {
+   "short": "Ban most abortions after 20 weeks",
+   "plain": "Would have banned most abortions after 20 weeks of pregnancy, with limited exceptions."
+  },
+  "social-alive": {
+   "short": "Require care for babies born alive after an abortion",
+   "plain": "Would have required medical care for a baby born alive after an abortion attempt, with penalties for breaking the rule."
+  },
+  "social-hyde": {
+   "short": "Stop tax money from paying for abortions",
+   "plain": "Would have barred federal tax money from paying for most abortions or for health plans that cover them."
+  },
+  "social-sports": {
+   "short": "Girls’ sports teams for girls only",
+   "plain": "Would have limited girls’ and women’s school sports teams to people who were born female."
+  }
+ }
+}
