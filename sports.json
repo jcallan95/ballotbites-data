@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:37:04Z",
+ "updated": "2026-12-10T04:49:02Z",
  "source": "ESPN",
  "sourceUrl": "https://www.espn.com/",
  "games": [
@@ -38,21 +38,21 @@
    "league": "Premier Lacrosse League",
    "note": "",
    "start": "2026-12-10T00:30Z",
-   "state": "in",
-   "status": "5:53 - 4th",
+   "state": "post",
+   "status": "Final",
    "teams": [
     {
      "name": "AUS Australia (W)",
      "abbr": "AUS",
-     "score": "9",
+     "score": "10",
      "winner": false,
      "usa": false
     },
     {
      "name": "USA United States (W)",
      "abbr": "UNI",
-     "score": "16",
-     "winner": false,
+     "score": "17",
+     "winner": true,
      "usa": true
     }
    ],
