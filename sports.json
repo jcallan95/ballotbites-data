@@ -1,37 +1,8 @@
 {
- "updated": "2026-12-10T22:18:57Z",
+ "updated": "2026-12-11T01:33:31Z",
  "source": "ESPN",
  "sourceUrl": "https://www.espn.com/",
  "games": [
-  {
-   "id": "401934147",
-   "sport": "Lacrosse",
-   "league": "Premier Lacrosse League",
-   "note": "",
-   "start": "2026-12-08T22:30Z",
-   "state": "post",
-   "status": "Final",
-   "teams": [
-    {
-     "name": "CAN Canada (M)",
-     "abbr": "CAN",
-     "score": "15",
-     "winner": true,
-     "usa": false
-    },
-    {
-     "name": "USA United States (M)",
-     "abbr": "UNI",
-     "score": "14",
-     "winner": false,
-     "usa": true
-    }
-   ],
-   "venue": "",
-   "city": "",
-   "tv": "",
-   "url": ""
-  },
   {
    "id": "401934176",
    "sport": "Lacrosse",
@@ -67,20 +38,20 @@
    "league": "Premier Lacrosse League",
    "note": "",
    "start": "2026-12-11T00:30Z",
-   "state": "pre",
-   "status": "12/10 - 7:30 PM EST",
+   "state": "in",
+   "status": "6:45 - 4th",
    "teams": [
     {
      "name": "HAU Haudenosaunee (M)",
      "abbr": "HAU",
-     "score": "0",
+     "score": "17",
      "winner": false,
      "usa": false
     },
     {
      "name": "USA United States (M)",
      "abbr": "UNI",
-     "score": "0",
+     "score": "15",
      "winner": false,
      "usa": true
     }
