@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:34:04Z",
+ "updated": "2026-12-11T19:18:29Z",
  "source": "ESPN",
  "sourceUrl": "https://www.espn.com/",
  "games": [
@@ -44,15 +44,15 @@
     {
      "name": "HAU Haudenosaunee (M)",
      "abbr": "HAU",
-     "score": "19",
-     "winner": true,
+     "score": "15",
+     "winner": false,
      "usa": false
     },
     {
      "name": "USA United States (M)",
      "abbr": "UNI",
-     "score": "15",
-     "winner": false,
+     "score": "19",
+     "winner": true,
      "usa": true
     }
    ],
@@ -71,18 +71,18 @@
    "status": "12/11 - 7:30 PM EST",
    "teams": [
     {
-     "name": "CAN Canada (W)",
-     "abbr": "CAN",
-     "score": "0",
-     "winner": false,
-     "usa": false
-    },
-    {
      "name": "USA United States (W)",
      "abbr": "UNI",
      "score": "0",
      "winner": false,
      "usa": true
+    },
+    {
+     "name": "CAN Canada (W)",
+     "abbr": "CAN",
+     "score": "0",
+     "winner": false,
+     "usa": false
     }
    ],
    "venue": "",
