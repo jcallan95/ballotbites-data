@@ -1,37 +1,8 @@
 {
- "updated": "2026-12-11T22:07:33Z",
+ "updated": "2026-12-12T01:31:02Z",
  "source": "ESPN",
  "sourceUrl": "https://www.espn.com/",
  "games": [
-  {
-   "id": "401934176",
-   "sport": "Lacrosse",
-   "league": "Premier Lacrosse League",
-   "note": "",
-   "start": "2026-12-10T00:30Z",
-   "state": "post",
-   "status": "Final",
-   "teams": [
-    {
-     "name": "AUS Australia (W)",
-     "abbr": "AUS",
-     "score": "10",
-     "winner": false,
-     "usa": false
-    },
-    {
-     "name": "USA United States (W)",
-     "abbr": "UNI",
-     "score": "17",
-     "winner": true,
-     "usa": true
-    }
-   ],
-   "venue": "",
-   "city": "",
-   "tv": "",
-   "url": ""
-  },
   {
    "id": "401934151",
    "sport": "Lacrosse",
@@ -67,20 +38,20 @@
    "league": "Premier Lacrosse League",
    "note": "",
    "start": "2026-12-12T00:30Z",
-   "state": "pre",
-   "status": "12/11 - 7:30 PM EST",
+   "state": "in",
+   "status": "0:17 - 3rd",
    "teams": [
     {
      "name": "USA United States (W)",
      "abbr": "UNI",
-     "score": "0",
+     "score": "20",
      "winner": false,
      "usa": true
     },
     {
      "name": "CAN Canada (W)",
      "abbr": "CAN",
-     "score": "0",
+     "score": "9",
      "winner": false,
      "usa": false
     }
