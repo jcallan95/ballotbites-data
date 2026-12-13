@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:41:21Z",
+ "updated": "2026-12-13T04:50:24Z",
  "source": "ESPN",
  "sourceUrl": "https://www.espn.com/",
  "games": [
@@ -82,6 +82,35 @@
      "abbr": "UNI",
      "score": "28",
      "winner": true,
+     "usa": true
+    }
+   ],
+   "venue": "",
+   "city": "",
+   "tv": "",
+   "url": ""
+  },
+  {
+   "id": "401934154",
+   "sport": "Lacrosse",
+   "league": "Premier Lacrosse League",
+   "note": "",
+   "start": "2026-12-13T18:00Z",
+   "state": "pre",
+   "status": "12/13 - 1:00 PM EST",
+   "teams": [
+    {
+     "name": "HAU Haudenosaunee (M)",
+     "abbr": "HAU",
+     "score": "0",
+     "winner": false,
+     "usa": false
+    },
+    {
+     "name": "USA United States (M)",
+     "abbr": "UNI",
+     "score": "0",
+     "winner": false,
      "usa": true
     }
    ],
