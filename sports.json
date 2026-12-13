@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:08:16Z",
+ "updated": "2026-12-13T22:03:27Z",
  "source": "ESPN",
  "sourceUrl": "https://www.espn.com/",
  "games": [
@@ -96,8 +96,8 @@
    "league": "Premier Lacrosse League",
    "note": "",
    "start": "2026-12-13T18:00Z",
-   "state": "in",
-   "status": "0:45 - 4th",
+   "state": "post",
+   "status": "Final",
    "teams": [
     {
      "name": "HAU Haudenosaunee (M)",
@@ -110,7 +110,7 @@
      "name": "USA United States (M)",
      "abbr": "UNI",
      "score": "33",
-     "winner": false,
+     "winner": true,
      "usa": true
     }
    ],
@@ -125,21 +125,21 @@
    "league": "Premier Lacrosse League",
    "note": "",
    "start": "2026-12-13T20:00Z",
-   "state": "pre",
-   "status": "12/13 - 3:00 PM EST",
+   "state": "post",
+   "status": "Final",
    "teams": [
     {
      "name": "CAN Canada (W)",
      "abbr": "CAN",
-     "score": "0",
+     "score": "14",
      "winner": false,
      "usa": false
     },
     {
      "name": "USA United States (W)",
      "abbr": "UNI",
-     "score": "0",
-     "winner": false,
+     "score": "18",
+     "winner": true,
      "usa": true
     }
    ],
@@ -154,8 +154,8 @@
    "league": "International Friendly",
    "note": "Men's International Friendly",
    "start": "2026-12-13T20:30Z",
-   "state": "pre",
-   "status": "Scheduled",
+   "state": "in",
+   "status": "64'",
    "teams": [
     {
      "name": "Jamaica",
@@ -167,15 +167,15 @@
     {
      "name": "United States",
      "abbr": "USA",
-     "score": "0",
+     "score": "2",
      "winner": false,
      "usa": true
     }
    ],
-   "venue": "Chase Stadium",
+   "venue": "Inter Miami CF Stadium",
    "city": "Fort Lauderdale, Florida",
    "tv": "",
-   "url": "https://www.espn.com/soccer/match/_/gameId/401930977/jamaica-united-states"
+   "url": ""
   }
  ]
 }
