@@ -1,37 +1,8 @@
 {
- "updated": "2026-12-13T22:03:27Z",
+ "updated": "2026-12-14T01:36:06Z",
  "source": "ESPN",
  "sourceUrl": "https://www.espn.com/",
  "games": [
-  {
-   "id": "401934178",
-   "sport": "Lacrosse",
-   "league": "Premier Lacrosse League",
-   "note": "",
-   "start": "2026-12-12T00:30Z",
-   "state": "post",
-   "status": "Final",
-   "teams": [
-    {
-     "name": "USA United States (W)",
-     "abbr": "UNI",
-     "score": "23",
-     "winner": true,
-     "usa": true
-    },
-    {
-     "name": "CAN Canada (W)",
-     "abbr": "CAN",
-     "score": "12",
-     "winner": false,
-     "usa": false
-    }
-   ],
-   "venue": "",
-   "city": "",
-   "tv": "",
-   "url": ""
-  },
   {
    "id": "401934180",
    "sport": "Lacrosse",
@@ -154,8 +125,8 @@
    "league": "International Friendly",
    "note": "Men's International Friendly",
    "start": "2026-12-13T20:30Z",
-   "state": "in",
-   "status": "64'",
+   "state": "post",
+   "status": "FT",
    "teams": [
     {
      "name": "Jamaica",
@@ -167,15 +138,15 @@
     {
      "name": "United States",
      "abbr": "USA",
-     "score": "2",
-     "winner": false,
+     "score": "4",
+     "winner": true,
      "usa": true
     }
    ],
    "venue": "Inter Miami CF Stadium",
    "city": "Fort Lauderdale, Florida",
    "tv": "",
-   "url": ""
+   "url": "https://www.espn.com/soccer/match/_/gameId/401930977/jamaica-united-states"
   }
  ]
 }
