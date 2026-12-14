@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:26:08Z",
+ "updated": "2026-12-14T22:02:47Z",
  "source": "ESPN",
  "sourceUrl": "https://www.espn.com/",
  "games": [
@@ -21,7 +21,7 @@
     },
     {
      "name": "USA United States (W)",
-     "abbr": "UNI",
+     "abbr": "USA",
      "score": "24",
      "winner": true,
      "usa": true
@@ -50,7 +50,7 @@
     },
     {
      "name": "USA United States (M)",
-     "abbr": "UNI",
+     "abbr": "USA",
      "score": "28",
      "winner": true,
      "usa": true
@@ -79,7 +79,7 @@
     },
     {
      "name": "USA United States (M)",
-     "abbr": "UNI",
+     "abbr": "USA",
      "score": "33",
      "winner": true,
      "usa": true
@@ -108,7 +108,7 @@
     },
     {
      "name": "USA United States (W)",
-     "abbr": "UNI",
+     "abbr": "USA",
      "score": "18",
      "winner": true,
      "usa": true
