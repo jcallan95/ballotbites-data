@@ -1,66 +1,8 @@
 {
- "updated": "2026-12-14T22:02:47Z",
+ "updated": "2026-12-15T01:34:34Z",
  "source": "ESPN",
  "sourceUrl": "https://www.espn.com/",
  "games": [
-  {
-   "id": "401934180",
-   "sport": "Lacrosse",
-   "league": "Premier Lacrosse League",
-   "note": "",
-   "start": "2026-12-12T19:00Z",
-   "state": "post",
-   "status": "Final",
-   "teams": [
-    {
-     "name": "HAU Haudenosaunee (W)",
-     "abbr": "HAU",
-     "score": "7",
-     "winner": false,
-     "usa": false
-    },
-    {
-     "name": "USA United States (W)",
-     "abbr": "USA",
-     "score": "24",
-     "winner": true,
-     "usa": true
-    }
-   ],
-   "venue": "",
-   "city": "",
-   "tv": "",
-   "url": ""
-  },
-  {
-   "id": "401934152",
-   "sport": "Lacrosse",
-   "league": "Premier Lacrosse League",
-   "note": "",
-   "start": "2026-12-12T23:00Z",
-   "state": "post",
-   "status": "Final",
-   "teams": [
-    {
-     "name": "AUS Australia (M)",
-     "abbr": "AUS",
-     "score": "13",
-     "winner": false,
-     "usa": false
-    },
-    {
-     "name": "USA United States (M)",
-     "abbr": "USA",
-     "score": "28",
-     "winner": true,
-     "usa": true
-    }
-   ],
-   "venue": "",
-   "city": "",
-   "tv": "",
-   "url": ""
-  },
   {
    "id": "401934154",
    "sport": "Lacrosse",
