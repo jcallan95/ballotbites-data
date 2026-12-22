@@ -1,133 +1,141 @@
 {
-  "note": "Newest first, maximum five. X post: {type:'x', url}. YouTube: {id}. candidate = slug from people.json (empty for site-wide). 'added' = ISO time added; the list is sorted by it and trimmed to the 5 most recent.",
-  "videos": [
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130874061890924897",
-      "candidate": "kamala-harris",
-      "title": "",
-      "date": "2026-12-10",
-      "added": "2026-12-10T03:57:51Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130873604170539403",
-      "candidate": "josh-shapiro",
-      "title": "",
-      "date": "2026-12-10",
-      "added": "2026-12-10T03:57:50Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130873222736277776",
-      "candidate": "raphael-warnock",
-      "title": "",
-      "date": "2026-12-10",
-      "added": "2026-12-10T03:57:49Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130872542353104964",
-      "candidate": "j-b-pritzker",
-      "title": "",
-      "date": "2026-12-10",
-      "added": "2026-12-10T03:57:48Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130870291672764614",
-      "candidate": "mark-kelly",
-      "title": "",
-      "date": "2026-12-10",
-      "added": "2026-12-10T03:42:59Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130870092917543335",
-      "candidate": "andy-beshear",
-      "title": "",
-      "date": "2026-12-10",
-      "added": "2026-12-10T03:42:58Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130869452744855907",
-      "candidate": "abdul-el-sayed",
-      "title": "",
-      "date": "2026-12-10",
-      "added": "2026-12-10T03:42:57Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130868550994911268",
-      "candidate": "wes-moore",
-      "title": "",
-      "date": "2026-12-10",
-      "added": "2026-12-10T03:42:56Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130866986439635285",
-      "candidate": "thomas-massie",
-      "title": "",
-      "date": "2026-12-10",
-      "added": "2026-12-10T03:30:06Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130866986439635285",
-      "candidate": "ro-khanna",
-      "title": "",
-      "date": "2026-12-10",
-      "added": "2026-12-10T03:30:05Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130818237549924769",
-      "candidate": "pete-buttigieg",
-      "title": "",
-      "date": "2026-12-10",
-      "added": "2026-12-10T00:18:00Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130817878274535747",
-      "candidate": "ron-desantis",
-      "title": "",
-      "date": "2026-12-10",
-      "added": "2026-12-10T00:17:59Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130817282213593547",
-      "candidate": "gavin-newsom",
-      "title": "",
-      "date": "2026-12-10",
-      "added": "2026-12-10T00:10:45Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130806650944868361",
-      "candidate": "marco-rubio",
-      "title": "",
-      "date": "2026-12-09",
-      "added": "2026-12-09T23:28:26Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130799394832412929",
-      "candidate": "j-d-vance",
-      "title": "",
-      "date": "2026-12-09",
-      "added": "2026-12-09T23:04:26Z"
-    },
-    {
-      "type": "x",
-      "url": "https://x.com/BallotBites/status/2130874933349916975",
-      "candidate": "jon-ossoff",
-      "title": "",
-      "date": "2026-12-09",
-      "added": "2026-12-09T21:00:00Z"
-    }
-  ]
+ "note": "Newest first, maximum five. X post: {type:'x', url}. YouTube: {id}. candidate = slug from people.json (empty for site-wide). 'added' = ISO time added; the list is sorted by it and trimmed to the 5 most recent.",
+ "videos": [
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130874061890924897",
+   "candidate": "kamala-harris",
+   "title": "",
+   "date": "2026-12-10",
+   "added": "2026-12-10T03:57:51Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130873604170539403",
+   "candidate": "josh-shapiro",
+   "title": "",
+   "date": "2026-12-10",
+   "added": "2026-12-10T03:57:50Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130873222736277776",
+   "candidate": "raphael-warnock",
+   "title": "",
+   "date": "2026-12-10",
+   "added": "2026-12-10T03:57:49Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130872542353104964",
+   "candidate": "j-b-pritzker",
+   "title": "",
+   "date": "2026-12-10",
+   "added": "2026-12-10T03:57:48Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130870291672764614",
+   "candidate": "mark-kelly",
+   "title": "",
+   "date": "2026-12-10",
+   "added": "2026-12-10T03:42:59Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130870092917543335",
+   "candidate": "andy-beshear",
+   "title": "",
+   "date": "2026-12-10",
+   "added": "2026-12-10T03:42:58Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130869452744855907",
+   "candidate": "abdul-el-sayed",
+   "title": "",
+   "date": "2026-12-10",
+   "added": "2026-12-10T03:42:57Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130868550994911268",
+   "candidate": "wes-moore",
+   "title": "",
+   "date": "2026-12-10",
+   "added": "2026-12-10T03:42:56Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130866986439635285",
+   "candidate": "thomas-massie",
+   "title": "",
+   "date": "2026-12-10",
+   "added": "2026-12-10T03:30:06Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130866986439635285",
+   "candidate": "ro-khanna",
+   "title": "",
+   "date": "2026-12-10",
+   "added": "2026-12-10T03:30:05Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130818237549924769",
+   "candidate": "pete-buttigieg",
+   "title": "",
+   "date": "2026-12-10",
+   "added": "2026-12-10T00:18:00Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130817878274535747",
+   "candidate": "ron-desantis",
+   "title": "",
+   "date": "2026-12-10",
+   "added": "2026-12-10T00:17:59Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130817282213593547",
+   "candidate": "gavin-newsom",
+   "title": "",
+   "date": "2026-12-10",
+   "added": "2026-12-10T00:10:45Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130806650944868361",
+   "candidate": "marco-rubio",
+   "title": "",
+   "date": "2026-12-09",
+   "added": "2026-12-09T23:28:26Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130799394832412929",
+   "candidate": "j-d-vance",
+   "title": "",
+   "date": "2026-12-09",
+   "added": "2026-12-09T23:04:26Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2130874933349916975",
+   "candidate": "jon-ossoff",
+   "title": "",
+   "date": "2026-12-09",
+   "added": "2026-12-09T21:00:00Z"
+  },
+  {
+   "type": "x",
+   "url": "https://x.com/BallotBites/status/2135386061790494791",
+   "candidate": "john-mcentee",
+   "title": "",
+   "date": "2026-12-22",
+   "added": "2026-12-22T15:09:08Z"
+  }
+ ]
 }
