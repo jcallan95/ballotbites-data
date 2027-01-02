@@ -1,284 +1,44 @@
 {
- "dem_source": "https://www.presidency.ucsb.edu/node/373813",
- "rep_source": "https://www.presidency.ucsb.edu/node/373351",
- "note": "Positions are read from the 2024 Democratic and Republican national platforms (American Presidency Project text). None means the platform takes no stated position and the question is not counted for that party. inferred means the position is drawn from the platform’s criticism of the other side rather than a direct statement.",
+ "dem_source": "https://www.presidency.ucsb.edu/documents/2024-democratic-party-platform",
+ "rep_source": "https://www.presidency.ucsb.edu/documents/2024-republican-party-platform",
+ "note": "Positions are read from the 2024 Democratic and Republican national platforms (American Presidency Project text). None means no stated position, so the question is not counted for that party. inferred means the position is drawn from criticism of the other side, a closely related stated position, or (where the platform is silent) what the party is widely known to support; the basis says which.",
  "questions": [
   {
    "id": "abortion",
    "topic": "Social Issues",
-   "text": "Should abortion be legal everywhere in the U.S.?",
+   "text": "Should each state decide its own abortion laws?",
    "dem": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Restore the right to choose; repeal the Hyde Amendment."
-   },
-   "rep": {
     "stance": "n",
     "inferred": false,
-    "basis": "Leave the issue to a vote of the people in the states."
+    "basis": "\"With a Democratic Congress, we will pass national legislation to make Roe the law of the land again.\""
    },
-   "hint": "This would mean one national rule, instead of each state setting its own."
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"Republicans Will Protect and Defend a Vote of the People, from within the States, on the Issue of Life.\""
+   },
+   "hint": "A yes means states set the rules. A no means Congress sets one national rule."
   },
   {
-   "id": "tariffs",
+   "id": "socsec",
    "topic": "Economy",
-   "text": "Should the U.S. charge extra taxes on goods imported from other countries?",
+   "text": "Should Social Security and Medicare benefits stay as they are, with no cuts?",
    "dem": {
-    "stance": "n",
-    "inferred": true,
-    "basis": "Criticizes \"extreme import tariffs\" as raising prices."
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"It's how we protect programs that Americans rely on, like Social Security and Medicare.\" Also: \"We will fight all efforts to privatize it.\""
    },
    "rep": {
     "stance": "y",
     "inferred": false,
-    "basis": "Supports baseline tariffs on foreign-made goods."
+    "basis": "\"FIGHT FOR AND PROTECT SOCIAL SECURITY AND MEDICARE WITH NO CUTS, INCLUDING NO CHANGES TO THE RETIREMENT AGE.\""
    },
-   "hint": "These taxes (called tariffs) make imports cost more. Supporters say they protect U.S. jobs; critics say shoppers pay higher prices."
-  },
-  {
-   "id": "wage",
-   "topic": "Economy",
-   "text": "Should the lowest legal hourly pay be at least $15 everywhere in the U.S.?",
-   "dem": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Raise the federal minimum wage to at least $15 an hour."
-   },
-   "rep": {
-    "stance": null,
-    "inferred": false,
-    "basis": "No stated position."
-   },
-   "hint": "The federal minimum is $7.25 an hour today. Some states already set a higher one."
-  },
-  {
-   "id": "tax",
-   "topic": "Economy",
-   "text": "Should rich people and large companies pay a higher share in taxes?",
-   "dem": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Raise the corporate rate to 28%; billionaires pay a minimum 25% income tax."
-   },
-   "rep": {
-    "stance": "n",
-    "inferred": true,
-    "basis": "Makes the 2017 tax cuts permanent and seeks additional tax cuts."
-   },
-   "hint": "This would mean raising tax rates on high earners and big businesses."
-  },
-  {
-   "id": "deport",
-   "topic": "Immigration",
-   "text": "Should the government try to send back everyone living in the U.S. without legal permission?",
-   "dem": {
-    "stance": "n",
-    "inferred": true,
-    "basis": "Criticizes plans for \"mass deportations\"; supports a path to citizenship for Dreamers."
-   },
-   "rep": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Carry out the largest deportation operation in American history."
-   },
-   "hint": "This would mean removing every person here illegally, not just those who committed crimes."
-  },
-  {
-   "id": "guns",
-   "topic": "Public Safety",
-   "text": "Should the U.S. ban rifles like the AR-15?",
-   "dem": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Ban assault weapons and high-capacity magazines; require universal background checks."
-   },
-   "rep": {
-    "stance": "n",
-    "inferred": true,
-    "basis": "Defends the right to keep and bear arms; does not call for these limits."
-   },
-   "hint": "These are semi-automatic rifles that look like military guns. A ban would stop new sales."
-  },
-  {
-   "id": "voterid",
-   "topic": "Democracy",
-   "text": "Should voters have to show a photo ID and proof of citizenship to vote?",
-   "dem": {
-    "stance": "n",
-    "inferred": true,
-    "basis": "Says Republicans are making it harder to vote; backs the Freedom to Vote Act and John Lewis Voting Rights Act."
-   },
-   "rep": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Voter ID, proof of citizenship, paper ballots and same-day voting."
-   },
-   "hint": "Today, rules differ by state. This would set one requirement for everyone."
-  },
-  {
-   "id": "fossil",
-   "topic": "Energy & Climate",
-   "text": "Should the U.S. slowly stop using oil, gas and coal for energy?",
-   "dem": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Calls for a \"just transition away from fossil fuels.\""
-   },
-   "rep": {
-    "stance": "n",
-    "inferred": true,
-    "basis": "Increase energy production; end restrictions on oil, natural gas and coal."
-   },
-   "hint": "This would mean shifting toward sources like solar, wind and nuclear over many years."
-  },
-  {
-   "id": "educ",
-   "topic": "Education",
-   "text": "Should the federal government close its Department of Education?",
-   "dem": {
-    "stance": "n",
-    "inferred": true,
-    "basis": "Criticizes the plan to close it."
-   },
-   "rep": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Close the Department of Education and send it back to the states."
-   },
-   "hint": "The department runs federal student loans and sends money to schools. Closing it would move those jobs to states or other agencies."
-  },
-  {
-   "id": "vouchers",
-   "topic": "Education",
-   "text": "Should the government give families money to use at private schools?",
-   "dem": {
-    "stance": "n",
-    "inferred": false,
-    "basis": "Opposes private-school vouchers and similar programs."
-   },
-   "rep": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Families should be able to choose their child’s school."
-   },
-   "hint": "Parents could use public money to pay for private school instead of public school."
-  },
-  {
-   "id": "loans",
-   "topic": "Education",
-   "text": "Should the government cancel some of what people owe on student loans?",
-   "dem": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Continues loan cancellation for millions of borrowers."
-   },
-   "rep": {
-    "stance": null,
-    "inferred": false,
-    "basis": "No stated position."
-   },
-   "hint": "Taxpayers would cover part of the debt that borrowers took on for college."
-  },
-  {
-   "id": "sports",
-   "topic": "Social Issues",
-   "text": "Should girls’ school sports teams be only for girls who were born female?",
-   "dem": {
-    "stance": "n",
-    "inferred": true,
-    "basis": "Adds explicit Title IX protections for LGBTQI+ students."
-   },
-   "rep": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Keep men out of women’s sports."
-   },
-   "hint": "This would decide whether transgender girls can play on girls’ teams."
-  },
-  {
-   "id": "dc",
-   "topic": "Democracy",
-   "text": "Should Washington, D.C. become the 51st state?",
-   "dem": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Supports statehood for D.C."
-   },
-   "rep": {
-    "stance": "n",
-    "inferred": true,
-    "basis": "Calls for greater federal control over Washington, D.C."
-   },
-   "hint": "D.C. has no voting members in Congress today. Statehood would give it senators and a full voting representative."
-  },
-  {
-   "id": "ivf",
-   "topic": "Healthcare",
-   "text": "Should the government protect people’s access to IVF (fertility treatment)?",
-   "dem": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Protect access to IVF."
-   },
-   "rep": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Supports access to IVF."
-   },
-   "hint": "IVF is a medical treatment that helps people have a baby. This would mean laws guaranteeing it stays available."
-  },
-  {
-   "id": "ev",
-   "topic": "Energy & Climate",
-   "text": "Should the government help people pay for electric cars?",
-   "dem": {
-    "stance": "n",
-    "inferred": true,
-    "basis": "Supports electric vehicles through tax credits and investment."
-   },
-   "rep": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Cancel the electric vehicle mandate."
-   },
-   "hint": "This usually means tax credits that lower the price of buying an electric vehicle."
-  },
-  {
-   "id": "leave",
-   "topic": "Economy",
-   "text": "Should workers get paid time off to care for a new baby or a sick family member?",
-   "dem": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Create a national paid leave program of up to 12 weeks."
-   },
-   "rep": {
-    "stance": null,
-    "inferred": false,
-    "basis": "No stated position."
-   },
-   "hint": "Today, the U.S. has no national paid leave. This would require it."
-  },
-  {
-   "id": "dreamers",
-   "topic": "Immigration",
-   "text": "Should people brought to the U.S. illegally as kids get a path to citizenship?",
-   "dem": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Supports a pathway to citizenship for Dreamers."
-   },
-   "rep": {
-    "stance": null,
-    "inferred": false,
-    "basis": "No stated position."
-   },
-   "hint": "These “Dreamers” grew up here. This would let them apply to become citizens."
+   "hint": "Social Security pays retired people. Medicare is health insurance for people 65 and older."
   },
   {
    "id": "israel",
    "topic": "Foreign Policy",
-   "text": "Should the U.S. keep backing Israel in its war with Hamas?",
+   "text": "Should the U.S. keep helping Israel defend itself?",
    "dem": {
     "stance": "y",
     "inferred": false,
@@ -289,39 +49,279 @@
     "inferred": false,
     "basis": "\"We will stand with Israel, and seek peace in the Middle East.\""
    },
-   "hint": "Backing means things like sending weapons and money, and supporting Israel at the United Nations."
+   "hint": "Help includes money, weapons, and support at the United Nations."
   },
   {
-   "id": "college",
-   "topic": "Education",
-   "text": "Should community college and trade school be free?",
-   "dem": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Make community college and trade school free."
-   },
-   "rep": {
-    "stance": null,
-    "inferred": false,
-    "basis": "No stated position."
-   },
-   "hint": "Taxpayers would pay the tuition for these schools."
-  },
-  {
-   "id": "ss",
+   "id": "tariffs",
    "topic": "Economy",
-   "text": "Should Social Security stay as it is, with no change to benefits or the retirement age?",
+   "text": "Should the U.S. put a tax (a tariff) on most things bought from other countries?",
    "dem": {
-    "stance": "y",
-    "inferred": false,
-    "basis": "Opposes cuts to Social Security benefits."
+    "stance": "n",
+    "inferred": true,
+    "basis": "\"He wants to drag America backwards, with extreme import tariffs that will make life more expensive for folks nationwide.\""
    },
    "rep": {
     "stance": "y",
     "inferred": false,
-    "basis": "No cuts to Social Security or Medicare, no change to the retirement age."
+    "basis": "\"Republicans will support baseline Tariffs on Foreign-made goods, pass the Trump Reciprocal Trade Act...\""
    },
-   "hint": "Social Security pays monthly checks to retirees. Some want changes to keep it funded; others want it left alone."
+   "hint": "A tariff makes imported goods cost more. The goal is to help companies that make things in America."
+  },
+  {
+   "id": "richtax",
+   "topic": "Economy",
+   "text": "Should rich people and large companies pay a bigger share in taxes?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"...making the ultra-wealthy and big corporations finally start paying their fair share.\""
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "\"Republicans will make permanent the provisions of the Trump Tax Cuts and Jobs Act... and pursue additional Tax Cuts.\""
+   },
+   "hint": "A yes would raise tax rates on the highest earners and on large corporations."
+  },
+  {
+   "id": "deport",
+   "topic": "Immigration",
+   "text": "Should the government deport immigrants who are in the U.S. illegally?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Warns that if elected, \"he'll move to immediately deport millions of undocumented immigrants,\" and backs \"a pathway for long-term undocumented individuals.\""
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"CARRY OUT THE LARGEST DEPORTATION OPERATION IN AMERICAN HISTORY.\""
+   },
+   "hint": "Some people say deport everyone here illegally. Others say only people who commit crimes, or none."
+  },
+  {
+   "id": "wall",
+   "topic": "Immigration",
+   "text": "Should the U.S. finish building the wall on the Mexico border?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Not stated in the 2024 platform. Inferred from the party's widely known position: opposition to more border-wall construction; the platform backs border security and a bipartisan border deal instead."
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"We will complete the Border Wall, shift massive portions of Federal Law Enforcement to Immigration Enforcement...\""
+   },
+   "hint": "Parts of the wall were built already. The question is whether to finish it."
+  },
+  {
+   "id": "drill",
+   "topic": "Energy & Climate",
+   "text": "Should the U.S. allow more oil and gas drilling?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Pledges \"eliminating tens of billions of dollars in subsidies for oil and gas companies\" and attacks Trump for doing \"Big Oil's and polluters' bidding.\""
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"...lifting restrictions on American Energy Production and terminating the Socialist Green New Deal.\""
+   },
+   "hint": "Supporters say it lowers prices. Critics say it hurts the climate."
+  },
+  {
+   "id": "ai",
+   "topic": "Technology",
+   "text": "Should the government keep rules on AI light so companies can build it faster?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Praises Biden's order setting \"new high standards for AI safety and security.\""
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"We will repeal Joe Biden's dangerous Executive Order that hinders AI Innovation...\""
+   },
+   "hint": "Some people worry AI needs strict rules. Others worry rules will slow down new inventions."
+  },
+  {
+   "id": "eddept",
+   "topic": "Education",
+   "text": "Should the federal government shut down the U.S. Department of Education?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Criticizes the plan: Trump \"has promised to close the Department of Education, threatening enforcement of IDEA protections for students with disabilities.\""
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"We are going to close the Department of Education in Washington, D.C. and send it back to the States.\""
+   },
+   "hint": "It is the federal agency that oversees school rules, money for schools, and student loans."
+  },
+  {
+   "id": "vouchers",
+   "topic": "Education",
+   "text": "Should tax money help families pay for private school?",
+   "dem": {
+    "stance": "n",
+    "inferred": false,
+    "basis": "\"We oppose the use of private-school vouchers, tuition tax credits, opportunity scholarships, and other schemes that divert taxpayer-funded resources away from public education.\""
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"We support Universal School Choice in every State in America.\""
+   },
+   "hint": "Some states give parents money to use at a private school instead of their public school."
+  },
+  {
+   "id": "voterid",
+   "topic": "Democracy",
+   "text": "Should voters have to show a photo ID to vote?",
+   "dem": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Not stated in the 2024 platform. Inferred from the party's widely known position: opposition to strict voter-ID laws. The platform says Republicans \"are making it harder to vote\" and backs the Freedom to Vote Act."
+   },
+   "rep": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"We will implement measures to secure our Elections, including Voter ID, highly sophisticated paper ballots, proof of Citizenship, and same day Voting.\""
+   },
+   "hint": "Some states require it. Supporters say it stops cheating. Critics say it makes voting harder."
+  },
+  {
+   "id": "transcare",
+   "topic": "Social Issues",
+   "text": "Should taxpayer money be allowed to pay for gender transition medical care?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"He has protected transgender Americans' access to health care and coverage, including medically necessary gender-affirming care.\""
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": false,
+    "basis": "\"...ban Taxpayer funding for sex change surgeries...\""
+   },
+   "hint": "This is medical care for people who want to live as a gender different from the one they were born with."
+  },
+  {
+   "id": "dc",
+   "topic": "Democracy",
+   "text": "Should Washington, D.C. become the 51st state?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"We unequivocally support statehood for D.C.\""
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "\"Republicans will reassert greater Federal Control over Washington, DC...\""
+   },
+   "hint": "People in D.C. pay taxes but have no voting member of the Senate."
+  },
+  {
+   "id": "guns",
+   "topic": "Public Safety",
+   "text": "Should the U.S. ban AR-15 style rifles?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"We will once again ban assault weapons and high-capacity magazines.\""
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Not stated in the 2024 platform. Inferred from the party's long-standing, widely known opposition to new federal gun bans."
+   },
+   "hint": "These are semi-automatic rifles that look like military rifles. Some are called \"assault weapons.\""
+  },
+  {
+   "id": "wage",
+   "topic": "Economy",
+   "text": "Should the lowest legal pay be at least $15 an hour everywhere in the U.S.?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"We'll work to finally raise the federal minimum wage to at least $15-an-hour.\""
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Not stated in the 2024 platform. Inferred from the party's long-standing, widely known opposition to a $15 federal minimum wage."
+   },
+   "hint": "The federal minimum is $7.25 an hour today. Some states already set a higher one."
+  },
+  {
+   "id": "loans",
+   "topic": "Education",
+   "text": "Should the government cancel some of what people owe on student loans?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"...we're forgiving millions of crushing student loans.\" Also: he \"has not stopped using every available tool to provide relief.\""
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Not stated in the 2024 platform. Inferred from the party's widely known opposition to cancelling student debt."
+   },
+   "hint": "This means forgiving part of the debt that college students borrowed."
+  },
+  {
+   "id": "aca",
+   "topic": "Healthcare",
+   "text": "Should the government keep Obamacare, the law that helps people buy health insurance?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"We've continued to protect and expand the Affordable Care Act, expanding coverage to more Americans ever in history.\""
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "The 2024 platform never mentions the law and says only \"Republicans will increase Transparency, promote Choice and Competition...\" Inferred from the party's long record of trying to repeal or replace it. Weakest inference in the set."
+   },
+   "hint": "Obamacare (the Affordable Care Act) lowers insurance costs for many people and stops insurers from refusing people with health problems."
+  },
+  {
+   "id": "unions",
+   "topic": "Economy",
+   "text": "Should the government make it easier for workers to form unions?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"Democrats will keep fighting to pass the Protecting the Right to Organize (PRO) Act, to give everyone the right to organize for better pay, benefits, and working conditions.\""
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Not stated in the 2024 platform. Inferred from the party's widely known opposition to the PRO Act."
+   },
+   "hint": "A union is a group of workers who bargain together with their employer for pay and benefits."
+  },
+  {
+   "id": "leave",
+   "topic": "Economy",
+   "text": "Should workers get paid time off to care for a new baby or a sick family member?",
+   "dem": {
+    "stance": "y",
+    "inferred": false,
+    "basis": "\"We'll fight for paid leave, better health care, and more investment in public schools and affordable housing.\""
+   },
+   "rep": {
+    "stance": "n",
+    "inferred": true,
+    "basis": "Not stated in the 2024 platform, which mentions only support for \"working parents.\" Inferred from the party's widely known opposition to a national paid-leave mandate."
+   },
+   "hint": "The U.S. has no national paid family leave law. Some states and companies offer it."
   }
  ]
 }
