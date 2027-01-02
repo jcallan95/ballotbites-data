@@ -2,7 +2,7 @@
   "note": "Bites feed, newest first. src = direct .mp4 link. candidate = slug from people.json (empty if none). title optional.",
   "clips": [
     {
-      "src": "https://video.twimg.com/amplify_video/2137566137999118336/vid/avc1/1280x720/yxxzolfYo5LUV-83.mp4",
+      "src": "https://video.twimg.com/amplify_video/2139376581302706176/vid/avc1/1280x720/PzltT7amoTOgChpG.mp4",
       "candidate": "marco-rubio",
       "title": "",
       "added": "2027-01-02T14:08:35Z"
