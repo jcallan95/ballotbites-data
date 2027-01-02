@@ -2,6 +2,12 @@
   "note": "Bites feed, newest first. src = direct .mp4 link. candidate = slug from people.json (empty if none). title optional.",
   "clips": [
     {
+      "src": "https://video.twimg.com/amplify_video/2137566137999118336/vid/avc1/1280x720/yxxzolfYo5LUV-83.mp4",
+      "candidate": "marco-rubio",
+      "title": "",
+      "added": "2027-01-02T14:08:35Z"
+    },
+    {
       "src": "https://video.twimg.com/amplify_video/2139160229866536960/vid/avc1/720x1280/8e6jaGQJ4osDOgF4.mp4?tag=29",
       "candidate": "abdul-el-sayed",
       "title": "",
